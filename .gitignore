@@ -22,3 +22,12 @@ dist/
 
 # Local database
 *.db
+
+# Testing cache
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Generated ML model artifacts
+ml/saved_models/*.joblib

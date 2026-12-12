@@ -1,0 +1,12 @@
+
+case_id,interests,budget,days,relevant_destinations
+1,beach nightlife seafood,12000,3,Goa|Puri|Mumbai|Digha
+2,mountain nature trekking,10000,3,Manali|Kasol|Coorg|Munnar|Shillong|Darjeeling
+3,history culture architecture,10000,3,Jaipur|Hampi|Udaipur|Bhubaneswar|Varanasi
+4,spiritual culture,8000,3,Varanasi|Puri|Rishikesh|Bhubaneswar
+5,beach relaxation family,8000,3,Digha|Puri|Gokarna
+6,nature tea relaxation,10000,3,Darjeeling|Munnar|Ooty
+7,adventure rafting nature,10000,3,Rishikesh|Manali|Kasol
+8,history photography,10000,3,Hampi|Jaipur|Udaipur|Varanasi|Bhubaneswar
+9,food nightlife shopping,15000,3,Mumbai|Goa|Kolkata
+10,mountain snow adventure,12000,3,Manali|Kasol
