@@ -1,0 +1,241 @@
+
+import math
+import json
+
+from ml.recommender import DestinationRecommender
+from services.budget_estimator import BudgetEstimator
+
+
+class TripPlanner:
+
+    def __init__(
+        self,
+        recommender=None,
+        budget_estimator=None
+    ):
+        self.recommender = (
+            recommender
+            if recommender is not None
+            else DestinationRecommender()
+        )
+
+        self.budget_estimator = (
+            budget_estimator
+            if budget_estimator is not None
+            else BudgetEstimator()
+        )
+
+    def plan(
+        self,
+        interests,
+        total_budget,
+        days,
+        travelers=1,
+        travel_style="budget",
+        transport_mode="public",
+        nightlife_outings=0,
+        intercity_cost=0,
+        buffer_percent=10,
+        top_n=5,
+        affordable_only=True
+    ):
+
+        # Input validation
+
+        if not isinstance(interests, str) or not interests.strip():
+            raise ValueError("Interests cannot be empty.")
+
+        if not math.isfinite(total_budget) or total_budget <= 0:
+            raise ValueError("Budget must be positive.")
+
+        if type(days) is not int or days < 1:
+            raise ValueError("Days must be positive.")
+
+        if type(travelers) is not int or travelers < 1:
+            raise ValueError("Travelers must be positive.")
+
+        if type(top_n) is not int or top_n < 1:
+            raise ValueError("Top N must be positive.")
+
+        if travel_style not in BudgetEstimator.STYLE_MULTIPLIERS:
+            raise ValueError("Invalid travel style.")
+
+        if transport_mode not in BudgetEstimator.TRANSPORT_MODES:
+            raise ValueError("Invalid transport mode.")
+
+        if (
+            type(nightlife_outings) is not int
+            or not 0 <= nightlife_outings <= days
+        ):
+            raise ValueError("Invalid nightlife outings.")
+
+        if not math.isfinite(intercity_cost) or intercity_cost < 0:
+            raise ValueError("Invalid intercity cost.")
+
+        if (
+            not math.isfinite(buffer_percent)
+            or not 0 <= buffer_percent <= 100
+        ):
+            raise ValueError("Invalid buffer percentage.")
+
+        if type(affordable_only) is not bool:
+            raise ValueError("affordable_only must be boolean.")
+
+        # Retrieve the complete relevant candidate pool.
+        # Do not apply the user's actual budget yet.
+
+        catalog = self.recommender.df
+
+        catalog_size = len(catalog)
+
+        candidate_budget = float(
+            catalog["daily_budget"].max() * days
+        )
+
+        candidates = self.recommender.recommend(
+            interests=interests,
+            budget=candidate_budget,
+            days=days,
+            top_n=catalog_size
+        )
+
+        supported_destinations = set(
+            self.budget_estimator.available_destinations()
+        )
+
+        recommendations = []
+
+        for _, candidate in candidates.iterrows():
+
+            destination = str(candidate["destination"])
+
+            # Detailed budget estimation
+
+            if destination in supported_destinations:
+
+                estimate = self.budget_estimator.estimate(
+                    destination=destination,
+                    days=days,
+                    travelers=travelers,
+                    travel_style=travel_style,
+                    transport_mode=transport_mode,
+                    nightlife_outings=nightlife_outings,
+                    intercity_cost=intercity_cost,
+                    buffer_percent=buffer_percent,
+                    total_budget=total_budget
+                )
+
+                estimated_cost = estimate["total_cost"]
+
+                estimation_method = "detailed"
+
+                budget_breakdown = estimate["breakdown"]
+
+                price_status = estimate["price_status"]
+
+                budget_note = (
+                    "Detailed estimate using destination cost profiles."
+                )
+
+            # Basic fallback estimation
+
+            else:
+
+                base_cost = (
+                    float(candidate["estimated_trip_cost"])
+                    * travelers
+                )
+
+                subtotal = base_cost + intercity_cost
+
+                estimated_cost = round(
+                    subtotal * (1 + buffer_percent / 100),
+                    2
+                )
+
+                estimation_method = "basic"
+
+                budget_breakdown = None
+
+                price_status = "illustrative"
+
+                budget_note = (
+                    "Basic catalog estimate. Travel style, "
+                    "transport preferences, nightlife and group "
+                    "sharing are not modeled."
+                )
+
+            remaining_budget = round(
+                total_budget - estimated_cost,
+                2
+            )
+
+            within_budget = estimated_cost <= total_budget
+
+            # Apply final personalized budget filter
+
+            if affordable_only and not within_budget:
+                continue
+
+            recommendations.append({
+                "destination": destination,
+                "category": str(candidate["category"]),
+                "interests": str(candidate["interests"]),
+                "recommendation_score": round(
+                    float(candidate["final_score"]), 6
+                ),
+                "estimated_cost": estimated_cost,
+                "cost_per_person": round(
+                    estimated_cost / travelers, 2
+                ),
+                "within_budget": bool(within_budget),
+                "remaining_budget": remaining_budget,
+                "estimation_method": estimation_method,
+                "budget_breakdown": budget_breakdown,
+                "price_status": price_status,
+                "budget_note": budget_note
+            })
+
+        # Preserve recommendation ranking.
+        # Use estimated cost as a secondary sorting criterion.
+
+        recommendations.sort(
+            key=lambda item: (
+                -item["recommendation_score"],
+                item["estimated_cost"]
+            )
+        )
+
+        return {
+            "interests": interests,
+            "days": days,
+            "travelers": travelers,
+            "total_budget": total_budget,
+            "travel_style": travel_style,
+            "transport_mode": transport_mode,
+            "affordable_only": affordable_only,
+            "currency": "INR",
+            "recommendations": recommendations[:top_n]
+        }
+
+
+if __name__ == "__main__":
+
+    planner = TripPlanner()
+
+    result = planner.plan(
+        interests="beach nightlife seafood",
+        total_budget=15000,
+        days=4,
+        travelers=2,
+        travel_style="budget",
+        transport_mode="scooty",
+        nightlife_outings=1,
+        top_n=5
+    )
+
+    print("=" * 60)
+    print("TRIPSENSE AI - INTEGRATED TRIP PLANNER")
+    print("=" * 60)
+
+    print(json.dumps(result, indent=4))

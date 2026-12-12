@@ -90,6 +90,68 @@ See [Recommendation Engine Documentation](docs/recommendation_engine.md).
 
 Travel costs are currently illustrative. OpenStreetMap features depend on available mapping coverage and should not be interpreted as verified venue availability or quality.
 
+
+## Phase 4: Intelligent Travel Budget Estimation
+
+TripSense AI includes a configurable rule-based
+budget estimation engine integrated with the
+destination recommendation system.
+
+### Features
+
+- Destination-specific expense estimation
+- Group travel cost calculation
+- Accommodation and vehicle sharing
+- Budget, standard and premium travel styles
+- Scooty, public transport and taxi options
+- Activity and nightlife expense estimation
+- Intercity transportation cost input
+- Configurable contingency buffer
+- Per-person and total group expense estimates
+- Personalized budget compliance
+- Integrated destination recommendations
+- Basic fallback estimates for unsupported
+  detailed cost profiles
+
+### Budget Coverage
+
+- 20 destinations supported by the recommendation engine
+- 5 destinations with detailed cost profiles
+- 15 destinations with basic fallback estimates
+
+### Run the Budget Estimator
+
+    python -m services.budget_estimator
+
+### Run the Integrated TripPlanner
+
+    python -m services.trip_planner
+
+### Automated Testing
+
+    python -m pytest tests/ -v
+
+Test distribution:
+
+| Component | Tests |
+|---|---:|
+| Recommendation Engine | 23 |
+| Budget Estimator | 28 |
+| TripPlanner Integration | 13 |
+| Total | 64 |
+
+### Documentation
+
+- [Budget Estimation Engine](docs/budget_estimation.md)
+- [Dataset Documentation](data/README.md)
+
+### Data Disclaimer
+
+Current travel cost estimates use illustrative
+development data and are not live or verified
+market prices.
+
+
 ## Author
 
 Souvik

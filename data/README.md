@@ -39,3 +39,54 @@ The preprocessing pipeline validates geographical coordinates, removes repeated 
 ## Licensing
 
 OpenStreetMap-derived datasets are made available under ODbL 1.0. Attribution and applicable share-alike requirements must be preserved when distributing these datasets.
+
+
+## Travel Cost Data
+
+### travel_costs.csv
+
+Contains illustrative travel expense profiles for
+five Indian destinations.
+
+All prices are expressed in INR.
+
+| Field | Unit |
+|---|---|
+| destination | Destination name |
+| hotel_per_night | Per room per night |
+| food_per_day | Per person per day |
+| scooty_per_day | Per vehicle per day |
+| fuel_per_day | Per vehicle per day |
+| public_transport_per_day | Per person per day |
+| taxi_per_day | Per vehicle per day |
+| activity_per_day | Per person per day |
+| nightlife_per_outing | Per person per outing |
+| price_status | Price provenance status |
+
+These values are manually constructed for development
+and functional testing. They are not verified market
+prices or OpenStreetMap-derived price information.
+
+### price_observations.csv
+
+Reserved for future collection of real-world
+travel price observations.
+
+The schema records:
+
+- Destination
+- Cost category
+- Provider
+- Price in INR
+- Pricing unit
+- Travel style
+- Observation date
+- Service date
+- Source URL
+- Additional notes
+
+Verified observations will be maintained separately
+from illustrative development data.
+
+The current observation dataset contains no
+verified price records.
