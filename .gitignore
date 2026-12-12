@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Secret API keys
+.env
+.env.local
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# IDE files
+.vscode/
+
+# Local database
+*.db
