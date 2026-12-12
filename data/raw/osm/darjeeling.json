@@ -1,0 +1,3680 @@
+{
+  "retrieved_at": "2026-12-12T14:51:04.209356+00:00",
+  "query": "\n    [out:json][timeout:90];\n    (\n        nwr[\"tourism\"~\"^(attraction|museum|viewpoint|hotel|hostel|guest_house)$\"]\n        (around:5000,27.041,88.2663);\n\n        nwr[\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|nightclub|bicycle_rental|motorcycle_rental|car_rental|bus_station|taxi)$\"]\n        (around:5000,27.041,88.2663);\n\n        nwr[\"historic\"]\n        (around:5000,27.041,88.2663);\n\n        nwr[\"leisure\"=\"park\"]\n        (around:5000,27.041,88.2663);\n\n        nwr[\"highway\"=\"bus_stop\"]\n        (around:5000,27.041,88.2663);\n\n        nwr[\"railway\"=\"station\"]\n        (around:5000,27.041,88.2663);\n    );\n    out center;\n    ",
+  "data": {
+    "version": 0.6,
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "osm3s": {
+      "timestamp_osm_base": "2026-12-12T14:49:51Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    },
+    "elements": [
+      {
+        "type": "node",
+        "id": 343394666,
+        "lat": 27.0166796,
+        "lon": 88.2470971,
+        "tags": {
+          "addr:postcode": "734102",
+          "contact:mobile": "+91 90079 95888",
+          "historic": "memorial",
+          "name": "Batasia Loop and War Memorial",
+          "name:hi": "बतासिया लूप",
+          "opening_hours": "Mo-Su 04:00-17:00",
+          "tourism": "viewpoint",
+          "website": "https://www.bengaltourism.in/",
+          "wikidata": "Q4868648",
+          "wikipedia": "en:Batasia Loop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522598,
+        "lat": 27.0579554,
+        "lon": 88.2562427,
+        "tags": {
+          "name": "Gombu Rock",
+          "source": "GPS",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522600,
+        "lat": 27.0583704,
+        "lon": 88.2539385,
+        "tags": {
+          "name": "Himalayan Mountaineering Institute",
+          "source": "GPS",
+          "tourism": "museum",
+          "wikidata": "Q5765015"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522602,
+        "lat": 27.0525569,
+        "lon": 88.2600621,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Hot Stimulating Coffee",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522607,
+        "lat": 27.0511285,
+        "lon": 88.2587318,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Golden Tips",
+          "source": "GPS",
+          "wifi": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522608,
+        "lat": 27.0381147,
+        "lon": 88.263061,
+        "tags": {
+          "name": "Darjeeling",
+          "name:cs": "Dárdžiling",
+          "name:ja": "ダージリン",
+          "network": "IR",
+          "operator": "NFR",
+          "platforms": "2",
+          "public_transport": "station",
+          "railway": "station",
+          "ref": "DJ",
+          "source": "GPS",
+          "wikidata": "Q24949017",
+          "wikipedia": "en:Darjeeling railway station"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522609,
+        "lat": 27.0579363,
+        "lon": 88.2565645,
+        "tags": {
+          "name": "Tenzing Rock",
+          "source": "GPS",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522610,
+        "lat": 27.0430088,
+        "lon": 88.2669313,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Glenary's",
+          "source": "GPS",
+          "website": "https://glenaryscafe.com",
+          "wikidata": "Q102789668"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084522611,
+        "lat": 27.0389423,
+        "lon": 88.2648074,
+        "tags": {
+          "name": "Anand Palace",
+          "source": "GPS",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2084544446,
+        "lat": 27.0083631,
+        "lon": 88.2535736,
+        "tags": {
+          "alt_name": "Ghum",
+          "name": "Ghoom",
+          "operator": "NFR",
+          "platforms": "2",
+          "railway": "station",
+          "ref": "GHUM",
+          "source": "GPS",
+          "wikidata": "Q60181073"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2110886855,
+        "lat": 27.039723,
+        "lon": 88.2673202,
+        "tags": {
+          "name": "Hotel Tranquility",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3319008402,
+        "lat": 27.0461072,
+        "lon": 88.2678304,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Windamere Resort"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3319008404,
+        "lat": 27.0450031,
+        "lon": 88.2670141,
+        "tags": {
+          "name": "Sunflower restaurant",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3319008406,
+        "lat": 27.0423314,
+        "lon": 88.267119,
+        "tags": {
+          "name": "Planter's Club",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3319008433,
+        "lat": 27.0489084,
+        "lon": 88.2677433,
+        "tags": {
+          "name": "Tourist Lodge",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3433642857,
+        "lat": 27.0416043,
+        "lon": 88.2665611,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:housenumber": "51",
+          "addr:postcode": "734101",
+          "addr:state": "West Bengal",
+          "addr:street": "Gandhi Road",
+          "email": "dekeling@sify.com",
+          "fax": "+91 354 2253298",
+          "name": "Dekeling Hotel",
+          "phone": "+91 354 2254159",
+          "tourism": "hotel",
+          "website": "https://www.dekeling.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3547309040,
+        "lat": 27.0346257,
+        "lon": 88.2541832,
+        "tags": {
+          "historic": "memorial",
+          "name": "Burdwan Palace"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3585206518,
+        "lat": 27.0396483,
+        "lon": 88.2662483,
+        "tags": {
+          "name": "Hotel Sinclair",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4047527168,
+        "lat": 27.0495687,
+        "lon": 88.2694329,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:housenumber": "20",
+          "addr:street": "G.R. Das Road, upper Bhutia Busty",
+          "name": "Kumar Kothi homestay",
+          "smoking": "outside",
+          "tourism": "hostel",
+          "website": "https://de.airbnb.com/rooms/5298761"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4049655871,
+        "lat": 27.0466312,
+        "lon": 88.2687387,
+        "tags": {
+          "addr:street": "C.R. Das Road",
+          "description": "Here, on 16th June 1925, passed away Deshbandu Chittaranjan Das.",
+          "name": "Deshbandu Museum",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4049697954,
+        "lat": 27.0449738,
+        "lon": 88.2675535,
+        "tags": {
+          "addr:street": "Chowrasta",
+          "description": "Statue of the Nepali National Poet Bhanu Bhakta Acharya.",
+          "historic": "memorial",
+          "memorial": "statue",
+          "name": "Statue of Bhanu Bhakta Acharya"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4056075533,
+        "lat": 27.0526757,
+        "lon": 88.2586762,
+        "tags": {
+          "historic": "monument",
+          "name": "Tomb of General Lloyd",
+          "website": "https://en.wikipedia.org/wiki/History_of_Darjeeling"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563292,
+        "lat": 27.05624,
+        "lon": 88.2554306,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Food Stalls"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563293,
+        "lat": 27.0585179,
+        "lon": 88.251224,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Dhika Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563294,
+        "lat": 27.0615186,
+        "lon": 88.2535209,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Burmese Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563295,
+        "lat": 27.0612917,
+        "lon": 88.253326,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Maejhor restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563297,
+        "lat": 27.0607135,
+        "lon": 88.2522656,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Food stalls"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563299,
+        "lat": 27.0417552,
+        "lon": 88.2678065,
+        "tags": {
+          "name": "Hotel Siddharth",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563300,
+        "lat": 27.0428227,
+        "lon": 88.267931,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Tom and Jerry"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563301,
+        "lat": 27.0440053,
+        "lon": 88.2678841,
+        "tags": {
+          "name": "Street Food Stalls",
+          "tourism": "attraction"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172563302,
+        "lat": 27.0428079,
+        "lon": 88.2660691,
+        "tags": {
+          "name": "Hotel North Star",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593290,
+        "lat": 27.0488431,
+        "lon": 88.2658092,
+        "tags": {
+          "name": "Pine Tree Spa Resort",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593291,
+        "lat": 27.05073,
+        "lon": 88.2614732,
+        "tags": {
+          "name": "Happy Valley Homestay",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593294,
+        "lat": 27.042361,
+        "lon": 88.2679538,
+        "tags": {
+          "name": "Magnolia Residency",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593295,
+        "lat": 27.0435893,
+        "lon": 88.2673016,
+        "tags": {
+          "name": "Shangri-La Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593296,
+        "lat": 27.0412314,
+        "lon": 88.2661312,
+        "tags": {
+          "name": "Hotel Charlie",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593298,
+        "lat": 27.0417533,
+        "lon": 88.2653667,
+        "tags": {
+          "name": "Janta Lodge",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172593299,
+        "lat": 27.0419972,
+        "lon": 88.2655052,
+        "tags": {
+          "name": "Hotel Neelkamal",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172598190,
+        "lat": 27.0560187,
+        "lon": 88.2548583,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Riva Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172598191,
+        "lat": 27.0484529,
+        "lon": 88.263325,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172598193,
+        "lat": 27.0401998,
+        "lon": 88.263704,
+        "tags": {
+          "name": "Hotel Center Point",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172598195,
+        "lat": 27.0373851,
+        "lon": 88.2647068,
+        "tags": {
+          "name": "Hotel Pradhan",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172598196,
+        "lat": 27.0447547,
+        "lon": 88.2667844,
+        "tags": {
+          "name": "Hotel Darjeeling Palace",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602191,
+        "lat": 27.052602,
+        "lon": 88.2584826,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Daphe Daak"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602192,
+        "lat": 27.0521217,
+        "lon": 88.2593791,
+        "tags": {
+          "name": "Krishna residency",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602193,
+        "lat": 27.0446098,
+        "lon": 88.2654669,
+        "tags": {
+          "amenity": "bus_station",
+          "name": "Bus and taxi stand"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602194,
+        "lat": 27.0403428,
+        "lon": 88.2657902,
+        "tags": {
+          "name": "Hotel Dip Palace",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602196,
+        "lat": 27.0378773,
+        "lon": 88.2651875,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "name": "Muscatel BhumSang",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602197,
+        "lat": 27.0377326,
+        "lon": 88.2652302,
+        "tags": {
+          "name": "Hotel Sweet Home",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602198,
+        "lat": 27.0372136,
+        "lon": 88.2643014,
+        "tags": {
+          "name": "Swiss Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602200,
+        "lat": 27.0342958,
+        "lon": 88.26183,
+        "tags": {
+          "name": "Hotel Tashi",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602201,
+        "lat": 27.0430647,
+        "lon": 88.267126,
+        "tags": {
+          "name": "Old Main Heritage Bellevue Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172602203,
+        "lat": 27.0429178,
+        "lon": 88.2662217,
+        "tags": {
+          "name": "Hotel Marvel International",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172608190,
+        "lat": 27.0512277,
+        "lon": 88.2621456,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Food Stalls"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172608191,
+        "lat": 27.0606541,
+        "lon": 88.2523112,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Shreya restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172608193,
+        "lat": 27.0396064,
+        "lon": 88.2652887,
+        "tags": {
+          "name": "Timber Lodge",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172608194,
+        "lat": 27.0383494,
+        "lon": 88.2647086,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172608195,
+        "lat": 27.0376045,
+        "lon": 88.2653263,
+        "tags": {
+          "name": "Hotel Meghma",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172608196,
+        "lat": 27.0414121,
+        "lon": 88.2664536,
+        "tags": {
+          "name": "Hotel Capital",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611091,
+        "lat": 27.055467,
+        "lon": 88.2563202,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Delicious Moments"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611092,
+        "lat": 27.0520157,
+        "lon": 88.2595441,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "N-Square"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611094,
+        "lat": 27.0389239,
+        "lon": 88.2646878,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Aandu Retaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611096,
+        "lat": 27.0441883,
+        "lon": 88.2676828,
+        "tags": {
+          "name": "Bellevue Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611097,
+        "lat": 27.0405314,
+        "lon": 88.2654775,
+        "tags": {
+          "name": "Hotel Sagarika",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611099,
+        "lat": 27.0437452,
+        "lon": 88.2663648,
+        "tags": {
+          "name": "Hotel Mount Pleasant",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611100,
+        "lat": 27.0444094,
+        "lon": 88.2666794,
+        "tags": {
+          "name": "Hotel Choice",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611290,
+        "lat": 27.0583412,
+        "lon": 88.2511176,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Shreeya"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611292,
+        "lat": 27.0408761,
+        "lon": 88.2649901,
+        "tags": {
+          "name": "Hotel Purni",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611293,
+        "lat": 27.0393,
+        "lon": 88.26449,
+        "tags": {
+          "name": "Rink Heritage",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611295,
+        "lat": 27.044129,
+        "lon": 88.2674366,
+        "tags": {
+          "name": "Pineridge Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611296,
+        "lat": 27.0433101,
+        "lon": 88.2680222,
+        "tags": {
+          "name": "Hotel Sonali",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611298,
+        "lat": 27.0430269,
+        "lon": 88.2671102,
+        "tags": {
+          "amenity": "fast_food",
+          "brand": "KFC",
+          "brand:pa": "ਕੇਐਫਸੀ",
+          "brand:ur": "کینٹکی فرائیڈ چکن",
+          "brand:wikidata": "Q524757",
+          "brand:wikipedia": "en:KFC",
+          "brand:wikipedia:pa": "ਕੇਐਫਸੀ",
+          "brand:wikipedia:ur": "کینٹکی فرائیڈ چکن",
+          "cuisine": "chicken",
+          "name": "KFC",
+          "name:pa": "ਕੇਐਫਸੀ",
+          "name:ur": "کینٹکی فرائیڈ چکن",
+          "takeaway": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611590,
+        "lat": 27.0558737,
+        "lon": 88.2553181,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611591,
+        "lat": 27.0487731,
+        "lon": 88.2633819,
+        "tags": {
+          "name": "Mountainrise Guesthouse",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611890,
+        "lat": 27.0408546,
+        "lon": 88.264785,
+        "tags": {
+          "name": "Hotel Imperial",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172611891,
+        "lat": 27.0427079,
+        "lon": 88.2659521,
+        "tags": {
+          "name": "Hotel Seven Seventeen",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172612489,
+        "lat": 27.0490411,
+        "lon": 88.2651788,
+        "tags": {
+          "name": "Mayfair Resort",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172612890,
+        "lat": 27.0588864,
+        "lon": 88.2514005,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Didi Tea Shop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172612892,
+        "lat": 27.0409492,
+        "lon": 88.2650445,
+        "tags": {
+          "name": "Hotel Salix",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172612893,
+        "lat": 27.039409,
+        "lon": 88.2640121,
+        "tags": {
+          "name": "Hotel Red Rose",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172612894,
+        "lat": 27.0341526,
+        "lon": 88.2617278,
+        "tags": {
+          "name": "Hotel Shanti Palace",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172613089,
+        "lat": 27.0580963,
+        "lon": 88.2513791,
+        "tags": {
+          "name": "Fair View Hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172613090,
+        "lat": 27.0613972,
+        "lon": 88.2532853,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Priyanka Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172613091,
+        "lat": 27.0523464,
+        "lon": 88.2587812,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172613092,
+        "lat": 27.0445386,
+        "lon": 88.2658474,
+        "tags": {
+          "name": "Hotel Teesta",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172613098,
+        "lat": 27.0407371,
+        "lon": 88.2654741,
+        "tags": {
+          "name": "Buddhist Lodge",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172614089,
+        "lat": 27.057299,
+        "lon": 88.251772,
+        "tags": {
+          "name": "Singamari Happy Homestay",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172614090,
+        "lat": 27.0348803,
+        "lon": 88.2620455,
+        "tags": {
+          "name": "Hotel Snow Hill",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172614091,
+        "lat": 27.0413789,
+        "lon": 88.2677265,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:housenumber": "1/7",
+          "addr:postcode": "734101",
+          "addr:street": "Dr. Zakir Hussein Road",
+          "internet_access": "yes",
+          "name": "Golden Orchid-The Lodge",
+          "rooms": "18",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172896092,
+        "lat": 27.0431256,
+        "lon": 88.2679977,
+        "tags": {
+          "name": "Hotel Pushpak",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4172925590,
+        "lat": 27.0424059,
+        "lon": 88.267895,
+        "tags": {
+          "name": "Hotel Norling",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175316090,
+        "lat": 27.0395243,
+        "lon": 88.2660275,
+        "tags": {
+          "name": "Hotel New Samrat",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175316091,
+        "lat": 27.0388811,
+        "lon": 88.2656656,
+        "tags": {
+          "name": "Hotel Vaishali",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175339790,
+        "lat": 27.0384705,
+        "lon": 88.2654463,
+        "tags": {
+          "name": "Hotel Princess",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175339990,
+        "lat": 27.040276,
+        "lon": 88.2663786,
+        "tags": {
+          "name": "White Yak",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175339991,
+        "lat": 27.039816,
+        "lon": 88.2659791,
+        "tags": {
+          "name": "Hotel Sprinburn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175339992,
+        "lat": 27.0385415,
+        "lon": 88.2655146,
+        "tags": {
+          "name": "Hotel Pink Mountain",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175369390,
+        "lat": 27.0396165,
+        "lon": 88.2671182,
+        "tags": {
+          "name": "Hotel Mandala",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175369391,
+        "lat": 27.0306058,
+        "lon": 88.2601635,
+        "tags": {
+          "amenity": "fast_food"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175398389,
+        "lat": 27.0406042,
+        "lon": 88.2674593,
+        "tags": {
+          "addr:housenumber": "137/e",
+          "addr:street": "Dr. Zakir Hussein Road",
+          "internet_access": "wlan",
+          "name": "Hinalayan Gateway Residence",
+          "name:en": "Himalayan gateway residency",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175398689,
+        "lat": 27.0400759,
+        "lon": 88.2674524,
+        "tags": {
+          "brand": "Comfort Inn",
+          "brand:wikidata": "Q1075788",
+          "brand:wikipedia": "en:Choice Hotels",
+          "name": "Comfort Inn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175398690,
+        "lat": 27.0392326,
+        "lon": 88.2659331,
+        "tags": {
+          "name": "Shangri-La Regency",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175398889,
+        "lat": 27.0394797,
+        "lon": 88.266938,
+        "tags": {
+          "name": "Travellers Inn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175399189,
+        "lat": 27.0386677,
+        "lon": 88.2655434,
+        "tags": {
+          "name": "Hotel Snow Lion",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4175400389,
+        "lat": 27.045154,
+        "lon": 88.2673746,
+        "tags": {
+          "name": "The Mall Market",
+          "tourism": "attraction"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4204734189,
+        "lat": 27.0443947,
+        "lon": 88.2678827,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:postcode": "734101",
+          "addr:street": "Mall Road",
+          "amenity": "cafe",
+          "brand": "Cafe Coffee Day",
+          "brand:wikidata": "Q5017235",
+          "brand:wikipedia": "en:Café Coffee Day",
+          "cuisine": "coffee_shop",
+          "name": "Cafe Coffee Day",
+          "opening_hours": "Mo-Su 09:00-23:00",
+          "phone": "+917439372341",
+          "takeaway": "yes",
+          "website": "https://www.cafecoffeeday.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4446027600,
+        "lat": 27.0360902,
+        "lon": 88.2630177,
+        "tags": {
+          "amenity": "fast_food",
+          "brand": "Subway",
+          "brand:pa": "ਸਬਵੇਅ",
+          "brand:ur": "سب وے",
+          "brand:wikidata": "Q244457",
+          "brand:wikipedia": "en:Subway (restaurant)",
+          "cuisine": "sandwich",
+          "name": "Subway",
+          "name:pa": "ਸਬਵੇਅ",
+          "name:ur": "سب وے",
+          "opening_hours": "Mo-Su 10:00-18:00"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4446515760,
+        "lat": 27.0340479,
+        "lon": 88.2632086,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:country": "IN",
+          "addr:postcode": "734101",
+          "addr:state": "West-Bengal",
+          "addr:street": "Dr. Zakhir Hussain Road",
+          "description": "below St. Pauls school",
+          "email": "cedarinn@gmail.com",
+          "fax": "+91 354 22 56764",
+          "name": "Cedar Inn",
+          "phone": "+91 354 22 54446",
+          "tourism": "hotel",
+          "website": "https://cedarinndarjeeling.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4509911189,
+        "lat": 27.0396783,
+        "lon": 88.2655448,
+        "tags": {
+          "amenity": "pub",
+          "name": "Joey's pub",
+          "name:en": "Joey's pub"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4585074396,
+        "lat": 27.0410953,
+        "lon": 88.2674761,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Guest House Andys",
+          "name:en": "Guest House Andys",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4595891995,
+        "lat": 27.0391627,
+        "lon": 88.2675258,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "hotel long island",
+          "name:de": "hotel long island",
+          "name:en": "hotel long island",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4621728092,
+        "lat": 27.0398143,
+        "lon": 88.2660241,
+        "tags": {
+          "amenity": "fast_food",
+          "brand": "Subway",
+          "brand:pa": "ਸਬਵੇਅ",
+          "brand:ur": "سب وے",
+          "brand:wikidata": "Q244457",
+          "brand:wikipedia": "en:Subway (restaurant)",
+          "name": "Subway",
+          "name:pa": "ਸਬਵੇਅ",
+          "name:ur": "سب وے"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4681491692,
+        "lat": 27.0398961,
+        "lon": 88.2674997,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Gatty's Cafe",
+          "name:en": "Gatty's Cafe",
+          "restaurant": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4734882949,
+        "lat": 27.0388868,
+        "lon": 88.2674024,
+        "tags": {
+          "name": "Pandim Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4734887097,
+        "lat": 27.0366969,
+        "lon": 88.2658179,
+        "tags": {
+          "name": "Youth Hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4736645451,
+        "lat": 27.0083198,
+        "lon": 88.2538849,
+        "tags": {
+          "name": "Ghum railway museum",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4736649649,
+        "lat": 27.0084815,
+        "lon": 88.2534517,
+        "tags": {
+          "amenity": "fast_food"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4764091722,
+        "lat": 27.01704,
+        "lon": 88.2465266,
+        "tags": {
+          "name": "Athihi guest house",
+          "name:en": "Athihi guest house",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4766301524,
+        "lat": 27.0425128,
+        "lon": 88.2679228,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Sonam's Kitchen",
+          "name:en": "Sonam's Kitchen",
+          "restaurant": "cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4787582025,
+        "lat": 27.0485351,
+        "lon": 88.2658728,
+        "tags": {
+          "historic": "memorial",
+          "name": "Alexander Csoma de Kőrös memorial carve",
+          "name:en": "Alexander Csoma de Kőrös memorial carve",
+          "name:hu": "Kőrösi Csoma Sándor emlékmű"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4787587221,
+        "lat": 27.0522793,
+        "lon": 88.2590252,
+        "tags": {
+          "historic": "monument",
+          "name": "Tomb of Alexander Csoma de Koros",
+          "name:en": "Tomb of Alexander Csoma de Koros",
+          "name:hu": "Kőrösi Csoma Sándor sírja"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4791898423,
+        "lat": 27.0394434,
+        "lon": 88.2658873,
+        "tags": {
+          "fee": "yes",
+          "name": "Himalayan Tibet Museum",
+          "name:en": "Himalayan Tibet Museum",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4794982921,
+        "lat": 27.0408135,
+        "lon": 88.2668477,
+        "tags": {
+          "addr:housenumber": "12/A",
+          "addr:postcode": "734101",
+          "addr:street": "Rockville Road",
+          "email": "joshihomestay@gmail.com",
+          "internet_access": "wlan",
+          "name": "Joshi's Homestay",
+          "name:en": "Joshi's Homestay",
+          "phone": "08670212776",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4802894821,
+        "lat": 27.0394745,
+        "lon": 88.2650937,
+        "tags": {
+          "amenity": "bar",
+          "name": "Joeys pub",
+          "name:hi": "Joeys pub"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4803258522,
+        "lat": 27.0604091,
+        "lon": 88.252222,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Burmese restaurant",
+          "name:hi": "Burmese restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4803260822,
+        "lat": 27.0457715,
+        "lon": 88.2649214,
+        "tags": {
+          "name": "Diocesan  (office inside to the right)",
+          "name:hi": "Diocesan  (office inside to the right)",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4830804921,
+        "lat": 27.0408808,
+        "lon": 88.2674478,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Hotel Mount Royale",
+          "name:en": "Hotel Mount Royale",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4831083122,
+        "lat": 27.0438525,
+        "lon": 88.2664036,
+        "tags": {
+          "addr:street": "H. D. Lama Road",
+          "amenity": "cafe",
+          "internet_access": "wlan",
+          "name": "Summit Computers",
+          "name:en": "Summit Computers",
+          "phone": "9735095965"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4833316824,
+        "lat": 27.0395934,
+        "lon": 88.2675314,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Hotel Tower View",
+          "name:en": "Hotel Tower View",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4833333622,
+        "lat": 27.0398321,
+        "lon": 88.2661564,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Shree Krishna",
+          "name:en": "Shree Krishna"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4865096621,
+        "lat": 27.0446884,
+        "lon": 88.267737,
+        "tags": {
+          "addr:landmark": "Square",
+          "leisure": "park",
+          "name": "Chowrasta",
+          "name:en": "Chowrasta"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4903119121,
+        "lat": 27.0291586,
+        "lon": 88.2574249,
+        "tags": {
+          "name": "Ava art gallery museum",
+          "name:en": "Ava art gallery museum",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5229526921,
+        "lat": 27.04111,
+        "lon": 88.2668506,
+        "tags": {
+          "name": "Guest House (down tiny alley)",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5293897024,
+        "lat": 27.0399052,
+        "lon": 88.2651259,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Penang Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5293937222,
+        "lat": 27.0409769,
+        "lon": 88.2658761,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "BONEY's Capital Market"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5398188948,
+        "lat": 27.0427385,
+        "lon": 88.2679478,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:postcode": "734101",
+          "addr:street": "Zakir Hussain road",
+          "amenity": "cafe",
+          "cuisine": "coffee;cake;tea;chocolate;coffee_shop",
+          "email": "yugal22yugo@gmail.com",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
+          "internet_access:ssid": "NERDvana",
+          "name": "NERDvana Bookstore and Café",
+          "outdoor_seating": "no",
+          "phone": "+91 9733062879",
+          "smoking": "yes",
+          "website": "https://www.facebook.com/nerdvanadarjeeling",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5402925464,
+        "lat": 27.0429926,
+        "lon": 88.2680652,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:housenumber": "1",
+          "addr:postcode": "734101",
+          "addr:street": "Toong Soong Road",
+          "internet_access": "no",
+          "name": "Monalisa",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5516369549,
+        "lat": 27.0515852,
+        "lon": 88.2606015,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:housenumber": "14",
+          "addr:postcode": "734101",
+          "addr:street": "Hooker Road",
+          "email": "sakilrai@ymail.com/sakilrai56@gmail.com",
+          "internet_access": "wlan",
+          "name": "Smriya Homestay",
+          "rooms": "3",
+          "smoking": "outside",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5704936222,
+        "lat": 27.041717,
+        "lon": 88.2665786,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Kunga restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5774258655,
+        "lat": 27.0498662,
+        "lon": 88.2662334,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5821045555,
+        "lat": 27.0515723,
+        "lon": 88.2600675,
+        "tags": {
+          "name": "Smriya Homestay",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5838574788,
+        "lat": 27.0416396,
+        "lon": 88.2663395,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Padma Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5838575285,
+        "lat": 27.0496542,
+        "lon": 88.265923,
+        "tags": {
+          "name": "Highlander's Inn",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5838575785,
+        "lat": 27.0496941,
+        "lon": 88.2661947,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5840050986,
+        "lat": 27.0428035,
+        "lon": 88.2669111,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Frank Ross Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5982369515,
+        "lat": 27.0421868,
+        "lon": 88.2666364,
+        "tags": {
+          "amenity": "restaurant",
+          "description": "Must try restaurant in Darjeeling",
+          "name": "Keventers",
+          "wikidata": "Q102786987"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6029286686,
+        "lat": 27.0341862,
+        "lon": 88.2605365,
+        "tags": {
+          "name": "Darjeeling Guest House",
+          "name:en": "Nepali",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6057686985,
+        "lat": 27.0409038,
+        "lon": 88.2659996,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Dafey Munal Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6059849485,
+        "lat": 27.0449182,
+        "lon": 88.2668709,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "pizza;italian",
+          "name": "Mamta Pizza Place",
+          "phone": "+918967203905"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6091707785,
+        "lat": 27.0377781,
+        "lon": 88.2647159,
+        "tags": {
+          "addr:housenumber": "110",
+          "addr:postcode": "734101",
+          "addr:street": "Gandhi Road",
+          "email": "stay@revolver.in",
+          "internet_access": "wlan",
+          "name": "Revolver",
+          "opening_hours": "Mo-Sa 08:00-18:00; Su 09:00-10:00, 17:00-18:00",
+          "operator": "Asenla Pradhan",
+          "phone": "8371919527",
+          "tourism": "hotel",
+          "website": "https://revolver.in/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6094545285,
+        "lat": 27.037685,
+        "lon": 88.2649624,
+        "tags": {
+          "addr:postcode": "734101",
+          "addr:street": "Gandhi Road",
+          "name": "Diocesan Centre",
+          "name:en": "Diocesan Centre (C.N.I)",
+          "opening_hours": "Mo-Su 09:00-18:00",
+          "operator": "Church of North India",
+          "phone": "9434467784",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6142093887,
+        "lat": 27.0338009,
+        "lon": 88.2605499,
+        "tags": {
+          "name": "Darjeeling guest house",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6274731285,
+        "lat": 27.053937,
+        "lon": 88.2660721,
+        "tags": {
+          "addr:street": "Lebong Hill Cart Road , Below VVA School",
+          "name": "Parvi Homestay (correct location)",
+          "phone": "9382191169",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6435619386,
+        "lat": 27.0483273,
+        "lon": 88.2614183,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Momo Corner"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6499504689,
+        "lat": 27.0436011,
+        "lon": 88.2680137,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Small Restaurants"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6592809386,
+        "lat": 27.0327534,
+        "lon": 88.2568338,
+        "tags": {
+          "name": "OYO 37670",
+          "name:en": "Ava Inn",
+          "name:hi": "Ava Inn",
+          "name:ru": "OYO (не заселяют по цене указанной на букинге)",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6594068186,
+        "lat": 27.0536313,
+        "lon": 88.2576875,
+        "tags": {
+          "name": "Stunning views!",
+          "name:ru": "Чумачечие виды!",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6598188486,
+        "lat": 27.056008,
+        "lon": 88.255082,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Riva restaurant (30-50 rupees for plate)",
+          "name:ru": "Ресторан Riva(30-50 рупий за порцию)"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6598191185,
+        "lat": 27.0417786,
+        "lon": 88.2663491,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Kunga restaurant (Tibetan food)",
+          "name:ru": "Ресторан тибетской кухни"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6660698892,
+        "lat": 27.0415592,
+        "lon": 88.2677795,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:housenumber": "1/7",
+          "addr:postcode": "734101",
+          "addr:street": "Dr. Zakir Hussein Road",
+          "amenity": "restaurant",
+          "coffee": "shop",
+          "cuisine": "regional;coffee_shop;chinese;sandwich",
+          "name": "The Patio Restaurant",
+          "phone": "+91 354 2252916",
+          "restaurant": "cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6660765059,
+        "lat": 27.0448617,
+        "lon": 88.267652,
+        "tags": {
+          "leisure": "park",
+          "name": "Mall Road"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6660775813,
+        "lat": 27.0537171,
+        "lon": 88.259824,
+        "tags": {
+          "leisure": "park",
+          "name": "Nightingale Park"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6660865612,
+        "lat": 27.0423299,
+        "lon": 88.2677648,
+        "tags": {
+          "name": "Mi Lost Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6660972311,
+        "lat": 27.0411916,
+        "lon": 88.2677226,
+        "tags": {
+          "name": "Galaxy Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6718309185,
+        "lat": 27.042414,
+        "lon": 88.2664907,
+        "tags": {
+          "addr:street": "11 Nehru Road",
+          "amenity": "cafe",
+          "name": "Goodricke House of Tea",
+          "opening_hours": "Mo-Su 10:00-18:00"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6743360085,
+        "lat": 27.0536036,
+        "lon": 88.2771354,
+        "tags": {
+          "name": "Benu's Homestay",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6905458085,
+        "lat": 27.0412082,
+        "lon": 88.2658456,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Local Tibetan BLIND DATE top fancy market"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6907508187,
+        "lat": 27.05019,
+        "lon": 88.262275,
+        "tags": {
+          "name": "old hotel overlooking city and tea",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6923806785,
+        "lat": 27.038372,
+        "lon": 88.2670789,
+        "tags": {
+          "name": "Mountain homestay",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7056599386,
+        "lat": 27.0445019,
+        "lon": 88.2679264,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Nathmulls"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7059022385,
+        "lat": 27.0425111,
+        "lon": 88.2668148,
+        "tags": {
+          "amenity": "restaurant",
+          "diet:vegan": "yes",
+          "name": "Hasty Tasty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7059022386,
+        "lat": 27.042457,
+        "lon": 88.2668781,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Himalayan Java Coffee"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7077809685,
+        "lat": 27.0434321,
+        "lon": 88.2679405,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Tashi Delek Tibetian-Chinese Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7220195486,
+        "lat": 27.0435811,
+        "lon": 88.2679267,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "chinese",
+          "name": "Kalden Tibetan Fast Food"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7271605385,
+        "lat": 27.0426932,
+        "lon": 88.2669473,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Himalayan Java Coffee"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7279456285,
+        "lat": 27.0404836,
+        "lon": 88.265563,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "The Park Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8458738317,
+        "lat": 27.0410004,
+        "lon": 88.2665722,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Ramada",
+          "tourism": "hotel",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8497356717,
+        "lat": 27.0437538,
+        "lon": 88.2671744,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Lazeej affair"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8956667484,
+        "lat": 27.025329,
+        "lon": 88.2656381,
+        "tags": {
+          "internet_access": "yes",
+          "rooms": "2",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9721131117,
+        "lat": 27.0370506,
+        "lon": 88.2624442,
+        "tags": {
+          "name": "Zambala Retreat - Anant Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9724379517,
+        "lat": 27.0388858,
+        "lon": 88.2636896,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Mom & Dad's"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9958447775,
+        "lat": 27.0561,
+        "lon": 88.2547652,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Anapoorna Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9958453812,
+        "lat": 27.0365867,
+        "lon": 88.2633927,
+        "tags": {
+          "name": "Swiss Heritage Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10129612518,
+        "lat": 27.0438851,
+        "lon": 88.2674518,
+        "tags": {
+          "amenity": "cafe",
+          "name:en": "Himalayan Java Coffee"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10240084209,
+        "lat": 27.0334509,
+        "lon": 88.2599306,
+        "tags": {
+          "addr:street": "DB Giri Road",
+          "internet_access": "wlan",
+          "name": "Mount Olive Homestay",
+          "opening_hours": "24/7",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10247943759,
+        "lat": 27.043549,
+        "lon": 88.2665413,
+        "tags": {
+          "name": "Central Heritage Resort & Spa",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10247943810,
+        "lat": 27.0417613,
+        "lon": 88.2666066,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "chinese;indian;korean",
+          "name": "Dekevas"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10250759840,
+        "lat": 27.0488029,
+        "lon": 88.265427,
+        "tags": {
+          "name": "Little Tibet Resort",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10252383309,
+        "lat": 27.0514478,
+        "lon": 88.2611132,
+        "tags": {
+          "addr:postcode": "734101",
+          "addr:street": "Hooker Road",
+          "name": "Home at Darjeeling",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10296404909,
+        "lat": 27.0286039,
+        "lon": 88.2570993,
+        "tags": {
+          "name:en": "Guiding Monk",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10556983909,
+        "lat": 27.0403606,
+        "lon": 88.2667278,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:street": "Dr. Zakir Hussein Road",
+          "amenity": "restaurant",
+          "cuisine": "tibetan",
+          "diet:non-vegetarian": "yes",
+          "diet:vegetarian": "yes",
+          "internet_access": "wlan",
+          "name": "Noryang Tibetan Kitchen"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10656644805,
+        "lat": 27.03965,
+        "lon": 88.2646129,
+        "tags": {
+          "amenity": "cafe",
+          "name:en": "Nathmulls"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10766111605,
+        "lat": 27.040774,
+        "lon": 88.2654351,
+        "tags": {
+          "name": "Sumitel Suites & Spa",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10766113905,
+        "lat": 27.0410236,
+        "lon": 88.2653054,
+        "tags": {
+          "name": "Sumitel Suites & Spa",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10827112205,
+        "lat": 27.0204544,
+        "lon": 88.250373,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10827221205,
+        "lat": 27.0373124,
+        "lon": 88.2630036,
+        "tags": {
+          "name": "Neora hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10829030008,
+        "lat": 27.0234935,
+        "lon": 88.2543766,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Yum yum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10829030207,
+        "lat": 27.023721,
+        "lon": 88.2543443,
+        "tags": {
+          "addr:floor": "2",
+          "check_date": "2026-10-07",
+          "level": "2",
+          "name": "Druk Museum",
+          "payment:cards": "no",
+          "payment:cash": "yes",
+          "payment:credit_cards": "no",
+          "payment:debit_cards": "no",
+          "tourism": "museum",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10829575006,
+        "lat": 27.0585708,
+        "lon": 88.2539094,
+        "tags": {
+          "name": "Tomb of Tenzing Norgay",
+          "tourism": "attraction"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10921392405,
+        "lat": 27.0314631,
+        "lon": 88.2602909,
+        "tags": {
+          "addr:street": "Gandhi Road",
+          "name": "Veronica Alpina Homestay",
+          "name:en": "Veronica Alpina",
+          "tourism": "hotel",
+          "website": "https://www.booking.com/hotel/in/veronica-alpina.html"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11175761143,
+        "lat": 27.057635,
+        "lon": 88.2546742,
+        "tags": {
+          "name": "Natural history museum",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11243350337,
+        "lat": 27.0490458,
+        "lon": 88.2667765,
+        "tags": {
+          "addr:postcode": "734101",
+          "addr:street": "Mall Road",
+          "email": "oakden@summithotels.in",
+          "internet_access": "wlan",
+          "name": "सम्मिट ओअक्दें रिसॉर्ट & स्पा, दार्जीलिंग",
+          "name:en": "Summit Oakden Resort & Spa, Darjeeling",
+          "phone": "+913542256289",
+          "tourism": "hotel",
+          "website": "https://www.summithotels.in/oakden-resort-and-spa-darjeeling/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11361584769,
+        "lat": 27.0391089,
+        "lon": 88.2657751,
+        "tags": {
+          "amenity": "cafe",
+          "diet:vegetarian": "yes",
+          "name": "Sid's cafe",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11361904769,
+        "lat": 27.0462719,
+        "lon": 88.2669991,
+        "tags": {
+          "name": "Hotel Alice Villa",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11363675469,
+        "lat": 27.0439954,
+        "lon": 88.2654259,
+        "tags": {
+          "highway": "bus_stop",
+          "name": "Shared Jeeps to Kalimpong"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11739195677,
+        "lat": 27.0398501,
+        "lon": 88.2631426,
+        "tags": {
+          "addr:postcode": "734101",
+          "addr:street": "Guddy Road",
+          "email": "hiddenmonkeystays@gmail.com",
+          "name": "Hidden Monkey",
+          "opening_hours": "24/7",
+          "phone": "+918945006683",
+          "tourism": "hostel",
+          "website": "https://www.hiddenmonkeystays.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949481803,
+        "lat": 27.0161716,
+        "lon": 88.2469874,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Wind Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949509338,
+        "lat": 27.0162603,
+        "lon": 88.2468589,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Misty Mountain Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949519261,
+        "lat": 27.0169721,
+        "lon": 88.2465205,
+        "tags": {
+          "name": "Hotel Mountain Valley",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949531843,
+        "lat": 27.0335523,
+        "lon": 88.2584068,
+        "tags": {
+          "name": "Hotel Dewachen Retreat",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949532398,
+        "lat": 27.0169036,
+        "lon": 88.2464541,
+        "tags": {
+          "name": "Atithi Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949532399,
+        "lat": 27.0170756,
+        "lon": 88.2466216,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Blue Pine Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949532603,
+        "lat": 27.0162752,
+        "lon": 88.2467448,
+        "tags": {
+          "name": "Hotel Good Morning",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949545605,
+        "lat": 27.0172194,
+        "lon": 88.2468856,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Norgima Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949549133,
+        "lat": 27.0325015,
+        "lon": 88.2573483,
+        "tags": {
+          "name": "Sushma Villa",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949550001,
+        "lat": 27.0194005,
+        "lon": 88.253118,
+        "tags": {
+          "name": "Hotel Hill Grand Himalaya",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949550665,
+        "lat": 27.057024,
+        "lon": 88.2536636,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Resturent Nyemaz"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11949552877,
+        "lat": 27.0350159,
+        "lon": 88.2604062,
+        "tags": {
+          "name": "Traveller's Paradise",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12369403576,
+        "lat": 27.0237045,
+        "lon": 88.2543106,
+        "tags": {
+          "addr:floor": "1",
+          "amenity": "cafe",
+          "check_date": "2026-10-07",
+          "level": "1",
+          "name": "Dali Monastery Café",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12374150369,
+        "lat": 27.0396316,
+        "lon": 88.2653334,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Soaltee"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12431353003,
+        "lat": 27.0436008,
+        "lon": 88.267905,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Tashi Doma Momo Shop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12431361717,
+        "lat": 27.0413141,
+        "lon": 88.2675983,
+        "tags": {
+          "name": "Sher Bengal",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12431365016,
+        "lat": 27.0414074,
+        "lon": 88.2676184,
+        "tags": {
+          "name": "Hotel Hilltop and Restaurant",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12434035591,
+        "lat": 27.0414855,
+        "lon": 88.2673908,
+        "tags": {
+          "name": "Hideout",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12434098697,
+        "lat": 27.0401764,
+        "lon": 88.2670809,
+        "tags": {
+          "name": "Tara's Circle",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12438224801,
+        "lat": 27.0398962,
+        "lon": 88.2640607,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Mellow Fellow Hostel Darjeeling",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12492265363,
+        "lat": 27.0401607,
+        "lon": 88.2670933,
+        "tags": {
+          "name": "Tara's Circle Hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12745304102,
+        "lat": 26.998534,
+        "lon": 88.2698756,
+        "tags": {
+          "name": "Caretaker's Quarter",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13355358001,
+        "lat": 27.041825,
+        "lon": 88.2663051,
+        "tags": {
+          "name": "Avianna Seven Seas",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13842629459,
+        "lat": 27.0443021,
+        "lon": 88.2666511,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:district": "Darjeeling",
+          "addr:housenumber": "12/1",
+          "addr:postcode": "734101",
+          "addr:street": "Robertson Road",
+          "internet_access": "yes",
+          "internet_access:fee": "customers",
+          "name": "Hotel Polynia",
+          "rooms": "0",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14216475418,
+        "lat": 27.0554115,
+        "lon": 88.2564996,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:district": "Darjeeling",
+          "addr:housenumber": "32",
+          "addr:postcode": "734101",
+          "addr:street": "Lebong Cart Road",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "Bubble Beds Darjeeling",
+          "phone": "8100094453",
+          "reservation": "recommended",
+          "rooms": "10",
+          "tourism": "hostel",
+          "website": "bubblebeds.in"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14255268642,
+        "lat": 27.0158316,
+        "lon": 88.2479192,
+        "tags": {
+          "amenity": "fast_food",
+          "check_date": "2026-10-06",
+          "name": "Jojo Fast Food"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14255268643,
+        "lat": 27.0159924,
+        "lon": 88.247594,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2026-10-06",
+          "name": "Golay",
+          "payment:cash": "yes",
+          "payment:upi": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14255268644,
+        "lat": 27.0161281,
+        "lon": 88.2474147,
+        "tags": {
+          "amenity": "fast_food",
+          "check_date": "2026-10-06",
+          "name": "Fast Food Corner",
+          "payment:cash": "yes",
+          "payment:upi": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14287804933,
+        "lat": 27.0250832,
+        "lon": 88.2380271,
+        "tags": {
+          "addr:city": "Darjeeling",
+          "addr:district": "Darjeeling",
+          "addr:postcode": "734102",
+          "addr:street": "Rock Garden Rd, Darjeeling, Bloomfield Tea Garden, West Bengal",
+          "description": "Picturesque park featuring cascading waterfalls and lush landscaped gardens.",
+          "ele": "1750",
+          "fee": "yes",
+          "name": "Rock Garden",
+          "opening_hours": "Monday-Sunday 8:00-17:00",
+          "operator": "Goverment Of West Bengal",
+          "start_date": "1994-10-04",
+          "tourism": "attraction",
+          "wikidata": "Q7354433",
+          "wikipedia": "en:Rock Garden, Darjeeling"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14385605812,
+        "lat": 27.0233743,
+        "lon": 88.2544011,
+        "tags": {
+          "addr:floor": "G",
+          "amenity": "restaurant",
+          "check_date": "2026-10-07",
+          "internet_access": "no",
+          "level": "0",
+          "name": "Welcome Restaurant",
+          "payment:cards": "no",
+          "payment:cash": "yes",
+          "payment:credit_cards": "no",
+          "payment:debit_cards": "no",
+          "payment:upi": "yes",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14385605814,
+        "lat": 27.038446,
+        "lon": 88.2633663,
+        "tags": {
+          "addr:floor": "G",
+          "amenity": "cafe",
+          "check_date": "2026-10-07",
+          "level": "0",
+          "name": "Toy Train Cafe",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "way",
+        "id": 198304820,
+        "center": {
+          "lat": 27.0278171,
+          "lon": 88.255761
+        },
+        "nodes": [
+          5128358386,
+          5128358385,
+          2084544350,
+          5500916933,
+          5500916932,
+          2084522608,
+          2084544420,
+          5500916931,
+          5500916930,
+          5500916929,
+          3433749032,
+          5500916928,
+          2084544326,
+          2084544442,
+          3560449718,
+          2084544355,
+          3676241973,
+          2084544367,
+          3676241972,
+          2084544454,
+          2084544458,
+          2084544461,
+          5500662994,
+          5500662993,
+          5500662992,
+          3676274865,
+          5500662997,
+          2084544336,
+          5500662998,
+          2084544320,
+          3585338038,
+          3585338039,
+          2084544403,
+          2084544352,
+          2084544313,
+          2084544449,
+          2084544347,
+          2084544375,
+          3433644800,
+          3433644803,
+          3433644811,
+          5500527059,
+          5500527060,
+          2084544459,
+          5500527058,
+          2084544333,
+          5500527057,
+          2084544410,
+          2084544381,
+          3433642892,
+          2084544316,
+          2084544317,
+          2084544331,
+          2084544414,
+          2084544364,
+          2084544323,
+          2084544450,
+          2084544422,
+          2084544356,
+          2084544457,
+          2084544325,
+          2084544329,
+          2084544338,
+          2084544365,
+          2084544318,
+          2084544337,
+          2084544455,
+          2084544332,
+          2084544390,
+          3215084455,
+          3433642867,
+          2084544328,
+          3215084456,
+          2084544341,
+          2084544359,
+          2084544369,
+          2084544418,
+          2084544417,
+          2084544407,
+          2084544436,
+          3215088581,
+          11826249839,
+          2084544398,
+          2084544406,
+          2084544351,
+          3215088583,
+          3215088584,
+          2084544462,
+          2084544343,
+          2084544376,
+          2084544426,
+          2084544399,
+          2084544339,
+          3215088585,
+          5480800611,
+          5480800609,
+          5480800610,
+          2084544353,
+          2084544360,
+          2084544373,
+          5480800618,
+          2084544453,
+          5480800617,
+          5480800616,
+          2084544456,
+          2084544460,
+          5480800623,
+          2084544334,
+          2575504798,
+          2575504796,
+          2575504789,
+          5480800629,
+          2084544348,
+          2575504795,
+          2084544345,
+          5480800634,
+          2084544393,
+          5480800635,
+          5480800636,
+          2084544380,
+          5480800637,
+          5480800638,
+          2084544391,
+          3215088580,
+          2575504781,
+          2084544396,
+          12641859722,
+          2084544402,
+          2575504774,
+          2084544412,
+          2084544312,
+          2084544321,
+          3215088586,
+          5480800649,
+          2084544324,
+          3215088576,
+          2084544327,
+          3215080284,
+          14334779656,
+          2084544430,
+          14334779657,
+          2575504758
+        ],
+        "tags": {
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 251313358,
+        "center": {
+          "lat": 27.016317,
+          "lon": 88.2476129
+        },
+        "nodes": [
+          2084544349,
+          2084544354
+        ],
+        "tags": {
+          "bridge": "yes",
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "layer": "1",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 315337649,
+        "center": {
+          "lat": 27.0088093,
+          "lon": 88.2544265
+        },
+        "nodes": [
+          13072779987,
+          2084544357,
+          14334781971,
+          2084544358,
+          2084544361,
+          2084544362,
+          2084544363,
+          2084544366,
+          5456665341,
+          5456665342,
+          14334782027,
+          2084544368,
+          5456665343,
+          2084544371,
+          5456665344,
+          2084544372,
+          2084544374,
+          5456665345,
+          2084544319,
+          2084544377,
+          5456665346,
+          5456665347,
+          2084544378,
+          2084544419,
+          5456808603,
+          5456808604,
+          2084544421,
+          5456808605,
+          5456808606,
+          5456808607,
+          2084544423,
+          5456808608,
+          2084544424,
+          5456665322,
+          5456808609,
+          2084544425,
+          5456808610,
+          2084544428,
+          2084544429,
+          5456665323,
+          5456665324,
+          2084544427,
+          2084544434,
+          2084544438,
+          5456665328,
+          2084544440,
+          5456665325,
+          2084544444,
+          5456665326,
+          5456665327,
+          13319152392,
+          2084544451,
+          5456665329,
+          13319152393,
+          2084544452,
+          5456665331,
+          13319152396,
+          2084544379,
+          13319152394,
+          5456665330,
+          13319152395,
+          13319152399,
+          13319152261,
+          2084544383,
+          13319152397,
+          13319152400,
+          13319152262,
+          2084544385,
+          13319152398,
+          5456665332,
+          5456665333,
+          2084544389,
+          2084544392,
+          3214501883,
+          2084544394,
+          2084544395,
+          2084544397,
+          2084544400,
+          2084544401,
+          2084544405,
+          3214501881,
+          2084544404,
+          2084544408,
+          2084544409,
+          2084544411,
+          2084544415,
+          2084544416,
+          2084544413,
+          2084544315,
+          2084544384,
+          2084544382,
+          3214501886,
+          11271106462,
+          2084544386,
+          2084544387,
+          2084544388,
+          3214406504,
+          3214406462,
+          11271106461,
+          3214501884,
+          3214406512,
+          3214405050,
+          5448069063,
+          3214406468,
+          3214406519,
+          3214406467,
+          5448069061,
+          3214406472,
+          5448069060,
+          3214406500,
+          3214406506,
+          3214406491,
+          3214406479,
+          3214406502,
+          5448069058,
+          3214406482,
+          3214406496,
+          3214406480,
+          3214406492,
+          5448069057,
+          3214406477,
+          3214406478,
+          5448069050,
+          3214405056,
+          5448069051,
+          3214405039,
+          5552024297,
+          3214406493,
+          5552024298,
+          3214405040,
+          3214406520,
+          2727293075,
+          3214406461,
+          3214405042,
+          5552024299,
+          3214405041,
+          3214406476,
+          5448069048,
+          3214405051,
+          5552024296,
+          3214406516,
+          3214406503,
+          3214405047,
+          5552024295,
+          3214406505,
+          3214405059,
+          3214405058,
+          3214406471,
+          3214406470,
+          3214405043,
+          3214406487,
+          3214406481,
+          3214406514,
+          3214405055,
+          3214406510,
+          3214406517,
+          3214406499,
+          3214406508,
+          3214406515,
+          3214405045,
+          3214410920,
+          3214410937,
+          3214410929,
+          3214410910,
+          3214410933,
+          3214410906,
+          3214410924,
+          3214410912,
+          3214410915,
+          3214410931,
+          3214410921,
+          3214410934,
+          3214489756,
+          3214490563,
+          3214490412,
+          3214489700,
+          3214490456,
+          3214490368,
+          3214490398,
+          3214489758,
+          3214489696
+        ],
+        "tags": {
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 349463296,
+        "center": {
+          "lat": 27.0534731,
+          "lon": 88.260115
+        },
+        "nodes": [
+          3553323141,
+          3553323142,
+          3553323143,
+          3553323144,
+          3553323145,
+          3553323146,
+          3553323147,
+          3553323148,
+          3553323149,
+          3553323150,
+          4167048792,
+          3553323152,
+          3553323153,
+          3553323154,
+          3553323163,
+          3553323155,
+          3553323141
+        ],
+        "tags": {
+          "leisure": "park",
+          "name": "Shrubbery Park"
+        }
+      },
+      {
+        "type": "way",
+        "id": 350287831,
+        "center": {
+          "lat": 27.0388777,
+          "lon": 88.2645639
+        },
+        "nodes": [
+          3560277260,
+          3560277261,
+          3560277262,
+          3560277263,
+          5500916775,
+          3560277268,
+          3560277269,
+          3560277270,
+          3560277271,
+          3560277272,
+          3560277273,
+          3560277274,
+          3560277275,
+          3560277276,
+          3560277260
+        ],
+        "tags": {
+          "leisure": "park",
+          "name": "Children's Park"
+        }
+      },
+      {
+        "type": "way",
+        "id": 350313649,
+        "center": {
+          "lat": 27.016657,
+          "lon": 88.2471348
+        },
+        "nodes": [
+          4736555803,
+          14334782019,
+          4736555804,
+          4736555806,
+          4736555787,
+          4736555807,
+          4736555799,
+          4736555791,
+          4736555792,
+          4736555788,
+          14334782015,
+          14334782016,
+          14334782014,
+          4736555790,
+          14334782013,
+          14334782017,
+          14334782012,
+          14334782018,
+          14334782007,
+          14334782011,
+          4736555796,
+          14334782010,
+          4736555798,
+          14334782009,
+          4736555793,
+          14334782008,
+          4736555794,
+          4736555803
+        ],
+        "tags": {
+          "leisure": "park",
+          "name": "Batasia Eco Garden"
+        }
+      },
+      {
+        "type": "way",
+        "id": 352746933,
+        "center": {
+          "lat": 27.0392812,
+          "lon": 88.2651755
+        },
+        "nodes": [
+          3585184091,
+          3585184092,
+          3585206493,
+          3585206494,
+          3585184091
+        ],
+        "tags": {
+          "building": "yes",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 352746947,
+        "center": {
+          "lat": 27.040381,
+          "lon": 88.2650649
+        },
+        "nodes": [
+          3560266493,
+          3585206530,
+          3585206531,
+          5500915997,
+          5500915996,
+          3585206532,
+          3585206535,
+          3585206536,
+          3585206538,
+          5500915998,
+          3560266494,
+          3560266493
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Bimal Gurung Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 352750851,
+        "center": {
+          "lat": 27.0404409,
+          "lon": 88.26547
+        },
+        "nodes": [
+          3585232479,
+          5500915994,
+          5500915995,
+          5500915992,
+          5500915993,
+          3585232480,
+          3585232481,
+          3585232482,
+          3585232479
+        ],
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "name": "Park Restaurant"
+        }
+      },
+      {
+        "type": "way",
+        "id": 352754270,
+        "center": {
+          "lat": 27.040961,
+          "lon": 88.2652844
+        },
+        "nodes": [
+          3585284034,
+          3585284035,
+          3585284036,
+          3585284037,
+          3585284038,
+          3585284039,
+          3585284034
+        ],
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "name": "New Dish restaurant"
+        }
+      },
+      {
+        "type": "way",
+        "id": 352754282,
+        "center": {
+          "lat": 27.0394843,
+          "lon": 88.2641269
+        },
+        "nodes": [
+          3585284198,
+          3585284199,
+          3585284200,
+          5500916779,
+          5500916778,
+          3585284201,
+          3585284198
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Pradhan Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 357091967,
+        "center": {
+          "lat": 27.0349993,
+          "lon": 88.2606772
+        },
+        "nodes": [
+          3624615582,
+          3624615583,
+          3624615584,
+          3624615585,
+          3624615582
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Snowview Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 538799073,
+        "center": {
+          "lat": 27.0083453,
+          "lon": 88.2567037
+        },
+        "nodes": [
+          5214662023,
+          5214662022,
+          5214662021,
+          5214661820,
+          5214662023
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Mount Lungta Boutique Hotel & Spa",
+          "tourism": "hotel",
+          "website": "https://www.mounthotels.in/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 570022117,
+        "center": {
+          "lat": 27.0180564,
+          "lon": 88.2525193
+        },
+        "nodes": [
+          5480804333,
+          5480804332,
+          13356009141,
+          5480804331,
+          12885983840,
+          5480804333
+        ],
+        "tags": {
+          "air_conditioning": "no",
+          "beds": "18",
+          "building": "yes",
+          "guest_house": "hostel",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
+          "name": "Trippers Hostel",
+          "rooms": "3",
+          "tourism": "hostel",
+          "website": "https://www.trippershostel.net"
+        }
+      },
+      {
+        "type": "way",
+        "id": 570022120,
+        "center": {
+          "lat": 27.0183793,
+          "lon": 88.2518692
+        },
+        "nodes": [
+          5480804345,
+          5480804344,
+          5480804343,
+          14334782123,
+          5480804342,
+          5480804345
+        ],
+        "tags": {
+          "building": "yes",
+          "building:levels": "4",
+          "name": "Begonia Homestay",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "way",
+        "id": 572594489,
+        "center": {
+          "lat": 27.0374178,
+          "lon": 88.2628586
+        },
+        "nodes": [
+          5500916818,
+          5500916819,
+          5500916820,
+          5500916921,
+          5500916929,
+          5500916925,
+          5500916924,
+          5500916923,
+          5500916922
+        ],
+        "tags": {
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 572594493,
+        "center": {
+          "lat": 27.0378628,
+          "lon": 88.2630176
+        },
+        "nodes": [
+          5500916931,
+          5500916927,
+          5500916926,
+          5500916932
+        ],
+        "tags": {
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1273526713,
+        "center": {
+          "lat": 27.032433,
+          "lon": 88.2560797
+        },
+        "nodes": [
+          11826222624,
+          11826222625,
+          11826222626,
+          11826222627,
+          11826222628,
+          11826222629,
+          11826222630,
+          11826222631,
+          11826222632,
+          11826222633,
+          11826222634,
+          11826222624
+        ],
+        "tags": {
+          "leisure": "park"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1363391783,
+        "center": {
+          "lat": 27.0458906,
+          "lon": 88.2668222
+        },
+        "nodes": [
+          12623847728,
+          12623847729,
+          12623847730,
+          12623847731,
+          12623847740,
+          12623847732,
+          12623847733,
+          12623847734,
+          12623847735,
+          12623847736,
+          12623847737,
+          12623847738,
+          12623847739,
+          12623847728
+        ],
+        "tags": {
+          "barrier": "fence",
+          "email": "reservations@elginhotels.com",
+          "name": "The Elgin",
+          "phone": "+913340646300",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1363393827,
+        "center": {
+          "lat": 27.0460737,
+          "lon": 88.2676141
+        },
+        "nodes": [
+          12623846769,
+          12623846770,
+          12623846771,
+          12623846772,
+          12623846773,
+          12623846774,
+          12623846775,
+          12623846776,
+          12623846777,
+          12623846778,
+          12623846792,
+          12623846779,
+          12623846780,
+          12623846781,
+          12623846782,
+          12623846783,
+          12623846784,
+          12623846785,
+          12623846786,
+          12623846787,
+          12623846790,
+          12623846788,
+          12623846789,
+          12623846769
+        ],
+        "tags": {
+          "barrier": "fence",
+          "name": "Windamere Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1422510221,
+        "center": {
+          "lat": 27.0166584,
+          "lon": 88.2472317
+        },
+        "nodes": [
+          2575504758,
+          14334779663,
+          2575504750,
+          14334779665,
+          2575504744,
+          14334779664,
+          2575504746,
+          14334779662,
+          4736555801,
+          4736555805,
+          14334779661,
+          14334779660,
+          2575504764,
+          14334779659,
+          2575504762,
+          14334779658,
+          2575504756,
+          14334779668,
+          14334779669,
+          14334779670,
+          2575504742,
+          14334779672,
+          2575504736,
+          14334779671,
+          14334779676,
+          2575504732,
+          14334779673,
+          2575504729,
+          14334779674,
+          14334779675,
+          2575504727,
+          2575504726,
+          14334779666,
+          5456941216,
+          14334779652,
+          2575504724,
+          2575504725,
+          14334779667,
+          4736555785,
+          5456941217,
+          14334779653,
+          4736555808,
+          4736555786,
+          14334779654,
+          4736555809,
+          14334779655,
+          4736555797,
+          5456941218,
+          14334781950,
+          4736555795,
+          4736555800,
+          4736555802,
+          4736555789,
+          14334781979,
+          2575504754,
+          2084544340,
+          2575504739,
+          14334781978,
+          4736552555,
+          14334781977,
+          14334781976,
+          2084544342,
+          14334781975,
+          4736552554,
+          14334781974,
+          14334781731,
+          2575504733,
+          14334781973,
+          2084544344,
+          14334781734,
+          2575504730,
+          4736561191,
+          14334781972,
+          2084544349
+        ],
+        "tags": {
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1422510222,
+        "center": {
+          "lat": 27.0162142,
+          "lon": 88.2477061
+        },
+        "nodes": [
+          2084544354,
+          13072779987
+        ],
+        "tags": {
+          "electrified": "no",
+          "gauge": "610",
+          "historic": "yes",
+          "name": "Darjeeling Himalayan Railway",
+          "railway": "narrow_gauge",
+          "ref": "DHR",
+          "source": "GPS"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1573794038,
+        "center": {
+          "lat": 27.0432596,
+          "lon": 88.2665534
+        },
+        "nodes": [
+          14334782140,
+          14334782137,
+          14334782136,
+          14334782138,
+          14334782139,
+          14334782140
+        ],
+        "tags": {
+          "building": "hotel",
+          "building:levels": "4",
+          "name": "Hotel Sonar Bangla",
+          "tourism": "hotel"
+        }
+      }
+    ]
+  }
+}

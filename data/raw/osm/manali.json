@@ -1,0 +1,5030 @@
+{
+  "retrieved_at": "2026-12-12T14:50:21.797258+00:00",
+  "query": "\n    [out:json][timeout:90];\n    (\n        nwr[\"tourism\"~\"^(attraction|museum|viewpoint|hotel|hostel|guest_house)$\"]\n        (around:5000,32.2396,77.1887);\n\n        nwr[\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|nightclub|bicycle_rental|motorcycle_rental|car_rental|bus_station|taxi)$\"]\n        (around:5000,32.2396,77.1887);\n\n        nwr[\"historic\"]\n        (around:5000,32.2396,77.1887);\n\n        nwr[\"leisure\"=\"park\"]\n        (around:5000,32.2396,77.1887);\n\n        nwr[\"highway\"=\"bus_stop\"]\n        (around:5000,32.2396,77.1887);\n\n        nwr[\"railway\"=\"station\"]\n        (around:5000,32.2396,77.1887);\n    );\n    out center;\n    ",
+  "data": {
+    "version": 0.6,
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "osm3s": {
+      "timestamp_osm_base": "2026-12-12T14:48:51Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    },
+    "elements": [
+      {
+        "type": "node",
+        "id": 527745622,
+        "lat": 32.2676207,
+        "lon": 77.1870793,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "multi",
+          "name": "Rangoli Cafe & Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 796867271,
+        "lat": 32.2438349,
+        "lon": 77.1895047,
+        "tags": {
+          "amenity": "taxi"
+        }
+      },
+      {
+        "type": "node",
+        "id": 860850927,
+        "lat": 32.2424756,
+        "lon": 77.1893434,
+        "tags": {
+          "leisure": "park",
+          "name": "Van Vihar Manali (Gate 1)"
+        }
+      },
+      {
+        "type": "node",
+        "id": 876184612,
+        "lat": 32.273765,
+        "lon": 77.1764517,
+        "tags": {
+          "amenity": "cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 884337185,
+        "lat": 32.2570747,
+        "lon": 77.1776684,
+        "tags": {
+          "name": "Cottage Cold Corner",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 884366720,
+        "lat": 32.2741644,
+        "lon": 77.1868931,
+        "tags": {
+          "amenity": "cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 895749069,
+        "lat": 32.2560042,
+        "lon": 77.1782983,
+        "tags": {
+          "name": "Tiger Eye guest house",
+          "tourism": "guest_house",
+          "website": "http://www.tigereyeadventure.com/tigereyeguesthouse.html"
+        }
+      },
+      {
+        "type": "node",
+        "id": 905177002,
+        "lat": 32.2552513,
+        "lon": 77.1834513,
+        "tags": {
+          "name": "Appleview Guesthouse",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 927669901,
+        "lat": 32.2522728,
+        "lon": 77.180156,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Casa Bella Vista",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 928848394,
+        "lat": 32.2549804,
+        "lon": 77.1770244,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-17",
+          "name": "Drifters Cafe and Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 928848395,
+        "lat": 32.2648998,
+        "lon": 77.1877289,
+        "tags": {
+          "check_date": "2025-06-18",
+          "name": "Valley of the Gods",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1040098122,
+        "lat": 32.2513887,
+        "lon": 77.1751818,
+        "tags": {
+          "name": "Snowcrests Manor",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1425542896,
+        "lat": 32.2513851,
+        "lon": 77.1796022,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:postcode": "175131",
+          "name": "Highland",
+          "phone": "+91 1902 252399",
+          "tourism": "hotel",
+          "website": "https://www.hotelhighlandmanali.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1500999117,
+        "lat": 32.2619048,
+        "lon": 77.1897709,
+        "tags": {
+          "addr:housename": "Rose Garden",
+          "addr:postcode": "175131",
+          "addr:street": "Village Vashisht",
+          "amenity": "restaurant",
+          "cuisine": "italian",
+          "name": "Rose Garden Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1940337596,
+        "lat": 32.2649358,
+        "lon": 77.1877723,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-17",
+          "name": "German Bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1940337605,
+        "lat": 32.2657495,
+        "lon": 77.1876769,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-18",
+          "name": "German Bakery"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1940337623,
+        "lat": 32.2649149,
+        "lon": 77.1877675,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Sharma Chaat Bhandar"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1968289724,
+        "lat": 32.2643554,
+        "lon": 77.1879028,
+        "tags": {
+          "name": "Sonam Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2086705002,
+        "lat": 32.1988705,
+        "lon": 77.202306,
+        "tags": {
+          "historic": "monument",
+          "name": "Gayatri Mata Temple"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2286261370,
+        "lat": 32.2548312,
+        "lon": 77.1757623,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691254,
+        "lat": 32.2435721,
+        "lon": 77.1869736,
+        "tags": {
+          "name": "Ambika",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691255,
+        "lat": 32.2540633,
+        "lon": 77.1792613,
+        "tags": {
+          "name": "Anand",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691256,
+        "lat": 32.2540882,
+        "lon": 77.1778166,
+        "tags": {
+          "name": "Apple Villa",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691257,
+        "lat": 32.2536138,
+        "lon": 77.1768968,
+        "tags": {
+          "check_date": "2025-06-17",
+          "name": "Ashok Mayur",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691258,
+        "lat": 32.2541492,
+        "lon": 77.1776183,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Majnona"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691260,
+        "lat": 32.2528947,
+        "lon": 77.1796708,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Blue Elephant Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691261,
+        "lat": 32.246362,
+        "lon": 77.1891291,
+        "tags": {
+          "name": "Blue Heaven",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691262,
+        "lat": 32.2544135,
+        "lon": 77.1772961,
+        "tags": {
+          "check_date": "2025-06-17",
+          "name": "Brahma",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691263,
+        "lat": 32.2474448,
+        "lon": 77.1835452,
+        "tags": {
+          "name": "Broadways Inn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691264,
+        "lat": 32.2527346,
+        "lon": 77.1793947,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe 1947"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691265,
+        "lat": 32.2463157,
+        "lon": 77.1891661,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe Amigos"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691266,
+        "lat": 32.2525618,
+        "lon": 77.1800353,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe Spicy Salsa"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691267,
+        "lat": 32.245755,
+        "lon": 77.1848856,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Chai Shop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691268,
+        "lat": 32.2441052,
+        "lon": 77.1893938,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Chandra Bhaga",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691269,
+        "lat": 32.2431514,
+        "lon": 77.1890688,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Chelsea",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691270,
+        "lat": 32.2504151,
+        "lon": 77.180379,
+        "tags": {
+          "name": "Devidyar",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691271,
+        "lat": 32.2474772,
+        "lon": 77.1818699,
+        "tags": {
+          "name": "Dhungri Huts",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691272,
+        "lat": 32.2434063,
+        "lon": 77.188855,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Diamond",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691273,
+        "lat": 32.2543451,
+        "lon": 77.1773756,
+        "tags": {
+          "check_date": "2025-06-17",
+          "name": "Dragon",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691274,
+        "lat": 32.2464076,
+        "lon": 77.1875187,
+        "tags": {
+          "name": "Dribu",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691275,
+        "lat": 32.2435067,
+        "lon": 77.1868121,
+        "tags": {
+          "name": "Dulbul",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691277,
+        "lat": 32.2540778,
+        "lon": 77.1773704,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Ever Green Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691278,
+        "lat": 32.2510272,
+        "lon": 77.1808614,
+        "tags": {
+          "name": "Forest Rest House",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691279,
+        "lat": 32.2454131,
+        "lon": 77.1878393,
+        "tags": {
+          "name": "Gandhra",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691280,
+        "lat": 32.2529906,
+        "lon": 77.179581,
+        "tags": {
+          "name": "Gaurav",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691281,
+        "lat": 32.2548744,
+        "lon": 77.1770418,
+        "tags": {
+          "name": "Bayith",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691282,
+        "lat": 32.2538186,
+        "lon": 77.1770483,
+        "tags": {
+          "name": "Giri Raj",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691283,
+        "lat": 32.253749,
+        "lon": 77.1769142,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-16",
+          "cuisine": "indian;italian;international",
+          "internet_access": "wlan",
+          "name": "Rendez-Vous",
+          "name:en": "Rendezvous",
+          "opening_hours": "Mo-Su 08:30-23:45",
+          "phone": "+919049127936"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691284,
+        "lat": 32.24969,
+        "lon": 77.1801207,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Green Forest Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691285,
+        "lat": 32.2459848,
+        "lon": 77.1881622,
+        "tags": {
+          "name": "Green Park",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691286,
+        "lat": 32.2455596,
+        "lon": 77.1859809,
+        "tags": {
+          "air_conditioning": "no",
+          "name": "Greenland",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691288,
+        "lat": 32.2453473,
+        "lon": 77.1824338,
+        "tags": {
+          "name": "Hadimba Cottages",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691289,
+        "lat": 32.2471322,
+        "lon": 77.1843964,
+        "tags": {
+          "air_conditioning": "no",
+          "name": "Hadimba Palace",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691290,
+        "lat": 32.2501567,
+        "lon": 77.1804304,
+        "tags": {
+          "name": "Hadimba Way",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691291,
+        "lat": 32.2543878,
+        "lon": 77.1771774,
+        "tags": {
+          "amenity": "pub",
+          "name": "The Shed",
+          "name:en": "The Shed"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691292,
+        "lat": 32.2442904,
+        "lon": 77.189375,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Highway Inn",
+          "tourism": "hotel",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691293,
+        "lat": 32.2431822,
+        "lon": 77.1888448,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Hill Queen",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691294,
+        "lat": 32.2461579,
+        "lon": 77.1873728,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "name": "Hilltop",
+          "phone": "+91-9015009698",
+          "tourism": "hotel",
+          "website": "https://www.hotelhilltopmanali.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691295,
+        "lat": 32.2452324,
+        "lon": 77.1821751,
+        "tags": {
+          "name": "Himalayan Resort",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691296,
+        "lat": 32.2443755,
+        "lon": 77.1871076,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:postcode": "175131",
+          "email": "himgirimanali@gmail.com",
+          "name": "Himgiri",
+          "phone": "+91 98160-83161",
+          "tourism": "hotel",
+          "website": "https://hotelhimgirimanali.in"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691297,
+        "lat": 32.2525448,
+        "lon": 77.1790908,
+        "tags": {
+          "check_date": "2025-06-18",
+          "name": "Hotel Dream River",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691298,
+        "lat": 32.2535637,
+        "lon": 77.1801575,
+        "tags": {
+          "name": "Hotel Dreamland",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691299,
+        "lat": 32.2448929,
+        "lon": 77.1823218,
+        "tags": {
+          "name": "Hotel Grand View",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691300,
+        "lat": 32.2508259,
+        "lon": 77.1805687,
+        "tags": {
+          "name": "Hotel Kalpna",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691301,
+        "lat": 32.2511414,
+        "lon": 77.1805623,
+        "tags": {
+          "name": "Hotel Rajhans",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691303,
+        "lat": 32.2461644,
+        "lon": 77.183023,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "italian",
+          "name": "Il Forno"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691304,
+        "lat": 32.246785,
+        "lon": 77.1841615,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:postcode": "175131",
+          "addr:street": "Hadimba Road",
+          "air_conditioning": "no",
+          "email": "info@ishaanresortsmanali.in",
+          "name": "Ishaan Resorts",
+          "phone": "+91 98160-42424",
+          "rooms": "40",
+          "tourism": "hotel",
+          "website": "https://ishaanresortsmanali.in"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691305,
+        "lat": 32.2475124,
+        "lon": 77.1845053,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:postcode": "175131",
+          "addr:street": "Way to Hadimba",
+          "air_conditioning": "no",
+          "email": "hoteljubilantmanali.005@gmail.com",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "Jubilant Regency",
+          "rooms": "16",
+          "tourism": "hotel",
+          "website": "https://hoteljubilantmanali.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691306,
+        "lat": 32.2460213,
+        "lon": 77.1877551,
+        "tags": {
+          "name": "Kanchan",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691307,
+        "lat": 32.2433573,
+        "lon": 77.1890142,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Karma",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691308,
+        "lat": 32.2526563,
+        "lon": 77.1792555,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe melange"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691309,
+        "lat": 32.2433553,
+        "lon": 77.1890711,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Keylinga",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691310,
+        "lat": 32.2433221,
+        "lon": 77.1874895,
+        "tags": {
+          "name": "Kimkaksh",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691311,
+        "lat": 32.2540116,
+        "lon": 77.1770481,
+        "tags": {
+          "name": "Kishor",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691312,
+        "lat": 32.2461829,
+        "lon": 77.1882714,
+        "tags": {
+          "name": "Koyal",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691313,
+        "lat": 32.2551246,
+        "lon": 77.1770328,
+        "tags": {
+          "check_date": "2025-06-17",
+          "name": "Krishna",
+          "name:en": "Krishna",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691314,
+        "lat": 32.249848,
+        "lon": 77.1801513,
+        "tags": {
+          "name": "Kunal",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691315,
+        "lat": 32.245393,
+        "lon": 77.1899455,
+        "tags": {
+          "name": "Kunzam",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691316,
+        "lat": 32.2538456,
+        "lon": 77.1782709,
+        "tags": {
+          "name": "Laxmi",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691317,
+        "lat": 32.253045,
+        "lon": 77.1767053,
+        "tags": {
+          "addr:street": "Manu Temple Rd",
+          "amenity": "restaurant",
+          "name": "The Lazy Dog Lounge",
+          "phone": "+91 70182 28644",
+          "website": "https://www.facebook.com/TheLazyDogManali"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691318,
+        "lat": 32.2534018,
+        "lon": 77.1774015,
+        "tags": {
+          "name": "Manali Yes Please",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691319,
+        "lat": 32.2465443,
+        "lon": 77.1892054,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Moms Kitchen"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691320,
+        "lat": 32.2441185,
+        "lon": 77.1893951,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Monarch",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691321,
+        "lat": 32.2527217,
+        "lon": 77.1781457,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-18",
+          "name": "Moon Dance Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691322,
+        "lat": 32.2434474,
+        "lon": 77.1866862,
+        "tags": {
+          "name": "Mount View",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691323,
+        "lat": 32.2544511,
+        "lon": 77.1769389,
+        "tags": {
+          "check_date": "2025-06-17",
+          "name": "Mountain Dew",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691324,
+        "lat": 32.2542746,
+        "lon": 77.1785299,
+        "tags": {
+          "check_date": "2025-06-16",
+          "name": "Nanda Devi",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691325,
+        "lat": 32.2549394,
+        "lon": 77.1771704,
+        "tags": {
+          "name": "Negi Wooden House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691326,
+        "lat": 32.2530317,
+        "lon": 77.1767157,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Negi's King Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691327,
+        "lat": 32.2453662,
+        "lon": 77.1894345,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "New Adarsh",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691328,
+        "lat": 32.2439402,
+        "lon": 77.187106,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:postcode": "175131",
+          "email": "ambikahotelmanali@gmail.com",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "New Ambika",
+          "phone": "+91 1902-252377",
+          "tourism": "hotel",
+          "website": "https://newambikainternationalmanali.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691329,
+        "lat": 32.2539432,
+        "lon": 77.1770857,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Olive Garden"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691332,
+        "lat": 32.2547147,
+        "lon": 77.1769506,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Art Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691335,
+        "lat": 32.2459769,
+        "lon": 77.1821532,
+        "tags": {
+          "name": "Prashant",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691336,
+        "lat": 32.2465596,
+        "lon": 77.1873282,
+        "tags": {
+          "name": "Pujara Shiraj",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691337,
+        "lat": 32.2441727,
+        "lon": 77.189391,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Pushpak",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691338,
+        "lat": 32.2540082,
+        "lon": 77.1779897,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Raj Cafe",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691339,
+        "lat": 32.2552998,
+        "lon": 77.1769009,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-17",
+          "name": "Raj Food Corner"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691340,
+        "lat": 32.243161,
+        "lon": 77.1890063,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Raj Palace",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691342,
+        "lat": 32.2530104,
+        "lon": 77.1799085,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "international;indian",
+          "name": "River Music"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691343,
+        "lat": 32.2533586,
+        "lon": 77.1763876,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Rock Top Cottage Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691344,
+        "lat": 32.2466565,
+        "lon": 77.1873414,
+        "tags": {
+          "name": "Royal",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691345,
+        "lat": 32.2530824,
+        "lon": 77.1797094,
+        "tags": {
+          "name": "Satkar Residency",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691346,
+        "lat": 32.2532446,
+        "lon": 77.1799558,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Satkar"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691347,
+        "lat": 32.2528781,
+        "lon": 77.1771746,
+        "tags": {
+          "addr:city": "old manali",
+          "addr:postcode": "175131",
+          "amenity": "cafe",
+          "cuisine": "indian;chinese;italian;russian;mexican",
+          "internet_access": "yes",
+          "internet_access:fee": "customers",
+          "internet_access:ssid": "Shanti Cafe",
+          "name": "Shanti Cafe",
+          "outdoor_seating": "yes",
+          "phone": "8091233933",
+          "place": "locality",
+          "website": "https://shanticafe.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691348,
+        "lat": 32.2468236,
+        "lon": 77.1846825,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Sharma Cottage Bhajogi",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691349,
+        "lat": 32.252891,
+        "lon": 77.1770404,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-18",
+          "name": "Shesh Besh"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691350,
+        "lat": 32.2465234,
+        "lon": 77.1833382,
+        "tags": {
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "Shingar Regency",
+          "phone": "+91 981 600 7870",
+          "stars": "4",
+          "tourism": "hotel",
+          "website": "https://www.shingarregency.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691351,
+        "lat": 32.253649,
+        "lon": 77.1771256,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-17",
+          "name": "Shiva Garden Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691352,
+        "lat": 32.2468445,
+        "lon": 77.1844474,
+        "tags": {
+          "name": "Spiritual Art Gallery",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691353,
+        "lat": 32.2456007,
+        "lon": 77.1891374,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Sunrise",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691354,
+        "lat": 32.2456446,
+        "lon": 77.1859851,
+        "tags": {
+          "name": "Surajtal",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691355,
+        "lat": 32.2544615,
+        "lon": 77.1777468,
+        "tags": {
+          "name": "Tamana",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691356,
+        "lat": 32.2432118,
+        "lon": 77.1887453,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Tashila",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691357,
+        "lat": 32.2538988,
+        "lon": 77.1773569,
+        "tags": {
+          "name": "Tourist Nest",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691358,
+        "lat": 32.24623,
+        "lon": 77.1808078,
+        "tags": {
+          "name": "Utopia Resort",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691359,
+        "lat": 32.2539601,
+        "lon": 77.1776076,
+        "tags": {
+          "check_date": "2025-06-17",
+          "name": "Veer",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691360,
+        "lat": 32.2533873,
+        "lon": 77.1770325,
+        "tags": {
+          "name": "View Point",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691361,
+        "lat": 32.2528959,
+        "lon": 77.1778012,
+        "tags": {
+          "name": "The mad king",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691362,
+        "lat": 32.2431485,
+        "lon": 77.1891359,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:postcode": "175 131",
+          "air_conditioning": "no",
+          "email": "yakhotelmanali@gmail.com",
+          "internet_access": "wlan",
+          "name": "Yak",
+          "phone": "+91-9971974006",
+          "tourism": "hotel",
+          "website": "https://yakhotel.in",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2380691364,
+        "lat": 32.2433874,
+        "lon": 77.1872274,
+        "tags": {
+          "name": "manali Crown",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2991625998,
+        "lat": 32.2660546,
+        "lon": 77.1871368,
+        "tags": {
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077901293,
+        "lat": 32.2520904,
+        "lon": 77.1838636,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:housenumber": "Towards Old Manali",
+          "addr:street": "Circuit House Road",
+          "amenity": "restaurant",
+          "capacity": "20",
+          "cuisine": "indian",
+          "name": "Shanti Dhaba",
+          "smoking": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077906595,
+        "lat": 32.25335,
+        "lon": 77.1800996,
+        "tags": {
+          "addr:city": "Old Manali",
+          "addr:housename": "Old Manali",
+          "amenity": "cafe",
+          "cuisine": "indian",
+          "internet_access": "no",
+          "name": "Lakshmi Chai Shop",
+          "smoking": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077910155,
+        "lat": 32.2561118,
+        "lon": 77.1758283,
+        "tags": {
+          "addr:city": "Old Manali",
+          "addr:street": "Manu Temple Road",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Rama's Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077912775,
+        "lat": 32.2556863,
+        "lon": 77.1748153,
+        "tags": {
+          "addr:city": "Old Manali",
+          "check_date": "2025-06-17",
+          "name": "Moonlight Guest House",
+          "operator": "Mohan",
+          "smoking": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077929642,
+        "lat": 32.2552549,
+        "lon": 77.1731753,
+        "tags": {
+          "addr:city": "Old Manali",
+          "name": "Shiv Shakti Guest House",
+          "smoking": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077929779,
+        "lat": 32.2554419,
+        "lon": 77.1730606,
+        "tags": {
+          "addr:city": "Old Manali",
+          "name": "Monal Guest House",
+          "smoking": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3077930426,
+        "lat": 32.2549675,
+        "lon": 77.1706005,
+        "tags": {
+          "addr:city": "Old Manali",
+          "amenity": "cafe",
+          "cuisine": "indian",
+          "internet_access": "no",
+          "name": "River View Valley Cafe- Chai Shop",
+          "smoking": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105126869,
+        "lat": 32.2556142,
+        "lon": 77.1746388,
+        "tags": {
+          "name": "HImalayn Cottage House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105154775,
+        "lat": 32.2571963,
+        "lon": 77.176145,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Chirag's Kitchen"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105687437,
+        "lat": 32.2557852,
+        "lon": 77.185969,
+        "tags": {
+          "name": "Celebriti Greens",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105787619,
+        "lat": 32.2582911,
+        "lon": 77.1766275,
+        "tags": {
+          "name": "Rishi Home",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105787620,
+        "lat": 32.2586272,
+        "lon": 77.1771319,
+        "tags": {
+          "name": "Rocky's",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105787621,
+        "lat": 32.2579987,
+        "lon": 77.1765434,
+        "tags": {
+          "name": "Sharada House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105787622,
+        "lat": 32.258588,
+        "lon": 77.1771034,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Tibet Kitchen"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3105804056,
+        "lat": 32.2580256,
+        "lon": 77.1753285,
+        "tags": {
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 3810076816,
+        "lat": 32.2630442,
+        "lon": 77.194913,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4131043235,
+        "lat": 32.2535723,
+        "lon": 77.1775923,
+        "tags": {
+          "name": "Manu",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4133874383,
+        "lat": 32.2579538,
+        "lon": 77.1848385,
+        "tags": {
+          "name": "Aarohan adventure campsite",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4135367792,
+        "lat": 32.2745977,
+        "lon": 77.1805118,
+        "tags": {
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4135407290,
+        "lat": 32.2573256,
+        "lon": 77.1884052,
+        "tags": {
+          "check_date": "2025-06-21",
+          "name": "Kanchanikoot",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4135407291,
+        "lat": 32.2502478,
+        "lon": 77.189999,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Break time"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4135407789,
+        "lat": 32.2779883,
+        "lon": 77.1800827,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Rama Fast Food"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4135408489,
+        "lat": 32.2591767,
+        "lon": 77.1873265,
+        "tags": {
+          "name": "Rohtang View",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4135792889,
+        "lat": 32.2453986,
+        "lon": 77.1862002,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:postcode": "175131",
+          "addr:street": "Way to Hadimba",
+          "email": "greenviewmanali@gmail.com",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "Green View",
+          "rooms": "8",
+          "tourism": "hotel",
+          "website": "https://www.hotelgreenviewmanali.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4147439921,
+        "lat": 32.2544708,
+        "lon": 77.1784668,
+        "tags": {
+          "name": "Paradise",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4256565300,
+        "lat": 32.226583,
+        "lon": 77.1831718,
+        "tags": {
+          "name": "Pause@Manali",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4295562796,
+        "lat": 32.2530815,
+        "lon": 77.1767138,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "indian;japanese",
+          "internet_access": "wlan",
+          "name": "People cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4339681093,
+        "lat": 32.2520944,
+        "lon": 77.1777613,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "River Beats",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4342383191,
+        "lat": 32.2561427,
+        "lon": 77.1787722,
+        "tags": {
+          "addr:postcode": "175131",
+          "addr:street": "Manu Mandir Road",
+          "email": "manali@zostel.com",
+          "internet_access": "wlan",
+          "name": "Zostel Manali",
+          "tourism": "hostel",
+          "website": "https://www.zostel.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4345898994,
+        "lat": 32.2542002,
+        "lon": 77.1771928,
+        "tags": {
+          "amenity": "fast_food",
+          "cuisine": "sandwich",
+          "name": "The nepali coffee time",
+          "name:he": "הנפאלי"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346009695,
+        "lat": 32.2539584,
+        "lon": 77.1766414,
+        "tags": {
+          "amenity": "restaurant",
+          "internet_access": "wlan",
+          "name": "Lily",
+          "name:he": "לילה מסעדה ישראלית"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346039690,
+        "lat": 32.2530512,
+        "lon": 77.1767626,
+        "tags": {
+          "amenity": "restaurant",
+          "internet_access": "wlan",
+          "name": "Hot pot",
+          "name:he": "הפות החם"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346041292,
+        "lat": 32.2539467,
+        "lon": 77.1779906,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "spanish",
+          "internet_access": "wlan",
+          "name": "The Spanish",
+          "name:he": "הספרדיה"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346061491,
+        "lat": 32.2544029,
+        "lon": 77.1770263,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Hangout 2020 Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346073589,
+        "lat": 32.2655434,
+        "lon": 77.188125,
+        "tags": {
+          "amenity": "restaurant",
+          "changing_table": "no",
+          "cuisine": "coffee_shop;indian;italian;local;noodles",
+          "description": "Various in expensive choices and large chai",
+          "name": "Green Garden Café",
+          "name:he": "הטיבטית - פסטה טריה",
+          "outdoor_seating": "yes",
+          "phone": "+91 90162 47616",
+          "toilets:wheelchair": "no",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346739890,
+        "lat": 32.2408427,
+        "lon": 77.1884583,
+        "tags": {
+          "addr:street": "Kulu Highway",
+          "name": "Hotel New Shivalik",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346739891,
+        "lat": 32.241332,
+        "lon": 77.188698,
+        "tags": {
+          "addr:street": "Kulu Highway",
+          "amenity": "cafe",
+          "cuisine": "coffee_shop",
+          "name": "Cafe Coffee Day"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346743089,
+        "lat": 32.2411605,
+        "lon": 77.1886511,
+        "tags": {
+          "addr:street": "Kulu Highway",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Haveli"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346769396,
+        "lat": 32.2452183,
+        "lon": 77.1895625,
+        "tags": {
+          "addr:street": "The Mall",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Adarsh Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346794317,
+        "lat": 32.2456065,
+        "lon": 77.1909888,
+        "tags": {
+          "addr:street": "Kulu Highway",
+          "name": "Himachal Tourism Tourist Lodge",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346802089,
+        "lat": 32.2402895,
+        "lon": 77.1923859,
+        "tags": {
+          "addr:street": "Old Kulu Highway",
+          "amenity": "fast_food",
+          "name": "dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346834709,
+        "lat": 32.2452481,
+        "lon": 77.1909837,
+        "tags": {
+          "addr:street": "Kulu Highway",
+          "name": "HPTDC Hotel Beas",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346903597,
+        "lat": 32.245369,
+        "lon": 77.1897087,
+        "tags": {
+          "check_date": "2025-06-21",
+          "name": "Hotel Kunzam Bar & Restaurant",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4346905195,
+        "lat": 32.2490703,
+        "lon": 77.1860847,
+        "tags": {
+          "addr:street": "Circuit House Road",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Spoon Feed"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4347327289,
+        "lat": 32.246144,
+        "lon": 77.1807712,
+        "tags": {
+          "addr:street": "Hadimba Road",
+          "name": "Museum of Himachal Culture & Folk Arts",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4347468790,
+        "lat": 32.2491092,
+        "lon": 77.1840699,
+        "tags": {
+          "air_conditioning": "no",
+          "amenity": "cafe",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "indoor_seating": "yes",
+          "name": "Lovely little café",
+          "outdoor_seating": "no",
+          "smoking": "no",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4361829796,
+        "lat": 32.2723966,
+        "lon": 77.1869518,
+        "tags": {
+          "amenity": "cafe",
+          "name:en": "7 Sister Garden Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4361891691,
+        "lat": 32.258874,
+        "lon": 77.1875609,
+        "tags": {
+          "amenity": "cafe",
+          "name:en": "Oven in the Garden Pizzeria"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4375624995,
+        "lat": 32.2432275,
+        "lon": 77.1884571,
+        "tags": {
+          "name": "chelsea",
+          "name:en": "chelsea",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4411036489,
+        "lat": 32.2527565,
+        "lon": 77.1793771,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Kathmandu Cafe",
+          "name:hi": "Kathmandu Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4417134890,
+        "lat": 32.258811,
+        "lon": 77.1774201,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "indian;international",
+          "internet_access": "wlan",
+          "name": "Rocky's cafe",
+          "name:en": "Rocky's cafe",
+          "phone": "+919816491374",
+          "website": "http://www.rockyguesthome.in"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4424706794,
+        "lat": 32.2538329,
+        "lon": 77.1795123,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Little Italy",
+          "name:en": "Little Italy"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4424746490,
+        "lat": 32.2539316,
+        "lon": 77.1795895,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Purnima",
+          "name:en": "Purnima",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4458706693,
+        "lat": 32.2533846,
+        "lon": 77.1770998,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Himalayan Organics - juice bar &a cafe",
+          "name:en": "Himalayan Organics - juice bar &a cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4464434891,
+        "lat": 32.2526138,
+        "lon": 77.1782317,
+        "tags": {
+          "amenity": "cafe",
+          "internet_access": "wlan",
+          "name:en": "Dylan Coffeehouse",
+          "phone": "8894236364",
+          "website": "https://www.dylanscoffee.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4655173796,
+        "lat": 32.2545998,
+        "lon": 77.1719835,
+        "tags": {
+          "addr:street": "Way to Upper Cottages",
+          "name": "Rockway The Backpackers' Hub",
+          "name:en": "Rockway The Backpackers' Hub",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4820249821,
+        "lat": 32.2527654,
+        "lon": 77.1802301,
+        "tags": {
+          "amenity": "bicycle_rental",
+          "name": "Hari's Bike Rental"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4874458324,
+        "lat": 32.2560267,
+        "lon": 77.1791028,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "One Light Hostel",
+          "name:hi": "One Light Hostel",
+          "phone": "7737290777",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4889687021,
+        "lat": 32.2560924,
+        "lon": 77.1794054,
+        "tags": {
+          "name": "One light hostel",
+          "name:en": "One light hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4909873721,
+        "lat": 32.2440473,
+        "lon": 77.1802271,
+        "tags": {
+          "addr:street": "Hadimba Road",
+          "check_date:internet_access": "2023-08-01",
+          "email": "nomadsden.manali@gmail.com",
+          "internet_access": "wlan",
+          "name": "Nomads Den",
+          "name:en": "Nomads Den",
+          "opening_hours": "Mo-Su 08:00-22:00",
+          "phone": "+919537475945",
+          "tourism": "hostel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4910981922,
+        "lat": 32.2656622,
+        "lon": 77.1876048,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe Civet Cat"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4934210323,
+        "lat": 32.2525762,
+        "lon": 77.1778394,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Israeli house",
+          "name:en": "Israeli house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4964250437,
+        "lat": 32.2626663,
+        "lon": 77.1881097,
+        "tags": {
+          "name": "Vashisht homestay",
+          "name:en": "Vashisht homestay",
+          "phone": "9816074164",
+          "tourism": "hotel",
+          "website": "http://Vashisht-homestay.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4976527421,
+        "lat": 32.2535433,
+        "lon": 77.1777294,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Prince",
+          "name:en": "Prince",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5001743226,
+        "lat": 32.2529971,
+        "lon": 77.1773045,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "The hideout cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5001743227,
+        "lat": 32.2526776,
+        "lon": 77.1801828,
+        "tags": {
+          "amenity": "motorcycle_rental",
+          "name": "Enfield Point",
+          "name:en": "Enfield Point",
+          "service:bicycle:pump": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5001743228,
+        "lat": 32.2589181,
+        "lon": 77.187466,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Aryan fastfood",
+          "name:en": "Aryan fastfood"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5001754828,
+        "lat": 32.258969,
+        "lon": 77.1874259,
+        "tags": {
+          "name": "Aryan Cottage",
+          "name:en": "Aryan Cottage",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5001756324,
+        "lat": 32.2528566,
+        "lon": 77.1771903,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "indian;breakfast;diner",
+          "name": "Sunshine Cafe&Restaurant",
+          "name:en": "Sunshine Cafe&Restaurant",
+          "name:es": "Sunshine Cafe&Restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5008163928,
+        "lat": 32.2441428,
+        "lon": 77.1802982,
+        "tags": {
+          "internet_access": "wlan",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5022331921,
+        "lat": 32.2679453,
+        "lon": 77.1838788,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "SL restaurant",
+          "name:en": "SL restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5025003222,
+        "lat": 32.264041,
+        "lon": 77.1877221,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Tara Dhaba",
+          "name:en": "Tara Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5025003223,
+        "lat": 32.2662677,
+        "lon": 77.1879807,
+        "tags": {
+          "check_date": "2025-06-20",
+          "name": "New dharma guesthouse",
+          "name:en": "New dharma guesthouse",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5029922121,
+        "lat": 32.2545997,
+        "lon": 77.1768062,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Ice & Spice",
+          "name:en": "Ice & Spice"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032752227,
+        "lat": 32.2562261,
+        "lon": 77.1761609,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Manu restaurant",
+          "name:en": "Manu restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032752228,
+        "lat": 32.256164,
+        "lon": 77.1756867,
+        "tags": {
+          "amenity": "fast_food",
+          "name": "Desi Street siddu corner"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032752233,
+        "lat": 32.2525329,
+        "lon": 77.1798353,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-18",
+          "name": "Manaslu Dhaba",
+          "name:en": "Manaslu Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032752234,
+        "lat": 32.2525198,
+        "lon": 77.1799507,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cue cups cafe",
+          "name:en": "Cue cups cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032775926,
+        "lat": 32.2525616,
+        "lon": 77.1792137,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe evergreen"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032776024,
+        "lat": 32.2515433,
+        "lon": 77.1806362,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Maa hadimba dhaba",
+          "name:en": "Maa hadimba dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032776025,
+        "lat": 32.2512998,
+        "lon": 77.1808022,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Suraj dhaba",
+          "name:en": "Suraj dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5032776026,
+        "lat": 32.2527928,
+        "lon": 77.1795076,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Richik's Cafe",
+          "name:en": "Richik's Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5033887221,
+        "lat": 32.254146,
+        "lon": 77.177397,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Bites and booze"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5034943523,
+        "lat": 32.2443935,
+        "lon": 77.1896231,
+        "tags": {
+          "air_conditioning": "no",
+          "amenity": "restaurant",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "indoor_seating": "yes",
+          "name": "Aggarwal's Bal Gopal Restaurant",
+          "name:en": "Aggarwal's Bal Gopal Restaurant",
+          "outdoor_seating": "no",
+          "smoking": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5034943524,
+        "lat": 32.2463346,
+        "lon": 77.1892954,
+        "tags": {
+          "amenity": "motorcycle_rental",
+          "name": "Giant",
+          "name:en": "Giant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5034945221,
+        "lat": 32.2416519,
+        "lon": 77.1880596,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Hitel Chaman",
+          "name:en": "Hitel Chaman",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5039066023,
+        "lat": 32.2447791,
+        "lon": 77.1893375,
+        "tags": {
+          "amenity": "car_rental",
+          "name": "VOH BIKE RENTAL",
+          "name:en": "VOH BIKE RENTAL"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5041247522,
+        "lat": 32.2539816,
+        "lon": 77.1769161,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Thakur Dhaba",
+          "name:en": "Thakur Dhaba (best mutton!!!)"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5042456722,
+        "lat": 32.2539434,
+        "lon": 77.1772016,
+        "tags": {
+          "name": "Kishar Hotel",
+          "name:en": "Kishar Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5051326721,
+        "lat": 32.2523538,
+        "lon": 77.1561482,
+        "tags": {
+          "name": "Wayland viewpoint",
+          "name:en": "Wayland viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5051326722,
+        "lat": 32.2545685,
+        "lon": 77.1764488,
+        "tags": {
+          "name": "Ansika gh",
+          "name:en": "Ansika gh",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5156228121,
+        "lat": 32.2363958,
+        "lon": 77.1469822,
+        "tags": {
+          "name": "Lamadugh",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5250637029,
+        "lat": 32.2543775,
+        "lon": 77.1749756,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Shanti Guesthouse & Cafe",
+          "name:hi": "Shanti Guesthouse & Cafe",
+          "operator": "Panna",
+          "phone": "09805380772",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5352196925,
+        "lat": 32.2549147,
+        "lon": 77.1788458,
+        "tags": {
+          "addr:street": "Manu Mandir Road",
+          "email": "orchardhousemanali@gmail.com",
+          "internet_access": "wlan",
+          "name": "Orchards House - The Hidden Tribe",
+          "opening_hours": "24/7",
+          "operator": "Varun",
+          "phone": "9873599432",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5400354921,
+        "lat": 32.243896,
+        "lon": 77.1770096,
+        "tags": {
+          "email": "ipcottagemanali@gmail.com",
+          "name": "Indraprastha Cottage",
+          "opening_hours": "24/7",
+          "phone": "7266050000",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5511322838,
+        "lat": 32.24376,
+        "lon": 77.1892318,
+        "tags": {
+          "air_conditioning": "no",
+          "amenity": "restaurant",
+          "indoor_seating": "yes",
+          "name": "Chopsticks",
+          "outdoor_seating": "no",
+          "smoking": "no",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5692576623,
+        "lat": 32.2420653,
+        "lon": 77.1875912,
+        "tags": {
+          "air_conditioning": "no",
+          "internet_access": "wlan",
+          "name": "Jamuna Hotel",
+          "tourism": "hotel",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5796130253,
+        "lat": 32.2449975,
+        "lon": 77.1756553,
+        "tags": {
+          "addr:street": "School Road",
+          "email": "c6manali@gmail.com",
+          "internet_access": "wlan",
+          "name": "C6 Manali",
+          "operator": "Sanjay",
+          "phone": "9003607672",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5820594067,
+        "lat": 32.2639081,
+        "lon": 77.1876871,
+        "tags": {
+          "amenity": "motorcycle_rental"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5863604285,
+        "lat": 32.2555577,
+        "lon": 77.178494,
+        "tags": {
+          "name": "DOUBLE DUTCH GUESTHOUSE",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6066153686,
+        "lat": 32.2440576,
+        "lon": 77.1888296,
+        "tags": {
+          "addr:postcode": "175 131",
+          "addr:street": "Siyali Mahadev Market",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Manali Sweets & Bakers"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6067870385,
+        "lat": 32.2437191,
+        "lon": 77.1892149,
+        "tags": {
+          "air_conditioning": "no",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "indoor_seating": "yes",
+          "name": "Himalayan Dhaba",
+          "outdoor_seating": "no",
+          "smoking": "no",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6420467285,
+        "lat": 32.2623059,
+        "lon": 77.1775952,
+        "tags": {
+          "name": "Valley viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6433859585,
+        "lat": 32.2679141,
+        "lon": 77.1871946,
+        "tags": {
+          "name": "Yaraana stay & food (studio)",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6463706694,
+        "lat": 32.2582296,
+        "lon": 77.1877909,
+        "tags": {
+          "amenity": "fast_food",
+          "check_date": "2025-06-21",
+          "name": "Rana Ji - No. 1 chole"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6466716212,
+        "lat": 32.2652732,
+        "lon": 77.1886856,
+        "tags": {
+          "check_date": "2025-06-19",
+          "name": "Dharma Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6473296596,
+        "lat": 32.2414287,
+        "lon": 77.1445736,
+        "tags": {
+          "name": "Meadow viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6474788885,
+        "lat": 32.2455593,
+        "lon": 77.1896022,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "The Corner House"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6475501186,
+        "lat": 32.2530837,
+        "lon": 77.1767492,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "O",
+          "name:en": "Olive Garden",
+          "name:fr": "Olive Garden",
+          "name:hi": "Olive Garden"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6493415185,
+        "lat": 32.2656595,
+        "lon": 77.2102195,
+        "tags": {
+          "tourism": "attraction"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6503200385,
+        "lat": 32.2503581,
+        "lon": 77.1718619,
+        "tags": {
+          "name": "Kalingcha Homestay",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6521362486,
+        "lat": 32.2551622,
+        "lon": 77.176884,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Maa Hadimba Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6536909885,
+        "lat": 32.2467576,
+        "lon": 77.1796275,
+        "tags": {
+          "addr:postcode": "175131",
+          "addr:street": "Hadimba Road",
+          "amenity": "restaurant",
+          "cuisine": "indonesian",
+          "email": "info@southernsouls.cafe",
+          "name": "Southern Souls",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "operator": "kranthi Bharadwaj",
+          "phone": "+919885210212",
+          "website": "http://www.southernsouls.in"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6564283787,
+        "lat": 32.2303,
+        "lon": 77.2176078,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Local dhabba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6576161186,
+        "lat": 32.2551871,
+        "lon": 77.1777211,
+        "tags": {
+          "charge": "Dorm from 250/-",
+          "check_date": "2023-09-23",
+          "description": "Dorm from 250/-",
+          "internet_access": "wlan",
+          "name": "Honey House",
+          "phone": "+918410065629",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6594934297,
+        "lat": 32.2535875,
+        "lon": 77.1777386,
+        "tags": {
+          "addr:housenumber": "001",
+          "addr:postcode": "175131",
+          "addr:street": "Manu Mandir Road",
+          "email": "travelosic@gmail.com",
+          "internet_access": "wlan",
+          "name": "Travelosic Junction",
+          "opening_hours": "24/7",
+          "operator": "Narender Charan",
+          "phone": "+91-7014539669",
+          "tourism": "hostel",
+          "website": "http://Travelosic.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6640051586,
+        "lat": 32.266435,
+        "lon": 77.1763302,
+        "tags": {
+          "name": "View to waterfall",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6683442586,
+        "lat": 32.2581345,
+        "lon": 77.1764008,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Tibet Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6694558484,
+        "lat": 32.2532345,
+        "lon": 77.177304,
+        "tags": {
+          "name": "The Culture Nation Hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6696659286,
+        "lat": 32.2563734,
+        "lon": 77.1758411,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-16",
+          "name": "Krishna Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6698833007,
+        "lat": 32.2457107,
+        "lon": 77.18965,
+        "tags": {
+          "addr:street": "The Mall Road",
+          "amenity": "restaurant",
+          "description": "Family Restaurant & Bar",
+          "name": "Khyber",
+          "phone": "+911902251972"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6698870139,
+        "lat": 32.2525368,
+        "lon": 77.1789553,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Sukha  art and cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6715955788,
+        "lat": 32.2428994,
+        "lon": 77.1876885,
+        "tags": {
+          "name": "Hotel aroma",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6742403288,
+        "lat": 32.2654274,
+        "lon": 77.1885757,
+        "tags": {
+          "check_date": "2025-06-21",
+          "internet_access": "wlan",
+          "name": "Damini guesthouse",
+          "name:he": "דמיני-מעולה ממש מחיר טוב,שקט והכי הרבה נוף!",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6746746088,
+        "lat": 32.2571767,
+        "lon": 77.1761814,
+        "tags": {
+          "name": "Great Hadimba",
+          "name:en": "Great Hadimba Weavers welfare",
+          "name:he": "בית מלאכה של אריגה מסורתית וחנות",
+          "tourism": "attraction"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6765844087,
+        "lat": 32.2441968,
+        "lon": 77.1869576,
+        "tags": {
+          "amenity": "cafe",
+          "cuisine": "coffee_shop;sandwich;cake;tea",
+          "name": "Barista"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6771974585,
+        "lat": 32.2459571,
+        "lon": 77.1822847,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Mary’s cottage",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6771974685,
+        "lat": 32.2645721,
+        "lon": 77.1878658,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "indian;tea",
+          "name": "Nirvana deluxe dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6795450888,
+        "lat": 32.2534127,
+        "lon": 77.1777244,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "प्रवेलोसिक ज्न",
+          "name:en": "Travelosic Jn",
+          "opening_hours": "24/7",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6809217085,
+        "lat": 32.2651502,
+        "lon": 77.1869397,
+        "tags": {
+          "addr:postcode": "175103",
+          "addr:street": "Vashist",
+          "email": "sunfacehomestay@gmail.com",
+          "internet_access": "wlan",
+          "name": "Sunface homestay",
+          "operator": "bablu sharma",
+          "phone": "8360863871",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6839394788,
+        "lat": 32.2560975,
+        "lon": 77.1770439,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Folklore Hostel Manali",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6839394790,
+        "lat": 32.2457645,
+        "lon": 77.1898616,
+        "tags": {
+          "bus": "yes",
+          "check_date": "2022-08-01",
+          "highway": "bus_stop",
+          "name": "Tuk tuk to old Manali (150 Rs)",
+          "name:en": "Tuk tuk to old Manali. 150 Rs (08-2022)",
+          "public_transport": "platform"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6839397685,
+        "lat": 32.254296,
+        "lon": 77.1790218,
+        "tags": {
+          "name": "Chandra cottage",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6904776803,
+        "lat": 32.2301895,
+        "lon": 77.1445048,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6904776804,
+        "lat": 32.2441504,
+        "lon": 77.1706387,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6944387939,
+        "lat": 32.2428895,
+        "lon": 77.1871748,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:housenumber": "Near Buddhist Monastery",
+          "addr:postcode": "175 131",
+          "addr:street": "Model Town Road",
+          "brand": "Silmog Garden",
+          "internet_access": "wlan",
+          "name": "Hotel Silmog Garden",
+          "power": "generator",
+          "rooms": "17",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7055880986,
+        "lat": 32.2670376,
+        "lon": 77.1806053,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "asian;indian",
+          "name": "Zojila Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7055881086,
+        "lat": 32.2528221,
+        "lon": 77.17947,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "chinese;tea;chicken;asian;sandwich;curry;coffee_shop;indian;local",
+          "diet:vegetarian": "yes",
+          "name": "Maa Hadimba Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 7114741286,
+        "lat": 32.2566167,
+        "lon": 77.1925406,
+        "tags": {
+          "ele": "2080",
+          "email": "anithewall@gmail.com",
+          "guest_house": "bed_and_breakfast",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "TreeNido",
+          "phone": "8580951416",
+          "rooms": "2",
+          "tourism": "hostel",
+          "website": "https://instagram.com/treenido/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8436709719,
+        "lat": 32.2532937,
+        "lon": 77.1940042,
+        "tags": {
+          "addr:street": "Village Mathiyana",
+          "email": "mohammed.izhaar@gmail.com",
+          "internet_access": "wlan",
+          "name": "Nisarga",
+          "name:en": "Nisarga",
+          "name:hi": "निसारगा",
+          "opening_hours": "24/7",
+          "phone": "+919686475645",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8855179517,
+        "lat": 32.2575219,
+        "lon": 77.1785333,
+        "tags": {
+          "addr:housenumber": "009",
+          "addr:postcode": "175131",
+          "addr:street": "Manu Mandir Road",
+          "amenity": "cafe",
+          "contact:phone": "+91 78911 10004",
+          "cuisine": "tea;coffee_shop;indian;local",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "internet_access": "wlan",
+          "name": "Beej",
+          "name:hi": "बीज",
+          "operator": "Prachi"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8903511063,
+        "lat": 32.2520817,
+        "lon": 77.1542401,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8903540848,
+        "lat": 32.227623,
+        "lon": 77.168316,
+        "tags": {
+          "name": "Kanyal top boulder",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8903543134,
+        "lat": 32.2419705,
+        "lon": 77.1606939,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8903546791,
+        "lat": 32.2312293,
+        "lon": 77.1557333,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9017714817,
+        "lat": 32.2630616,
+        "lon": 77.1879361,
+        "tags": {
+          "addr:postcode": "175103",
+          "addr:street": "Vashist temple road",
+          "check_date": "2025-06-18",
+          "name": "Hotel Bhrigu",
+          "phone": "8360863871",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9220855078,
+        "lat": 32.248502,
+        "lon": 77.183587,
+        "tags": {
+          "air_conditioning": "no",
+          "amenity": "restaurant",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "indoor_seating": "yes",
+          "name": "Ankit Dhaba",
+          "outdoor_seating": "no",
+          "smoking": "no",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9236908117,
+        "lat": 32.2660202,
+        "lon": 77.1724783,
+        "tags": {
+          "name": "Vashisht View",
+          "name:ru": "Виды на д.Вашишт (А.Слунтер)",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9332032241,
+        "lat": 32.262919,
+        "lon": 77.1883382,
+        "tags": {
+          "addr:city": "manali",
+          "addr:housenumber": "Temple rd, Vashisth, Opposite Bhrigu Hotel",
+          "addr:postcode": "175103",
+          "addr:street": "Manali-Leh",
+          "amenity": "cafe",
+          "capacity": "300",
+          "cuisine": "american;burger;chinese;french;indian;italian",
+          "diet:meat": "yes",
+          "diet:non-vegetarian": "yes",
+          "diet:organic": "yes",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "ele": "1960",
+          "image": "https://www.google.com/maps/uv?pb=!1s0x3904872d06c18ef1:0x7dd1165d490f42fb!3m1!7e131!4s!5sThe+Detox+Cafe&hl=en-GB&imagekey=!1e10!2sAF1QipP86vs7I5NbRbZa2eYqVVqQV9oPGd09U2DCz4-c",
+          "internet_access": "wlan",
+          "internet_access:ssid": "the detox cafe",
+          "name": "The Deox Cafe",
+          "opening_hours": "Mo-Su 09:00-23:00",
+          "outdoor_seating": "yes",
+          "phone": "+91 639 403 5761",
+          "reservation": "yes",
+          "smoking": "yes",
+          "takeaway": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9360847477,
+        "lat": 32.2097789,
+        "lon": 77.1922815,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:housenumber": "bhanu Pul Street",
+          "addr:postcode": "175143",
+          "addr:street": "Hotel Sun & Snow Road",
+          "amenity": "cafe",
+          "cuisine": "regional;coffee_shop;sandwich;burger;chinese;chicken;indian;asian;ice_cream",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "internet_access:ssid": "Royal Camping & Cafe",
+          "name": "Royal Camping & Cafe",
+          "opening_hours": "Mo-Su 09:00-21:00",
+          "outdoor_seating": "yes",
+          "phone": "+919310616842"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9513784398,
+        "lat": 32.2425278,
+        "lon": 77.2016468,
+        "tags": {
+          "name": "Simsa viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9513789907,
+        "lat": 32.2390355,
+        "lon": 77.1993604,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9513798117,
+        "lat": 32.2411755,
+        "lon": 77.1992798,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9521410474,
+        "lat": 32.2047402,
+        "lon": 77.2022897,
+        "tags": {
+          "name": "Friendship peak Viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9613364684,
+        "lat": 32.2392046,
+        "lon": 77.1993592,
+        "tags": {
+          "name": "Aleo Viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9658615323,
+        "lat": 32.2548061,
+        "lon": 77.1966819,
+        "tags": {
+          "name": "Manalsu valley viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9673176946,
+        "lat": 32.2640753,
+        "lon": 77.1537889,
+        "tags": {
+          "name": "Deo Tibba Viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9758050910,
+        "lat": 32.2574472,
+        "lon": 77.2194405,
+        "tags": {
+          "name": "Kullu valley viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9841373117,
+        "lat": 32.2575776,
+        "lon": 77.1758435,
+        "tags": {
+          "contact:instagram": "seekerscowork",
+          "internet_access": "wlan",
+          "name": "Holidays Moods",
+          "phone": "+917807131422",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9852154217,
+        "lat": 32.2440615,
+        "lon": 77.1898184,
+        "tags": {
+          "bench": "yes",
+          "bin": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "name": "ISBT",
+          "name:en": "ISBT Manali",
+          "shelter": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9863600220,
+        "lat": 32.266169,
+        "lon": 77.1879951,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Manu Zuri House",
+          "name:en": "Manu Zuri House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9901912217,
+        "lat": 32.254188,
+        "lon": 77.1775648,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-17",
+          "internet_access": "wlan",
+          "name": "Rishi's Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9901940518,
+        "lat": 32.2543128,
+        "lon": 77.1775519,
+        "tags": {
+          "check_date": "2025-06-17",
+          "internet_access": "wlan",
+          "name": "Rishi's House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9931590618,
+        "lat": 32.2629434,
+        "lon": 77.1882075,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "chicken;curry;fish;indian;italian;local;mexican",
+          "internet_access": "wlan",
+          "name:en": "Detox Café and lodge",
+          "opening_hours": "24/7",
+          "phone": "+917580005850"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9952998717,
+        "lat": 32.2585358,
+        "lon": 77.1772431,
+        "tags": {
+          "email": "monkbasecafe@gmail.com",
+          "guest_house": "hostel",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "name": "Monkbase Cafe and Hostel",
+          "phone": "+919816084121",
+          "rooms": "12",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9953060817,
+        "lat": 32.2671027,
+        "lon": 77.1870048,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-17",
+          "name": "Pappu Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9956316417,
+        "lat": 32.2527942,
+        "lon": 77.1782382,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Dylan’s Toasted & Roasted Coffee House"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9959557217,
+        "lat": 32.2438202,
+        "lon": 77.1892389,
+        "tags": {
+          "air_conditioning": "no",
+          "amenity": "restaurant",
+          "indoor_seating": "yes",
+          "name": "Noodles",
+          "outdoor_seating": "no",
+          "smoking": "no",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9979507506,
+        "lat": 32.2550462,
+        "lon": 77.1938821,
+        "tags": {
+          "name": "Olive Manali",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9979522706,
+        "lat": 32.260233,
+        "lon": 77.1891114,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9990481910,
+        "lat": 32.263654,
+        "lon": 77.1886198,
+        "tags": {
+          "name": "Zostel",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9994210204,
+        "lat": 32.2683204,
+        "lon": 77.1920609,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 9994219282,
+        "lat": 32.2528412,
+        "lon": 77.1921933,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10008859058,
+        "lat": 32.2651583,
+        "lon": 77.1799603,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Yoga Cafe & Sauna"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10148849454,
+        "lat": 32.2340215,
+        "lon": 77.2393416,
+        "tags": {
+          "name": "Dhauladhar Viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10810966274,
+        "lat": 32.2539766,
+        "lon": 77.1967266,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10854923559,
+        "lat": 32.2443536,
+        "lon": 77.2011059,
+        "tags": {
+          "name": "Manali viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10856109749,
+        "lat": 32.2444159,
+        "lon": 77.1864948,
+        "tags": {
+          "brand": "Treebo Tryst",
+          "brand:wikidata": "Q122214133",
+          "name": "Treebo Tryst Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10856109750,
+        "lat": 32.248354,
+        "lon": 77.1853537,
+        "tags": {
+          "name": "Heaven Bliss",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10893746005,
+        "lat": 32.2653697,
+        "lon": 77.1877302,
+        "tags": {
+          "amenity": "restaurant",
+          "check_date": "2025-06-18",
+          "name": "Ivory Kitchen"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10901325706,
+        "lat": 32.2552472,
+        "lon": 77.1768822,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-17",
+          "name": "Coftales and Dreams"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10907667106,
+        "lat": 32.2729629,
+        "lon": 77.1863513,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-18",
+          "name": "Shiva Shanti Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10907692705,
+        "lat": 32.2713695,
+        "lon": 77.1865356,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2025-06-18",
+          "name": "Manali Hideaway"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10910545412,
+        "lat": 32.1961762,
+        "lon": 77.1787827,
+        "tags": {
+          "name": "Monal",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10925686827,
+        "lat": 32.24767,
+        "lon": 77.1941919,
+        "tags": {
+          "name": "Manali viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10933892204,
+        "lat": 32.2064354,
+        "lon": 77.1834154,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11011639305,
+        "lat": 32.2601369,
+        "lon": 77.1929755,
+        "tags": {
+          "email": "chethan.bhasuran@gmail.com",
+          "name": "Castaway",
+          "phone": "0091956240580",
+          "tourism": "hostel",
+          "website": "https://thecastaway.in/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11035270136,
+        "lat": 32.2268059,
+        "lon": 77.1843584,
+        "tags": {
+          "name": "Holiday Heights",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11176417873,
+        "lat": 32.2425466,
+        "lon": 77.1755931,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Urban Monk"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11176429300,
+        "lat": 32.2407887,
+        "lon": 77.1767421,
+        "tags": {
+          "name": "Manali viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11178947036,
+        "lat": 32.2598493,
+        "lon": 77.1716839,
+        "tags": {
+          "name": "Old Manali View",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11178979699,
+        "lat": 32.2660962,
+        "lon": 77.1875213,
+        "tags": {
+          "name": "Bodh Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11178994503,
+        "lat": 32.2648136,
+        "lon": 77.1741545,
+        "tags": {
+          "name": "Jogini Viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11199228939,
+        "lat": 32.2261272,
+        "lon": 77.1892224,
+        "tags": {
+          "name": "Rock Manali",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11209566997,
+        "lat": 32.2628861,
+        "lon": 77.187938,
+        "tags": {
+          "contact:email": "manali@lavacahostel.com",
+          "contact:instagram": "https://www.instagram.com/lavacaindia",
+          "description": "From 180 Rs.",
+          "name": "La Vaca India (Manali)",
+          "phone": "+91 99180 61806",
+          "tourism": "hostel",
+          "website": "https://lavacahostel.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11217531543,
+        "lat": 32.253883,
+        "lon": 77.1763265,
+        "tags": {
+          "charge": "Dorm from 150/-",
+          "check_date": "2023-09-25",
+          "description": "Dorm from 150/-",
+          "name": "El Professor",
+          "phone": "+919459429129",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11235046337,
+        "lat": 32.2360234,
+        "lon": 77.2224302,
+        "tags": {
+          "amenity": "cafe",
+          "name": "The village cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11332399173,
+        "lat": 32.2759056,
+        "lon": 77.1888444,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11755511369,
+        "lat": 32.2522652,
+        "lon": 77.1781867,
+        "tags": {
+          "name": "Tiny Spot Hostel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11799900230,
+        "lat": 32.2113575,
+        "lon": 77.20118,
+        "tags": {
+          "name": "Mountain Child's Stay",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11816260779,
+        "lat": 32.2451898,
+        "lon": 77.1765696,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Fresco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11816265568,
+        "lat": 32.2449482,
+        "lon": 77.176664,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11816269938,
+        "lat": 32.2454572,
+        "lon": 77.1765456,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Fresco"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11816273902,
+        "lat": 32.2450214,
+        "lon": 77.1793363,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Hill top beauty"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11836997469,
+        "lat": 32.2454249,
+        "lon": 77.1870431,
+        "tags": {
+          "amenity": "cafe",
+          "cuisine": "burger;curry;indian;korean;pasta;pizza",
+          "internet_access": "wlan",
+          "name": "Green Olive"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11843602269,
+        "lat": 32.2454093,
+        "lon": 77.1869834,
+        "tags": {
+          "amenity": "cafe",
+          "internet_access": "wlan",
+          "name": "Green Olive"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11843602369,
+        "lat": 32.2631528,
+        "lon": 77.1805371,
+        "tags": {
+          "leisure": "park",
+          "name": "HP Manali Wild Nature Park"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11899840092,
+        "lat": 32.2441493,
+        "lon": 77.1756399,
+        "tags": {
+          "name": "Afsana",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11934879307,
+        "lat": 32.2510467,
+        "lon": 77.1981396,
+        "tags": {
+          "name": "Scenic meadow",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11954983269,
+        "lat": 32.255578,
+        "lon": 77.1773805,
+        "tags": {
+          "name": "The Heaven House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11955990670,
+        "lat": 32.2528083,
+        "lon": 77.1794347,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Maa Hadimba Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11959457569,
+        "lat": 32.2539565,
+        "lon": 77.1807702,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Vishnu Family Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11959457669,
+        "lat": 32.2569182,
+        "lon": 77.1833563,
+        "tags": {
+          "name": "Lal place",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11962984469,
+        "lat": 32.2686555,
+        "lon": 77.1868269,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Basho"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11962984470,
+        "lat": 32.244086,
+        "lon": 77.1891027,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Safal Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11972305369,
+        "lat": 32.2447102,
+        "lon": 77.1901902,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Mama B"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11972396151,
+        "lat": 32.2505528,
+        "lon": 77.2010078,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11976022269,
+        "lat": 32.2565166,
+        "lon": 77.1762482,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Temple Way Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12045944169,
+        "lat": 32.2664551,
+        "lon": 77.175422,
+        "tags": {
+          "name": "View of valley and waterfall across",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12179583416,
+        "lat": 32.2561004,
+        "lon": 77.1765091,
+        "tags": {
+          "addr:street": "Manu Temple Road, Old Manali, Manāli",
+          "name": "Hodophile Homes by Z.A.P",
+          "phone": "+919317280929",
+          "tourism": "guest_house",
+          "website": "https://www.zapstays.homes/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12189399659,
+        "lat": 32.2653311,
+        "lon": 77.1765649,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12265250996,
+        "lat": 32.2582206,
+        "lon": 77.1741303,
+        "tags": {
+          "name": "Hut",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12487976294,
+        "lat": 32.25638,
+        "lon": 77.17332,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12806054299,
+        "lat": 32.27391,
+        "lon": 77.16759,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12822572105,
+        "lat": 32.22269,
+        "lon": 77.16975,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12843887950,
+        "lat": 32.23564,
+        "lon": 77.17066,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12870125296,
+        "lat": 32.20719,
+        "lon": 77.15635,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12870125300,
+        "lat": 32.20658,
+        "lon": 77.16884,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12870132301,
+        "lat": 32.2101,
+        "lon": 77.17672,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12871539665,
+        "lat": 32.2539751,
+        "lon": 77.167016,
+        "tags": {
+          "name": "Manalsu Nala Viewpoint",
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12918572670,
+        "lat": 32.2325528,
+        "lon": 77.1878193,
+        "tags": {
+          "bench": "yes",
+          "bin": "yes",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "name": "Manali Volvo Bus stand",
+          "public_transport": "platform",
+          "shelter": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12918920164,
+        "lat": 32.2536532,
+        "lon": 77.1769505,
+        "tags": {
+          "name": "Non Stop Cafe (hostel and stay) 600rps",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920619575,
+        "lat": 32.2672676,
+        "lon": 77.1868032,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "The yogi and the chef"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920822247,
+        "lat": 32.2553529,
+        "lon": 77.1769855,
+        "tags": {
+          "name": "Namha stay",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920826051,
+        "lat": 32.2549561,
+        "lon": 77.1769048,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Biscoff bakery and cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920848036,
+        "lat": 32.255315,
+        "lon": 77.1769957,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Renaissance"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920858309,
+        "lat": 32.2551432,
+        "lon": 77.1770087,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Cafe Kaapi"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920862648,
+        "lat": 32.2554008,
+        "lon": 77.1769882,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Moon child"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920863992,
+        "lat": 32.2545691,
+        "lon": 77.1769553,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Omik Grill and Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12920888048,
+        "lat": 32.2543535,
+        "lon": 77.1769252,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Mingma's"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12921026318,
+        "lat": 32.254666,
+        "lon": 77.1751383,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12921154783,
+        "lat": 32.2545884,
+        "lon": 77.177543,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12921245892,
+        "lat": 32.2550782,
+        "lon": 77.1753711,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12921378942,
+        "lat": 32.2556332,
+        "lon": 77.1770052,
+        "tags": {
+          "amenity": "cafe",
+          "name": "The yellow teapot"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12921380546,
+        "lat": 32.255692,
+        "lon": 77.1770166,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Purple hey z"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12921382277,
+        "lat": 32.2559122,
+        "lon": 77.1770931,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Komal Dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922478049,
+        "lat": 32.264869,
+        "lon": 77.1878536,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Vashisht Bhojnalaya"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922482079,
+        "lat": 32.2639639,
+        "lon": 77.1877196,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Blue heaven"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922483465,
+        "lat": 32.263481,
+        "lon": 77.187775,
+        "tags": {
+          "amenity": "motorcycle_rental"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922487645,
+        "lat": 32.2638048,
+        "lon": 77.1878715,
+        "tags": {
+          "name": "Vagabond",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922490492,
+        "lat": 32.2636875,
+        "lon": 77.1878626,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Vaishno dhaba"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922492653,
+        "lat": 32.2649149,
+        "lon": 77.1878489,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Sujan Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922494611,
+        "lat": 32.2646654,
+        "lon": 77.1877645,
+        "tags": {
+          "amenity": "fast_food",
+          "cuisine": "juice"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922502593,
+        "lat": 32.2643214,
+        "lon": 77.1878565,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Taste maker"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922504383,
+        "lat": 32.2650759,
+        "lon": 77.1877626,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Shiva Moon Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922505544,
+        "lat": 32.2644886,
+        "lon": 77.1878577,
+        "tags": {
+          "amenity": "cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922506526,
+        "lat": 32.2647092,
+        "lon": 77.1877666,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922508888,
+        "lat": 32.2643794,
+        "lon": 77.1877558,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922508938,
+        "lat": 32.264324,
+        "lon": 77.1877482,
+        "tags": {
+          "name": "Surabhi",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922589364,
+        "lat": 32.2657581,
+        "lon": 77.1880951,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "pizza",
+          "name": "Pachamama"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922710225,
+        "lat": 32.2695997,
+        "lon": 77.1863594,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Street sweat cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922710907,
+        "lat": 32.2721831,
+        "lon": 77.1871186,
+        "tags": {
+          "amenity": "cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922716503,
+        "lat": 32.2680994,
+        "lon": 77.1870227,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Karma valley"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12922824996,
+        "lat": 32.2678182,
+        "lon": 77.188128,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Into the wild adventures"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12926986509,
+        "lat": 32.2652607,
+        "lon": 77.1886298,
+        "tags": {
+          "name": "Pachamama",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12927860296,
+        "lat": 32.264742,
+        "lon": 77.1900413,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12929097704,
+        "lat": 32.2657574,
+        "lon": 77.187502,
+        "tags": {
+          "name": "Negi",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12941763572,
+        "lat": 32.2650602,
+        "lon": 77.1886606,
+        "tags": {
+          "name": "Dharma Galaxy",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12941800841,
+        "lat": 32.2661056,
+        "lon": 77.1879368,
+        "tags": {
+          "name": "Raj Guest House",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12941803756,
+        "lat": 32.2663849,
+        "lon": 77.1869884,
+        "tags": {
+          "name": "God's Land Stay & Cafe",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12941993411,
+        "lat": 32.2596676,
+        "lon": 77.1877702,
+        "tags": {
+          "name": "Soham Villa roof top Cafe",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12942022745,
+        "lat": 32.2569695,
+        "lon": 77.1884479,
+        "tags": {
+          "name": "Kyaroo house",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12942042709,
+        "lat": 32.2461929,
+        "lon": 77.1902194,
+        "tags": {
+          "bench": "no",
+          "bin": "no",
+          "bus": "yes",
+          "highway": "bus_stop",
+          "lit": "yes",
+          "name": "Auto Rickshaw Stand Manali",
+          "public_transport": "platform",
+          "shelter": "no",
+          "tram": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12944854803,
+        "lat": 32.2443476,
+        "lon": 77.1900373,
+        "tags": {
+          "amenity": "bus_station",
+          "name": "Private Shared Taxi to Leh"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12948685301,
+        "lat": 32.2526751,
+        "lon": 77.1801368,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Tenzin Dhaba (Good Chai)"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12948685302,
+        "lat": 32.2526584,
+        "lon": 77.1800833,
+        "tags": {
+          "highway": "bus_stop",
+          "name": "Shared Taxi Bus Stop"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13060053050,
+        "lat": 32.2538254,
+        "lon": 77.17977,
+        "tags": {
+          "addr:street": "753J+VG6, Clubhouse Rd, Old Manali, Manali, Himachal Pradesh 175131",
+          "description": "Hotel, Hostel, and Cafe. Wonderful roof lounge area.",
+          "name": "The Massif Stay\nद मस्सिफ स्टे",
+          "phone": "+91 98824 48818",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13227037501,
+        "lat": 32.2575154,
+        "lon": 77.175956,
+        "tags": {
+          "internet_access": "wlan",
+          "level": "2",
+          "name": "Bros Hostel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13227566001,
+        "lat": 32.2532875,
+        "lon": 77.1800332,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "italian_pizza",
+          "name": "Come a Napoli Pizzeria"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13383482066,
+        "lat": 32.2575432,
+        "lon": 77.1770536,
+        "tags": {
+          "building:levels": "3",
+          "check_date": "2026-08-26",
+          "guest_house": "hostel",
+          "internet_access": "wlan",
+          "internet_access:fee": "customers",
+          "level": "2",
+          "name": "Firefly Stay And Cafe",
+          "name:en": "Firefly Stay And Cafe",
+          "payment:cash": "yes",
+          "payment:upi": "yes",
+          "reservation": "recommended",
+          "rooms": "6",
+          "smoking": "separated",
+          "tourism": "hostel",
+          "wheelchair": "yes"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13653576001,
+        "lat": 32.2511121,
+        "lon": 77.1845571,
+        "tags": {
+          "name": "Mayflower Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13702933501,
+        "lat": 32.247856,
+        "lon": 77.1855133,
+        "tags": {
+          "addr:postcode": "175131",
+          "addr:street": "Log Huts Rd",
+          "internet_access": "wlan",
+          "name": "Woodrock Hotel Manali",
+          "tourism": "hotel",
+          "website": "https://woodrockhotels.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13895927402,
+        "lat": 32.2761,
+        "lon": 77.1777603,
+        "tags": {
+          "name": "Muay Monk Hostel",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13989780201,
+        "lat": 32.2561969,
+        "lon": 77.1760816,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14004833970,
+        "lat": 32.253773,
+        "lon": 77.1769128,
+        "tags": {
+          "addr:city": "Old Manali",
+          "addr:district": "Kullu",
+          "addr:housenumber": "Silverspoon",
+          "addr:postcode": "175131",
+          "addr:street": "Peddler Street",
+          "amenity": "restaurant",
+          "brewery": "various",
+          "contact:instagram": "https://www.instagram.com/silverspoonmanali/",
+          "cuisine": "pizza;burger;coffee_shop;american;sandwich;breakfast;grill",
+          "diet:fish": "yes",
+          "diet:local": "yes",
+          "diet:non-vegetarian": "yes",
+          "diet:vegetarian": "yes",
+          "name": "Silverspoon Restaurant",
+          "phone": "08894116988"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14180008961,
+        "lat": 32.2135807,
+        "lon": 77.2016764,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:housenumber": "HOGS Panorama",
+          "addr:postcode": "175143",
+          "addr:street": "Shuru traverse",
+          "brand": "HOGS",
+          "contact:facebook": "https://www.facebook.com/hogsstays",
+          "contact:instagram": "https://www.instagram.com/hogsstays",
+          "email": "info@hogsstays.com",
+          "internet_access": "yes",
+          "internet_access:fee": "customers",
+          "name": "HOGS Panorama - Manali",
+          "payment:app": "yes",
+          "payment:cash": "yes",
+          "payment:credit_cards": "yes",
+          "payment:debit_cards": "yes",
+          "payment:mastercard": "yes",
+          "payment:visa_debit": "yes",
+          "phone": "+919251115478",
+          "rooms": "11",
+          "tourism": "hotel",
+          "website": "https://hogsstays.com"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14180008962,
+        "lat": 32.2135715,
+        "lon": 77.2016529,
+        "tags": {
+          "addr:city": "Manali",
+          "addr:district": "Kullu",
+          "addr:housenumber": "Cafe DO NTHNG, Inside HOGS Panorama",
+          "addr:postcode": "175143",
+          "addr:street": "Shuru traverse",
+          "amenity": "cafe",
+          "capacity": "35",
+          "cuisine": "pizza;burger;coffee_shop;italian;sandwich;regional;chicken;chinese;asian;sushi;indian;ice_cream;breakfast;fish_and_chips;korean;barbecue;noodle;tea;pasta;ramen;juice;salad;pancake;sausage",
+          "indoor_seating": "yes",
+          "internet_access": "yes",
+          "internet_access:fee": "customers",
+          "name": "Cafe DO NTHNG - Best Mountain Cafe in Manali",
+          "opening_hours": "Everyday 09:30-22:00",
+          "outdoor_seating": "yes",
+          "phone": "+919251115478",
+          "reservation": "yes",
+          "smoking": "outside"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14201103560,
+        "lat": 32.2575349,
+        "lon": 77.1758366,
+        "tags": {
+          "amenity": "cafe",
+          "name": "Seekers Co-Work and Stay"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14201103561,
+        "lat": 32.257529,
+        "lon": 77.1759967,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "south_indian",
+          "name": "Macha's Cafe"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14317935579,
+        "lat": 32.2321918,
+        "lon": 77.1996321,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14317953610,
+        "lat": 32.2389634,
+        "lon": 77.198351,
+        "tags": {
+          "tourism": "viewpoint"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14365242201,
+        "lat": 32.2435961,
+        "lon": 77.1744686,
+        "tags": {
+          "amenity": "cafe",
+          "check_date": "2026-11-10",
+          "name": "Om Sativa Cafe",
+          "phone": "7591859244"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14366768901,
+        "lat": 32.2418259,
+        "lon": 77.1878751,
+        "tags": {
+          "check_date": "2026-11-11",
+          "name": "Snow Drop",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 75891465,
+        "center": {
+          "lat": 32.2441135,
+          "lon": 77.189866
+        },
+        "nodes": [
+          895752079,
+          895752102,
+          895752058,
+          895752074,
+          895752104,
+          895752056,
+          895752112,
+          895752073,
+          895752090,
+          895752070,
+          895752087,
+          895752079
+        ],
+        "tags": {
+          "amenity": "bus_station",
+          "bus": "yes",
+          "internet_access": "yes",
+          "internet_access:fee": "yes",
+          "name": "Manali Inter State Bus Terminus",
+          "public_transport": "station",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "way",
+        "id": 220715780,
+        "center": {
+          "lat": 32.2656288,
+          "lon": 77.1882573
+        },
+        "nodes": [
+          2298076952,
+          2298076954,
+          2298076950,
+          2298076956,
+          2298076952
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Yaarana experience",
+          "tourism": "guest_house",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "way",
+        "id": 220717838,
+        "center": {
+          "lat": 32.2659052,
+          "lon": 77.1882395
+        },
+        "nodes": [
+          2298091552,
+          2298091556,
+          2298091558,
+          2298091560,
+          2298091553,
+          2298091552
+        ],
+        "tags": {
+          "air_conditioning": "no",
+          "check_date": "2025-06-17",
+          "internet_access": "yes",
+          "internet_access:fee": "no",
+          "name": "One Light Stays - Taj Guest House",
+          "smoking": "dedicated",
+          "swimming_pool": "no",
+          "tourism": "guest_house",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "way",
+        "id": 305832439,
+        "center": {
+          "lat": 32.2579969,
+          "lon": 77.1767823
+        },
+        "nodes": [
+          3105180621,
+          3105180618,
+          3105180620,
+          3105180625,
+          3105180621
+        ],
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "name": "Thousand mile Restaurant"
+        }
+      },
+      {
+        "type": "way",
+        "id": 305877054,
+        "center": {
+          "lat": 32.2557924,
+          "lon": 77.18598
+        },
+        "nodes": [
+          3105687531,
+          3105687533,
+          3105687528,
+          3105687526,
+          3105687531
+        ],
+        "tags": {
+          "building": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "way",
+        "id": 305880385,
+        "center": {
+          "lat": 32.2549261,
+          "lon": 77.1756077
+        },
+        "nodes": [
+          3105721738,
+          3105721737,
+          3105721739,
+          3110884679,
+          3110884678,
+          3105721740,
+          3105721738
+        ],
+        "tags": {
+          "historic": "ruins"
+        }
+      },
+      {
+        "type": "way",
+        "id": 444518685,
+        "center": {
+          "lat": 32.2456247,
+          "lon": 77.1879649
+        },
+        "nodes": [
+          4419936544,
+          4419936542,
+          4419936531,
+          4419936536,
+          4419936544
+        ],
+        "tags": {
+          "addr:state": "HP",
+          "addr:street": "School Road",
+          "building": "yes",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
+          "name": "Prasher Lodge",
+          "tourism": "guest_house",
+          "wheelchair": "no"
+        }
+      },
+      {
+        "type": "way",
+        "id": 614603249,
+        "center": {
+          "lat": 32.2515748,
+          "lon": 77.1823585
+        },
+        "nodes": [
+          5813585875,
+          5813585876,
+          5813585877,
+          5813585878,
+          5813585875
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "the sunshine heritage",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 614603250,
+        "center": {
+          "lat": 32.2515704,
+          "lon": 77.1821621
+        },
+        "nodes": [
+          5813585879,
+          5813585880,
+          5813585881,
+          5813585882,
+          5813585879
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "the sunshine heritage",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 626723435,
+        "center": {
+          "lat": 32.2513219,
+          "lon": 77.1831327
+        },
+        "nodes": [
+          5916606752,
+          5916606751,
+          5916606750,
+          5916606749,
+          5916606748,
+          5916606752
+        ],
+        "tags": {
+          "name": "Leela Huts",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "way",
+        "id": 710645895,
+        "center": {
+          "lat": 32.2502546,
+          "lon": 77.1774826
+        },
+        "nodes": [
+          6681414888,
+          6681414887,
+          6681414886,
+          6681414885,
+          6681374784,
+          6681374783,
+          6681374782,
+          6681374781,
+          6681374780,
+          6681374779,
+          6681374778,
+          6681374777,
+          6681374776,
+          6681414888
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Snow Valley Resort",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1150182516,
+        "center": {
+          "lat": 32.2414267,
+          "lon": 77.1877256
+        },
+        "nodes": [
+          10699666173,
+          10699666174,
+          10699666175,
+          10699666176,
+          10699666177,
+          12466702750,
+          12466702746,
+          10699666178,
+          10699666173
+        ],
+        "tags": {
+          "air_conditioning": "no",
+          "building": "yes",
+          "internet_access": "wlan",
+          "name": "Lonchenpa bnb",
+          "tourism": "hotel",
+          "website": "https://lonchenpabnb.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1150182517,
+        "center": {
+          "lat": 32.2420974,
+          "lon": 77.1873217
+        },
+        "nodes": [
+          10699666183,
+          10699666184,
+          10699666185,
+          10699666186,
+          10699666187,
+          10699666188,
+          10699666183
+        ],
+        "tags": {
+          "air_conditioning": "no",
+          "building": "yes",
+          "internet_access": "wlan",
+          "name": "Sunflower Hotel",
+          "tourism": "hotel",
+          "wheelchair": "limited"
+        }
+      }
+    ]
+  }
+}

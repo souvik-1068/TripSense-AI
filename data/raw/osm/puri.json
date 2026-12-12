@@ -1,0 +1,1920 @@
+{
+  "retrieved_at": "2026-12-12T14:47:42.973265+00:00",
+  "query": "\n    [out:json][timeout:90];\n    (\n        nwr[\"tourism\"~\"^(attraction|museum|viewpoint|hotel|hostel|guest_house)$\"]\n        (around:5000,19.8135,85.8312);\n\n        nwr[\"amenity\"~\"^(restaurant|cafe|fast_food|bar|pub|nightclub|bicycle_rental|motorcycle_rental|car_rental|bus_station|taxi)$\"]\n        (around:5000,19.8135,85.8312);\n\n        nwr[\"historic\"]\n        (around:5000,19.8135,85.8312);\n\n        nwr[\"leisure\"=\"park\"]\n        (around:5000,19.8135,85.8312);\n\n        nwr[\"highway\"=\"bus_stop\"]\n        (around:5000,19.8135,85.8312);\n\n        nwr[\"railway\"=\"station\"]\n        (around:5000,19.8135,85.8312);\n    );\n    out center;\n    ",
+  "data": {
+    "version": 0.6,
+    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "osm3s": {
+      "timestamp_osm_base": "2026-12-12T14:45:51Z",
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    },
+    "elements": [
+      {
+        "type": "node",
+        "id": 1051793849,
+        "lat": 19.7948645,
+        "lon": 85.8184055,
+        "tags": {
+          "name": "Swami Parvananda Museum",
+          "tourism": "museum"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051794011,
+        "lat": 19.8064603,
+        "lon": 85.8234404,
+        "tags": {
+          "name": "Marchikote Inn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051794043,
+        "lat": 19.7963267,
+        "lon": 85.8238403,
+        "tags": {
+          "name": "Hotel Sitara",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051794820,
+        "lat": 19.8074733,
+        "lon": 85.8215882,
+        "tags": {
+          "name": "Hotel Samraj",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051795001,
+        "lat": 19.8091899,
+        "lon": 85.823366,
+        "tags": {
+          "name": "Hotel Subhadra",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051795983,
+        "lat": 19.8129117,
+        "lon": 85.8307508,
+        "tags": {
+          "name": "Hotel Sriram",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051796148,
+        "lat": 19.7955288,
+        "lon": 85.8237006,
+        "tags": {
+          "name": "Hotel Basu",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051796276,
+        "lat": 19.8076325,
+        "lon": 85.8379077,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051796516,
+        "lat": 19.8147662,
+        "lon": 85.8391133,
+        "tags": {
+          "amenity": "bus_station",
+          "bus": "yes",
+          "name": "Puri Bus Station",
+          "public_transport": "station"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051796615,
+        "lat": 19.8157012,
+        "lon": 85.8379388,
+        "tags": {
+          "amenity": "bus_station",
+          "bus": "yes",
+          "name": "Puri Local Bus Stand",
+          "public_transport": "station"
+        }
+      },
+      {
+        "type": "node",
+        "id": 1051829724,
+        "lat": 19.793697,
+        "lon": 85.8196105,
+        "tags": {
+          "name": "Hotel Sonali",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 2669102686,
+        "lat": 19.8079337,
+        "lon": 85.8377905,
+        "tags": {
+          "internet_access": "wlan",
+          "name": "Puri",
+          "name:ja": "プリー",
+          "network": "IR",
+          "operator": "ECoR",
+          "public_transport": "station",
+          "railway": "station",
+          "ref": "PURI",
+          "train": "yes",
+          "wikidata": "Q7261236",
+          "wikipedia": "en:Puri railway station"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183308259,
+        "lat": 19.8037406,
+        "lon": 85.8436311,
+        "tags": {
+          "name": "Swadhin Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183319302,
+        "lat": 19.8031552,
+        "lon": 85.8430449,
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "public_transport": "platform"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183332741,
+        "lat": 19.8042285,
+        "lon": 85.8435745,
+        "tags": {
+          "name": "Emanuil Lodge",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183332743,
+        "lat": 19.80613,
+        "lon": 85.8372958,
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "public_transport": "platform"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183385010,
+        "lat": 19.8054996,
+        "lon": 85.850899,
+        "tags": {
+          "bus": "yes",
+          "highway": "bus_stop",
+          "public_transport": "platform"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183389749,
+        "lat": 19.803487,
+        "lon": 85.8436374,
+        "tags": {
+          "name": "Sidharth Inn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4183407932,
+        "lat": 19.8032106,
+        "lon": 85.8464605,
+        "tags": {
+          "name": "Hotel Sweet Home",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4209890227,
+        "lat": 19.8019751,
+        "lon": 85.8368915,
+        "tags": {
+          "name": "Krishna Palace",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4423642991,
+        "lat": 19.8019311,
+        "lon": 85.8316884,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "WildGrass"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4510129155,
+        "lat": 19.7923232,
+        "lon": 85.8152741,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:housenumber": "ew Marine Drive, Swargadwar,",
+          "addr:postcode": "752001",
+          "addr:street": "Marine Drive Road",
+          "internet_access": "yes",
+          "name": "Hotel New Sea Hawk",
+          "phone": "06752231500",
+          "stars": "3",
+          "tourism": "hotel",
+          "website": "https://hotelnewseahawk.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4520320535,
+        "lat": 19.7936808,
+        "lon": 85.8196609,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "Marine Drive Road",
+          "internet_access": "yes",
+          "level": "3",
+          "name": "Hotel Pulin Puri",
+          "phone": "+916752220700",
+          "rooms": "100",
+          "smoking": "outside",
+          "stars": "3",
+          "tourism": "hotel",
+          "website": "https://www.hotelpulinpuri.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4540132635,
+        "lat": 19.8042839,
+        "lon": 85.8490023,
+        "tags": {
+          "name": "Santana Hotel",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4592083189,
+        "lat": 19.8053345,
+        "lon": 85.8516598,
+        "tags": {
+          "addr:street": "Shribihar Chhak",
+          "internet_access": "wlan",
+          "name": "Santana",
+          "name:en": "Santana",
+          "name:ja": "サンタナ",
+          "phone": "251491",
+          "tourism": "hotel",
+          "website": "https://www.indiasantana.net/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4601062689,
+        "lat": 19.7956431,
+        "lon": 85.8237325,
+        "tags": {
+          "name": "Hotel Shakuntala Palace",
+          "name:en": "Hotel Shakuntala Palace",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4601224189,
+        "lat": 19.7936691,
+        "lon": 85.8195925,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Ruchira",
+          "name:en": "Ruchira"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4648502894,
+        "lat": 19.7955038,
+        "lon": 85.8238434,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Ruchira annex",
+          "name:en": "Ruchira annex"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4648502895,
+        "lat": 19.795287,
+        "lon": 85.8238672,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Bhojohori Manna",
+          "name:en": "Bhojohori Manna",
+          "name:or": "ଭୋଜୋହୋରି ମାନ୍ନା",
+          "opening_hours": "Mo-Su,PH 12:00-22:00"
+        }
+      },
+      {
+        "type": "node",
+        "id": 4672913589,
+        "lat": 19.8069848,
+        "lon": 85.8210928,
+        "tags": {
+          "addr:street": "Grand Road",
+          "internet_access": "wlan",
+          "name": "Shree Vishnu Darshan Holiday Home",
+          "name:en": "Shree Vishnu Darshan Holiday Home",
+          "phone": "+916752252155",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 5827266885,
+        "lat": 19.802533,
+        "lon": 85.8461476,
+        "tags": {
+          "name": "Divine Beach Homestay",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6149803885,
+        "lat": 19.7934916,
+        "lon": 85.8160756,
+        "tags": {
+          "addr:street": "Marine Drive Road",
+          "name": "HOTEL KONARK",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6161219642,
+        "lat": 19.7967142,
+        "lon": 85.8258767,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:housenumber": "SHOP NO. 1, GROUND FLOOR, PLOT NO. 223",
+          "addr:street": "Marine Drive Road",
+          "amenity": "fast_food",
+          "brand": "Domino's",
+          "brand:ks": "ڈومینوز",
+          "brand:pa": "ਡੋਮੀਨੋਜ਼",
+          "brand:ur": "ڈومینوز",
+          "brand:wikidata": "Q839466",
+          "brand:wikipedia": "en:Domino's Pizza",
+          "cuisine": "pizza",
+          "delivery": "yes",
+          "name": "Domino's",
+          "name:ks": "ڈومینوز",
+          "name:pa": "ਡੋਮੀਨੋਜ਼",
+          "name:ur": "ڈومینوز",
+          "phone": "18602100000",
+          "smoking": "no"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6307816391,
+        "lat": 19.7948981,
+        "lon": 85.8161266,
+        "tags": {
+          "addr:street": "Satasan road",
+          "name": "Smile Holiday",
+          "name:en": "Smile holiday",
+          "phone": "+917978266997",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6422357485,
+        "lat": 19.7976185,
+        "lon": 85.8343827,
+        "tags": {
+          "name": "Model Beach",
+          "tourism": "attraction",
+          "website": "http://www.puribeach.net"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6422675186,
+        "lat": 19.8021386,
+        "lon": 85.840398,
+        "tags": {
+          "name": "Hotel Krishna Resorts and Restaurant (pure veg)",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 6670184085,
+        "lat": 19.7933187,
+        "lon": 85.8186734,
+        "tags": {
+          "amenity": "bus_station",
+          "bus": "yes",
+          "name": "Bus to Puri station",
+          "public_transport": "station"
+        }
+      },
+      {
+        "type": "node",
+        "id": 8236272317,
+        "lat": 19.8005148,
+        "lon": 85.8449576,
+        "tags": {
+          "name": "New Shankar International",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 10725468705,
+        "lat": 19.8012729,
+        "lon": 85.8374899,
+        "tags": {
+          "amenity": "restaurant",
+          "name": "Vbrance The Food Court"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11162549440,
+        "lat": 19.7937544,
+        "lon": 85.8183334,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:street": "Satsana Road",
+          "amenity": "restaurant",
+          "cuisine": "indian",
+          "name": "Ganguram Sweets",
+          "name:bn": "গাঙ্গুরাম সুইটস",
+          "phone": "+91 06752 2297688"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11162551237,
+        "lat": 19.7936698,
+        "lon": 85.8193526,
+        "tags": {
+          "name": "Hotel Sonali",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 11680922769,
+        "lat": 19.8031962,
+        "lon": 85.8446033,
+        "tags": {
+          "name": "Travellers Inn",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 12181493982,
+        "lat": 19.8027969,
+        "lon": 85.8425177,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "pizza",
+          "name": "Honey Bee Bakery & Pizza"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13245845340,
+        "lat": 19.7957979,
+        "lon": 85.8137138,
+        "tags": {
+          "amenity": "fast_food",
+          "cuisine": "indian",
+          "diet:vegan": "yes",
+          "diet:vegetarian": "yes",
+          "name": "Radha mani roti supplier",
+          "opening_hours": "\"everning. from 4 PM maybe\""
+        }
+      },
+      {
+        "type": "node",
+        "id": 13245942463,
+        "lat": 19.7939835,
+        "lon": 85.8119208,
+        "tags": {
+          "name": "Hotel Rohit Rohini",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13245942464,
+        "lat": 19.7940252,
+        "lon": 85.8119392,
+        "tags": {
+          "amenity": "restaurant",
+          "cuisine": "indian;bengali;chinese",
+          "diet:vegetarian": "yes",
+          "name": "Rohini restaurant",
+          "opening_hours": "Mo-Su 09:00-21:00"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13245954062,
+        "lat": 19.7957921,
+        "lon": 85.8136885,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:full": "Plot no-35, Gourabat Sahi, Near Pani Tanki, Puri",
+          "addr:housenumber": "Plot 35",
+          "addr:place": "Gourabat Sahi",
+          "brand": "OYO Flagship",
+          "guest_house": "guest_house",
+          "name": "Adritra Guest House",
+          "note": "Located near local landmark \"Pani Tanki (Water Tower)",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13520679507,
+        "lat": 19.8085041,
+        "lon": 85.8219131,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:street": "Grand Road",
+          "name": "Guest house of SCGM",
+          "office": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13564557083,
+        "lat": 19.7933803,
+        "lon": 85.8152456,
+        "tags": {
+          "amenity": "restaurant"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13564689002,
+        "lat": 19.7918359,
+        "lon": 85.802801,
+        "tags": {
+          "name": "Gour Govinda Swami ashram guesthouse",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13564857159,
+        "lat": 19.7940897,
+        "lon": 85.8117092,
+        "tags": {
+          "alcohol": "no",
+          "amenity": "place_of_worship",
+          "denomination": "gaudiya_vaishnavism",
+          "diet:vegetarian": "yes",
+          "guest_house": "ashram",
+          "name": "Sri Srirup Siddhanti Gaudiya Sevashram",
+          "name:en": "Sri Srirup Siddhanti Gaudiya Sevashram",
+          "name:hi": "श्री श्रीरूप सिद्धान्ती गौडीय सेवाश्रम",
+          "operator": "Sri Srirup Siddhanti Gaudiya Sevashram",
+          "phone": "+91 8895060301;+91 9827750098",
+          "religion": "hindu",
+          "smoking": "no",
+          "tourism": "guest_house",
+          "website": "https://bvmlu.org/SBSSM/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13684281413,
+        "lat": 19.8099482,
+        "lon": 85.8267807,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "Grand Road",
+          "air_conditioning": "yes",
+          "brand": "Hotel Sukadev Homes",
+          "email": "hotelsdhomes24@gmail.com",
+          "geyser:type": "yes",
+          "internet_access": "yes",
+          "name": "Hotel Sukadev Homes",
+          "payment:cash": "yes",
+          "payment:upi": "yes",
+          "phone": "+91 9668927568",
+          "rooms": "18",
+          "tourism": "hotel",
+          "website": "https://www.hotelsdhomes.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 13684700029,
+        "lat": 19.8040053,
+        "lon": 85.8167155,
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "West gate of Jagannath temple",
+          "air_conditioning": "yes",
+          "brand": "Hotel Bishnu Bhaban",
+          "email": "bishnu.bhawan22@gmail.com",
+          "internet_access": "yes",
+          "internet_access:fee": "yes",
+          "name": "Hotel Bishnu Bhaban",
+          "phone": "+91 9078922710",
+          "rooms": "82",
+          "tourism": "hotel",
+          "website": "https://bishnubhaban.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14221294197,
+        "lat": 19.7944469,
+        "lon": 85.8217163,
+        "tags": {
+          "addr:housenumber": "Puri",
+          "addr:street": "Sea Beach Rd",
+          "name": "Golden Tree",
+          "tourism": "hotel",
+          "website": "https://hotelgoldentree.in/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14221300030,
+        "lat": 19.7916813,
+        "lon": 85.8131104,
+        "tags": {
+          "addr:street": "New Marin Drive Road, Jagannath Temple Rd, Puri, Odisha 752001",
+          "name": "Camellia Hotel & Resort's Puri",
+          "tourism": "hotel",
+          "website": "http://www.hotelcamelliapuri.com/"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14221300846,
+        "lat": 19.7934666,
+        "lon": 85.8161621,
+        "tags": {
+          "addr:street": "Jagannath Temple Rd, Puri, Odisha 752001",
+          "amenity": "restaurant",
+          "name": "Kakatua Mistanna Bhandar"
+        }
+      },
+      {
+        "type": "node",
+        "id": 14221412953,
+        "lat": 19.8088531,
+        "lon": 85.8321762,
+        "tags": {
+          "addr:street": "VIP Rd, near Puri Fire Station, Puri, Odisha 752001",
+          "amenity": "restaurant",
+          "description": "Veg - Non Veg",
+          "name": "Dalma"
+        }
+      },
+      {
+        "type": "way",
+        "id": 719282177,
+        "center": {
+          "lat": 19.8053434,
+          "lon": 85.821086
+        },
+        "nodes": [
+          6752769002,
+          6752769021,
+          6752769003,
+          6752769004,
+          6752769005,
+          6752769006,
+          6752769007,
+          6752769008,
+          6752769009,
+          6752769010,
+          6752769011,
+          6752769012,
+          6752769013,
+          6752769014,
+          6752769015,
+          6752769016,
+          6752769017,
+          6752769002
+        ],
+        "tags": {
+          "castle_type": "palace",
+          "historic": "castle",
+          "name": "Sri Nahar"
+        }
+      },
+      {
+        "type": "way",
+        "id": 866150024,
+        "center": {
+          "lat": 19.7962293,
+          "lon": 85.8272968
+        },
+        "nodes": [
+          8073270471,
+          8073270472,
+          8073270473,
+          8073270474,
+          8073270475,
+          8073270476,
+          8073270477,
+          8073270478,
+          8073270479,
+          8073270480,
+          8073270471
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:postcode": "752002",
+          "addr:street": "Governer house road",
+          "leisure": "park",
+          "name": "Mahatma Gandhi Park",
+          "name:etymology:wikidata": "Q1001",
+          "opening_hours": "Mo-Su 06:00-22:00",
+          "operator": "Puri Municipality"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1314683285,
+        "center": {
+          "lat": 19.8029143,
+          "lon": 85.8450582
+        },
+        "nodes": [
+          12168457752,
+          12168457751,
+          12168457750,
+          12168457749,
+          12168457748,
+          12168457747,
+          12168457746,
+          12168457745,
+          12168457744,
+          4573020142,
+          12168457752
+        ],
+        "tags": {
+          "building": "yes",
+          "internet_access": "wlan",
+          "name": "Z Hotel",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539646,
+        "center": {
+          "lat": 19.7991014,
+          "lon": 85.8360468
+        },
+        "nodes": [
+          12636285105,
+          12636285106,
+          12636285107,
+          12636285108,
+          12636285109,
+          12636285110,
+          12636285111,
+          12636285112,
+          12636285113,
+          12636285114,
+          12636285115,
+          12636285116,
+          12636285117,
+          12636285118,
+          12636285119,
+          12636285120,
+          12636285121,
+          12636285122,
+          12636285105
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752002",
+          "addr:street": "Chakra Tirtha Road",
+          "brand": "The Gallery Group",
+          "building": "hotel",
+          "building:colour": "#F6F0D0",
+          "building:levels": "3",
+          "email": "hsamudra@samudrapuri.com",
+          "height": "8",
+          "name": "Samudra Hotel",
+          "phone": "+91-9776-360105",
+          "tourism": "hotel",
+          "website": "https://www.thegallerygroups.com/hotel-details.php?hotel_id=2"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539647,
+        "center": {
+          "lat": 19.8020497,
+          "lon": 85.8381935
+        },
+        "nodes": [
+          12636285124,
+          12636285125,
+          12636285126,
+          12636285127,
+          12636285128,
+          12636285129,
+          12636285130,
+          12636285131,
+          12636285132,
+          12636285133,
+          12636285134,
+          12636285135,
+          12636285136,
+          12636285137,
+          12636285138,
+          12636285139,
+          12636285140,
+          12636285141,
+          12636285142,
+          12636285143,
+          12636285144,
+          12636285145,
+          12636285146,
+          12636285147,
+          12636285148,
+          12636285149,
+          12636285150,
+          12636285151,
+          12636285152,
+          12636285153,
+          12636285154,
+          12636285155,
+          12636285156,
+          12636285124
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752002",
+          "addr:street": "Chakra Tirtha Road",
+          "building": "hotel",
+          "building:colour": "#ffffff",
+          "building:levels": "2",
+          "height": "6",
+          "name": "Chanakya BNR Hotel",
+          "phone": "+91-9778-373373",
+          "roof:colour": "#ffffff",
+          "tourism": "hotel",
+          "website": "https://www.chanakyabnrpuri.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539653,
+        "center": {
+          "lat": 19.7982017,
+          "lon": 85.8320559
+        },
+        "nodes": [
+          12636295821,
+          12636295822,
+          12636295823,
+          12636295824,
+          12636295825,
+          12636295826,
+          12636295827,
+          12636295828,
+          12636295829,
+          12636295830,
+          12636295831,
+          12636295832,
+          12636295833,
+          12636295834,
+          12636295821
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752002",
+          "addr:street": "Chakra Tirtha Road",
+          "brand": "OTDC (Odisha Tourism Development Corporation)",
+          "building": "yes",
+          "building:colour": "#ffffff",
+          "building:levels": "2",
+          "email": "puri.panthanivas@gmail.com",
+          "height": "6",
+          "name": "Panthanivas",
+          "phone": "+91-9078-885530",
+          "tourism": "hotel",
+          "website": "https://otdc.odisha.gov.in/accommodations/panthanivas-puri"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539661,
+        "center": {
+          "lat": 19.797756,
+          "lon": 85.8324285
+        },
+        "nodes": [
+          12636295874,
+          12636295875,
+          12636295876,
+          12636295877,
+          12636295874
+        ],
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "cuisine": "indian",
+          "name": "Nimantran"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539662,
+        "center": {
+          "lat": 19.7986952,
+          "lon": 85.8344407
+        },
+        "nodes": [
+          12636295878,
+          12636295879,
+          12636295880,
+          12636295881,
+          12636295882,
+          12636295883,
+          12636295878
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752002",
+          "addr:street": "Chakra Tirtha Road",
+          "brand": "Mayfair",
+          "building": "hotel",
+          "building:levels": "3",
+          "email": "reservations@mayfairhotels.com",
+          "height": "8",
+          "name": "Mayfair Waves",
+          "phone": "+91-6742-610101",
+          "tourism": "hotel",
+          "website": "https://www.mayfairhotels.com/waves-puri/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539664,
+        "center": {
+          "lat": 19.7989216,
+          "lon": 85.8351387
+        },
+        "nodes": [
+          12636295888,
+          12636295889,
+          12636295890,
+          12636295891,
+          12636295892,
+          12636295893,
+          12636295894,
+          12636295895,
+          12636295896,
+          12636295897,
+          12636295898,
+          12636295899,
+          12636295888
+        ],
+        "tags": {
+          "building": "hotel",
+          "building:colour": "#c8d2db",
+          "building:levels": "4",
+          "email": "vijoyahotel2020@gmail.com",
+          "height": "9",
+          "name": "Hotel Vijoya International",
+          "phone": "+91-6752-222702",
+          "tourism": "hotel",
+          "website": "https://vijoyainternational.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539666,
+        "center": {
+          "lat": 19.7975352,
+          "lon": 85.8313823
+        },
+        "nodes": [
+          12636295910,
+          12636295911,
+          12636295912,
+          12636295913,
+          12636295914,
+          12636295915,
+          12636295916,
+          12636295917,
+          12636295918,
+          12636295919,
+          12636295910
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "VIP Road",
+          "building": "yes",
+          "building:levels": "4",
+          "email": "hotelgoldenpalacepuri56@gmail.com",
+          "height": "9",
+          "name": "Hotel Golden Palace",
+          "phone": "+91-8235-255769",
+          "tourism": "hotel",
+          "website": "https://hotelgoldenspalacepuri.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539667,
+        "center": {
+          "lat": 19.7885524,
+          "lon": 85.8029305
+        },
+        "nodes": [
+          12636295920,
+          12636295921,
+          12636295922,
+          12636295923,
+          12636295920
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "Marine Drive Road",
+          "amenity": "cafe",
+          "building": "yes",
+          "name": "Cafe Cookies",
+          "opening_hours": "Mo-Su 08:00-23:00"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539671,
+        "center": {
+          "lat": 19.7877284,
+          "lon": 85.7993633
+        },
+        "nodes": [
+          12636295986,
+          12636295987,
+          12636295988,
+          12636295989,
+          12636295990,
+          12636295991,
+          12636295992,
+          12636295993,
+          12636295994,
+          12636295995,
+          12636295996,
+          12636295997,
+          12636295986
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "brand": "NRS",
+          "building": "hotel",
+          "building:colour": "#fff1d9",
+          "building:levels": "3",
+          "email": "gm@nrsroyalpalace.com",
+          "height": "9",
+          "internet_access": "wlan",
+          "name": "NRS Royal Palace",
+          "phone": "+91-8917-400850",
+          "rooms": "55",
+          "tourism": "hotel",
+          "website": "https://nrsroyalpalace.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1364539672,
+        "center": {
+          "lat": 19.7864303,
+          "lon": 85.7937243
+        },
+        "nodes": [
+          12636295998,
+          12636295999,
+          12636296000,
+          12636296001,
+          12636295998
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "brand": "Swosti Group",
+          "building": "yes",
+          "building:colour": "#ff9885",
+          "building:levels": "13",
+          "email": "crs@swostihotels.com",
+          "height": "24",
+          "name": "Swosti Premium",
+          "phone": "+91-8144-918530",
+          "tourism": "hotel",
+          "website": "https://www.swostihotels.com/swosti-premium-beach-resorts-puri/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065125,
+        "center": {
+          "lat": 19.7899993,
+          "lon": 85.8069699
+        },
+        "nodes": [
+          12669840002,
+          12669840003,
+          12669840004,
+          12669840005,
+          12669840006,
+          12669840007,
+          12669840008,
+          12669840002
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "building": "yes",
+          "building:colour": "#bdf2ff",
+          "building:levels": "3",
+          "email": "gm@hotelprabhupada.com",
+          "height": "6.5",
+          "name": "Hotel Prabhupada",
+          "phone": "+91-9583-002952",
+          "tourism": "hotel",
+          "website": "https://hotelprabhupada.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065126,
+        "center": {
+          "lat": 19.7901156,
+          "lon": 85.8073714
+        },
+        "nodes": [
+          12669840009,
+          12669840010,
+          12669840011,
+          12669840012,
+          12669840009
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "building": "yes",
+          "building:colour": "#e3c988",
+          "building:levels": "3",
+          "email": "gm@hotelshreehari.com",
+          "height": "6",
+          "name": "Hotel Shreehari",
+          "phone": "+91-9861-096444",
+          "tourism": "hotel",
+          "website": "https://www.hotelshreehari.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065128,
+        "center": {
+          "lat": 19.7897465,
+          "lon": 85.8050626
+        },
+        "nodes": [
+          12669840019,
+          12669840020,
+          12669840021,
+          12669840022,
+          12669840023,
+          12669840024,
+          12669840025,
+          12669840026,
+          12669840027,
+          12669840028,
+          12669840029,
+          12669840030,
+          12669840031,
+          12669840032,
+          12669840033,
+          12669840034,
+          12669840035,
+          12669840036,
+          12669840037,
+          12669840038,
+          12669840039,
+          12669840040,
+          12669840041,
+          12669840042,
+          12669840043,
+          12669840044,
+          12669840045,
+          12669840046,
+          12669840047,
+          12669840048,
+          12669840059,
+          12669840061,
+          12669840060,
+          12669840049,
+          12669840050,
+          12669840051,
+          12669840052,
+          12669840053,
+          12669840054,
+          12669840055,
+          12669840056,
+          12669840057,
+          12669840058,
+          12669840019
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "building": "yes",
+          "building:colour": "#fafafa",
+          "building:levels": "2",
+          "email": "booking@hanscocopalmshotels.com",
+          "height": "4",
+          "name": "Hans Coco Palms",
+          "phone": "+91-8650-185668",
+          "roof:colour": "#ffccc4",
+          "tourism": "hotel",
+          "website": "https://hanscocopalmshotels.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065130,
+        "center": {
+          "lat": 19.7889261,
+          "lon": 85.8043114
+        },
+        "nodes": [
+          12669840073,
+          12669840074,
+          12669840075,
+          12669840076,
+          12669840077,
+          12669840078,
+          12669840073
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "brand": "Hotel Sonar Bangla",
+          "building": "yes",
+          "building:colour": "#f0e8d3",
+          "building:levels": "4",
+          "check_date": "2026-09-01",
+          "contact:facebook": "61556963252739",
+          "contact:instagram": "hotelsonarbanglapuri",
+          "email": "puri@hotelsonarbangla.com",
+          "height": "8",
+          "name": "Hotel Sonar Bangla, Puri",
+          "phone": "+91-7291-016036",
+          "tourism": "hotel",
+          "website": "https://www.hotelsonarbangla.com/puri/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065131,
+        "center": {
+          "lat": 19.7866667,
+          "lon": 85.794804
+        },
+        "nodes": [
+          12669840079,
+          12669840080,
+          12669840081,
+          12669840082,
+          12669840083,
+          12669840084,
+          12669840079
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "building": "yes",
+          "building:colour": "#fce9d2",
+          "building:levels": "4",
+          "email": "manager.jeevansandhya@gmail.com",
+          "height": "8",
+          "name": "Jeevan Sandhya",
+          "phone": "+91-7735-747970",
+          "tourism": "hotel",
+          "website": "https://hoteljeevansandhya.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065138,
+        "center": {
+          "lat": 19.7892825,
+          "lon": 85.7991607
+        },
+        "nodes": [
+          12669840128,
+          12669840129,
+          12669840130,
+          12669840131,
+          12669840132,
+          12669840133,
+          12669840134,
+          12669840135,
+          12669840136,
+          12669840137,
+          12669840138,
+          12669840139,
+          12669840140,
+          12669840141,
+          12669840142,
+          12669840143,
+          12669840128
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:housenumber": "182-184, 189-191",
+          "addr:postcode": "752001",
+          "addr:street": "Baliapanda Road",
+          "brand": "Treebo Club",
+          "building": "yes",
+          "building:colour": "#fffbb8",
+          "building:levels": "2",
+          "height": "5",
+          "name": "Treebo Siddharth International",
+          "phone": "+91-9322-800100",
+          "tourism": "hotel",
+          "website": "https://www.treebo.com/hotels-in-puri/treebo-sidhartha-international-baliapanda-baliapanda-2961/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1368065139,
+        "center": {
+          "lat": 19.7889168,
+          "lon": 85.7991439
+        },
+        "nodes": [
+          12669840144,
+          12669840145,
+          12669840146,
+          12669840147,
+          12669840148,
+          12669840149,
+          12669840144
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:housenumber": "182-184, 189-191",
+          "addr:postcode": "752001",
+          "addr:street": "Baliapanda Road",
+          "alt_name": "Hotel Larina",
+          "building": "yes",
+          "building:colour": "#8a5a01",
+          "building:levels": "3",
+          "height": "6",
+          "name": "Yashasvi Inn",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185718,
+        "center": {
+          "lat": 19.7868984,
+          "lon": 85.7970653
+        },
+        "nodes": [
+          12752066468,
+          12752066469,
+          12752066470,
+          12752066471,
+          12752066468
+        ],
+        "tags": {
+          "brand": "Regenta Rewards",
+          "building": "yes",
+          "building:levels": "4",
+          "email": "gm.rcpo@royalorchidhotels.com",
+          "name": "Regenta Cental",
+          "phone": "+91-912-475-4005",
+          "tourism": "hotel",
+          "website": "https://regentarewards.com/hotel/regenta-central-puri"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185720,
+        "center": {
+          "lat": 19.7875813,
+          "lon": 85.7985845
+        },
+        "nodes": [
+          12752066476,
+          12752066477,
+          12752066478,
+          12752066479,
+          12752066476
+        ],
+        "tags": {
+          "building": "yes",
+          "building:levels": "4",
+          "email": "reservation@thebaysuites.in",
+          "name": "The Bay Suites",
+          "phone": "+91 6290993028",
+          "tourism": "hotel",
+          "website": "https://www.thebaysuites.in/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185721,
+        "center": {
+          "lat": 19.7876326,
+          "lon": 85.7986799
+        },
+        "nodes": [
+          12752066480,
+          12752066481,
+          12752066482,
+          12752066483,
+          12752066480
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Golden Dust",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185722,
+        "center": {
+          "lat": 19.7875411,
+          "lon": 85.7988578
+        },
+        "nodes": [
+          12752066484,
+          12752066485,
+          12752066486,
+          12752066487,
+          12752066484
+        ],
+        "tags": {
+          "building": "yes",
+          "email": "reservations@hotelniladripremium.com",
+          "name": "Niladri Premium",
+          "phone": "+91-743-680-1234",
+          "tourism": "hotel",
+          "website": "https://hotelniladripremium.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185726,
+        "center": {
+          "lat": 19.7875638,
+          "lon": 85.7991009
+        },
+        "nodes": [
+          12752066502,
+          12752066503,
+          12752066504,
+          12752066505,
+          12752066502
+        ],
+        "tags": {
+          "building": "yes",
+          "building:levels": "4",
+          "email": "info@shaktihorizon.in",
+          "name": "Shakti Horizon",
+          "phone": "+91-833-808-0888",
+          "tourism": "hotel",
+          "website": "https://shaktihorizon.in/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185728,
+        "center": {
+          "lat": 19.7887119,
+          "lon": 85.803517
+        },
+        "nodes": [
+          12752066512,
+          12752066513,
+          12752066514,
+          12752066515,
+          12752066512
+        ],
+        "tags": {
+          "brand": "Chobs",
+          "building": "yes",
+          "name": "Dreamland",
+          "tourism": "hotel",
+          "website": "https://hoteldreamlandpuri.chobs.in/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185729,
+        "center": {
+          "lat": 19.788702,
+          "lon": 85.8027192
+        },
+        "nodes": [
+          12752066516,
+          12752066517,
+          12752066518,
+          12752066519,
+          12752066516
+        ],
+        "tags": {
+          "building": "yes",
+          "email": "info@hotelriverapuri.com",
+          "name": "Rivera",
+          "phone": "+91-744-009-9371",
+          "tourism": "hotel",
+          "website": "https://hotelriverapuri.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1377185730,
+        "center": {
+          "lat": 19.7883071,
+          "lon": 85.8014158
+        },
+        "nodes": [
+          12752066520,
+          12752066521,
+          12752066522,
+          12752066523,
+          12752066524,
+          12752066525,
+          12752066520
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "Lucky India",
+          "phone": "+91 97779 92581",
+          "tourism": "hotel",
+          "website": "https://www.luckyindiahotels.com/"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1443474622,
+        "center": {
+          "lat": 19.7958935,
+          "lon": 85.8137488
+        },
+        "nodes": [
+          13245785734,
+          13245785735,
+          13245785736,
+          13245785737,
+          13245785734
+        ],
+        "tags": {
+          "building": "hostel",
+          "building:levels": "5",
+          "name": "Guest House Basant Kutir",
+          "tourism": "hostel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1478585790,
+        "center": {
+          "lat": 19.8082718,
+          "lon": 85.8269474
+        },
+        "nodes": [
+          13564315939,
+          13564315940,
+          13564315941,
+          13564315942,
+          13564315939
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:place": "Heragohiri Sahi",
+          "addr:state": "Odisha",
+          "alt_name": "Ahula Matha",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "denomination": "gaudiya_vaishnavism",
+          "description": "Ahulya Math (Ahula Matha), an old Gaudiya Vaishnava temple in Heragohiri Sahi where Advaita Acharya stayed. Based on historical sources from thegaudiyatreasuresofbengal.com and holydham.com.\"",
+          "historic": "temple",
+          "name": "Ahulya Math",
+          "name:ru": "Ахулья Матх",
+          "religion": "hindu"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1478658363,
+        "center": {
+          "lat": 19.8083536,
+          "lon": 85.8218193
+        },
+        "nodes": [
+          13564984217,
+          13564984218,
+          13564984219,
+          13564984220,
+          13564984217
+        ],
+        "tags": {
+          "building": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1478658364,
+        "center": {
+          "lat": 19.808556,
+          "lon": 85.8219553
+        },
+        "nodes": [
+          13564984221,
+          13564984222,
+          13564984223,
+          13564984224,
+          13564984221
+        ],
+        "tags": {
+          "building": "yes",
+          "tourism": "guest_house"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1548261101,
+        "center": {
+          "lat": 19.7861526,
+          "lon": 85.7942695
+        },
+        "nodes": [
+          14081618852,
+          14081618853,
+          14081618854,
+          14081618855,
+          14081618852
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "White Sands",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "way",
+        "id": 1548261102,
+        "center": {
+          "lat": 19.7879629,
+          "lon": 85.8009369
+        },
+        "nodes": [
+          14081618856,
+          14081618857,
+          14081618858,
+          14081618859,
+          14081618856
+        ],
+        "tags": {
+          "building": "yes",
+          "name": "The Eastern Dham",
+          "tourism": "hotel"
+        }
+      },
+      {
+        "type": "relation",
+        "id": 18782077,
+        "center": {
+          "lat": 19.7985087,
+          "lon": 85.8337628
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": 1364539650,
+            "role": "outer"
+          },
+          {
+            "type": "way",
+            "ref": 1364539651,
+            "role": "outer"
+          },
+          {
+            "type": "way",
+            "ref": 1364539649,
+            "role": "outer"
+          }
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:housenumber": "122, 124, 125",
+          "addr:postcode": "752002",
+          "addr:street": "Chakra Tirtha Road",
+          "brand": "Mayfair",
+          "building": "hotel",
+          "building:colour": "#ffffff",
+          "building:levels": "4",
+          "email": "reservations@mayfairhotels.com",
+          "height": "9",
+          "name": "Mayfair Heritage",
+          "phone": "+91-9237-500101",
+          "roof:colour": "#ffb0a6",
+          "roof:shape": "pyramidal",
+          "tourism": "hotel",
+          "type": "multipolygon",
+          "website": "https://www.mayfairhotels.com/"
+        }
+      },
+      {
+        "type": "relation",
+        "id": 18782078,
+        "center": {
+          "lat": 19.7867107,
+          "lon": 85.795226
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": 556757523,
+            "role": "outer"
+          },
+          {
+            "type": "way",
+            "ref": 556758112,
+            "role": "outer"
+          },
+          {
+            "type": "way",
+            "ref": 1364539668,
+            "role": "outer"
+          }
+        ],
+        "tags": {
+          "brand": "Empires",
+          "building": "yes",
+          "building:colour": "#ffffff",
+          "building:levels": "3",
+          "email": "crs@empireshotel.com",
+          "height": "7",
+          "name": "Empires Hotel",
+          "phone": "+91-0738-1891007",
+          "roof:colour": "#ffbfb3",
+          "roof:shape": "pyramidal",
+          "tourism": "hotel",
+          "type": "multipolygon",
+          "website": "https://www.empireshotel.com/"
+        }
+      },
+      {
+        "type": "relation",
+        "id": 18843865,
+        "center": {
+          "lat": 19.78843,
+          "lon": 85.7956998
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": 1368065134,
+            "role": "outer"
+          },
+          {
+            "type": "way",
+            "ref": 1368065133,
+            "role": "outer"
+          }
+        ],
+        "tags": {
+          "addr:city": "Puri",
+          "addr:district": "Puri",
+          "addr:postcode": "752001",
+          "addr:street": "New Marine Drive Road",
+          "building": "yes",
+          "building:colour": "#fffddb",
+          "building:levels": "3",
+          "email": "reservation@bluelilyhotels.com",
+          "height": "6",
+          "name": "Blue Lily",
+          "phone": "+91-9583-003725",
+          "tourism": "hotel",
+          "type": "multipolygon",
+          "website": "https://bluelilybeachresort.com/"
+        }
+      },
+      {
+        "type": "relation",
+        "id": 18985454,
+        "center": {
+          "lat": 19.7866784,
+          "lon": 85.7965809
+        },
+        "members": [
+          {
+            "type": "way",
+            "ref": 556757525,
+            "role": "outer"
+          },
+          {
+            "type": "way",
+            "ref": 556757526,
+            "role": "outer"
+          }
+        ],
+        "tags": {
+          "brand": "ITC Hotels Lmt.",
+          "building": "yes",
+          "building:levels": "4",
+          "email": "puri@fortunehotels.in",
+          "name": "Fortune Beachfront Puri",
+          "phone": "+91-6752-665-544",
+          "tourism": "hotel",
+          "type": "multipolygon",
+          "website": "https://www.itchotels.com/in/en/fortunebeachfront-puri"
+        }
+      }
+    ]
+  }
+}
