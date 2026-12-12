@@ -152,6 +152,78 @@ development data and are not live or verified
 market prices.
 
 
+## Phase 5 — Restaurant, Café and Nightlife Recommendations
+
+TripSense AI includes a content-based and geographic place recommendation engine built using real OpenStreetMap establishment records.
+
+### Features
+
+- Personalized restaurant recommendations.
+- Cuisine preference matching using TF-IDF and cosine similarity.
+- Nearby café and nightlife discovery.
+- Haversine geographic distance calculations.
+- Destination, category and search radius filtering.
+- Content-based, distance-based and hybrid ranking.
+- Optional strict cuisine word matching.
+- Explainable recommendation scores.
+- Model persistence using Joblib.
+- Integration with the existing TripPlanner service.
+- JSON-compatible recommendation responses.
+
+### Example Usage
+
+```python
+from services.trip_planner import TripPlanner
+
+planner = TripPlanner()
+
+result = planner.discover_places(
+    destination="Goa",
+    latitude=15.5439,
+    longitude=73.7553,
+    food_preferences="seafood",
+    radius_km=5,
+    top_n=5,
+    include_nightlife=True
+)
+
+print(result)
+```
+
+### Ranking Evaluation
+
+Six ranking configurations are compared using Precision@5, Recall@5, NDCG@5, geographic distance and search radius compliance.
+
+The evaluation uses manually constructed queries and cuisine-derived proxy relevance labels.
+
+### Run the Place Recommendation Engine
+
+```bash
+python scripts/prepare_food_places.py
+python -m ml.place_recommender
+python scripts/evaluate_place_recommender.py
+```
+
+### Automated Testing
+
+```bash
+python -m pytest tests/ -v
+```
+
+The project contains 126 automated test cases, including 62 tests introduced during Phase 5.
+
+### Documentation
+
+- [Place Recommendation Engine](docs/place_recommendation_engine.md)
+- [Dataset Documentation](data/README.md)
+- [Budget Estimation Engine](docs/budget_estimation.md)
+- [Destination Recommendation Engine](docs/recommendation_engine.md)
+
+### Disclaimer
+
+Recommendations depend on recorded OpenStreetMap information. Establishment ratings, menu prices, current opening status and live availability are not verified. Geographic distances represent great-circle distances rather than road distances.
+
+
 ## Author
 
 Souvik

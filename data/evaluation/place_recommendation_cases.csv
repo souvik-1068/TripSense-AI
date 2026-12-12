@@ -1,0 +1,11 @@
+case_id,destination,category,preferences,latitude,longitude,radius_km
+1,Goa,restaurant,seafood,15.5439,73.7553,5
+2,Goa,restaurant,indian,15.5439,73.7553,5
+3,Goa,restaurant,italian,15.5439,73.7553,10
+4,Goa,food,chinese,15.5439,73.7553,10
+5,Jaipur,restaurant,north indian,26.9124,75.7873,10
+6,Jaipur,food,indian,26.9124,75.7873,5
+7,Manali,cafe,coffee,32.2396,77.1887,5
+8,Manali,restaurant,indian,32.2396,77.1887,5
+9,Darjeeling,food,chinese,27.0410,88.2663,5
+10,Puri,restaurant,seafood,19.8135,85.8312,5

@@ -4,15 +4,17 @@ import json
 
 from ml.recommender import DestinationRecommender
 from services.budget_estimator import BudgetEstimator
-
+from ml.place_recommender import PlaceRecommender
 
 class TripPlanner:
 
     def __init__(
         self,
         recommender=None,
-        budget_estimator=None
+        budget_estimator=None,
+        place_recommender=None
     ):
+
         self.recommender = (
             recommender
             if recommender is not None
@@ -24,6 +26,8 @@ class TripPlanner:
             if budget_estimator is not None
             else BudgetEstimator()
         )
+
+        self.place_recommender = place_recommender
 
     def plan(
         self,
@@ -216,6 +220,161 @@ class TripPlanner:
             "affordable_only": affordable_only,
             "currency": "INR",
             "recommendations": recommendations[:top_n]
+        }
+
+
+    def discover_places(
+        self,
+        destination,
+        latitude,
+        longitude,
+        food_preferences="",
+        radius_km=5,
+        top_n=5,
+        include_nightlife=True,
+        strict_cuisine=False
+    ):
+
+        if not isinstance(destination, str):
+            raise ValueError(
+                "Destination must be a string."
+            )
+
+        if not destination.strip():
+            raise ValueError(
+                "Destination cannot be empty."
+            )
+
+        if type(include_nightlife) is not bool:
+            raise ValueError(
+                "include_nightlife must be boolean."
+            )
+
+        if not isinstance(food_preferences, str):
+            raise ValueError(
+                "Food preferences must be a string."
+            )
+
+        if type(strict_cuisine) is not bool:
+            raise ValueError(
+                "strict_cuisine must be boolean."
+            )
+
+        if strict_cuisine and not food_preferences.strip():
+            raise ValueError(
+                "Strict cuisine matching requires preferences."
+            )
+
+        if self.place_recommender is None:
+
+            self.place_recommender = PlaceRecommender()
+
+        engine = self.place_recommender
+
+        if (
+            not engine.is_valid_number(latitude)
+            or not -90 <= latitude <= 90
+        ):
+            raise ValueError("Invalid latitude.")
+
+        if (
+            not engine.is_valid_number(longitude)
+            or not -180 <= longitude <= 180
+        ):
+            raise ValueError("Invalid longitude.")
+
+        if (
+            not engine.is_valid_number(radius_km)
+            or radius_km <= 0
+        ):
+            raise ValueError("Radius must be positive.")
+
+        if type(top_n) is not int or top_n < 1:
+            raise ValueError(
+                "top_n must be a positive integer."
+            )
+
+        supported = {
+            name.lower(): name
+            for name in engine.available_destinations()
+        }
+
+        destination_key = destination.strip().lower()
+
+        if destination_key not in supported:
+
+            return {
+                "destination": destination.strip(),
+                "coverage_available": False,
+                "restaurants": [],
+                "cafes": [],
+                "nightlife": [],
+                "nightlife_requested": include_nightlife,
+                "message": (
+                    "Place data is unavailable for "
+                    "this destination."
+                )
+            }
+
+        destination = supported[destination_key]
+
+        common_query = {
+            "destination": destination,
+            "latitude": latitude,
+            "longitude": longitude,
+            "radius_km": radius_km,
+            "top_n": top_n
+        }
+
+        restaurants = engine.recommend(
+            **common_query,
+            category="restaurant",
+            preferences=food_preferences,
+            strict_cuisine=strict_cuisine
+        )
+
+        cafes = engine.recommend(
+            **common_query,
+            category="cafe",
+            ranking_method="distance"
+        )
+
+        nightlife = engine.empty_results()
+
+        if include_nightlife:
+
+            nightlife = engine.recommend(
+                **common_query,
+                category="nightlife",
+                ranking_method="distance"
+            )
+
+        def to_records(frame):
+
+            return json.loads(
+                frame.to_json(
+                    orient="records",
+                    force_ascii=False
+                )
+            )
+
+        return {
+            "destination": destination,
+            "coverage_available": True,
+            "radius_km": radius_km,
+            "food_preferences": food_preferences,
+            "strict_cuisine": strict_cuisine,
+            "nightlife_requested": include_nightlife,
+            "restaurants": to_records(restaurants),
+            "cafes": to_records(cafes),
+            "nightlife": to_records(nightlife),
+            "distance_type": "great_circle",
+            "message": (
+                "Recommendations are based on recorded "
+                "OpenStreetMap data. Current opening "
+                "status, prices and availability are "
+                "not verified."
+            )
         }
 
 

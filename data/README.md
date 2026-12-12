@@ -90,3 +90,73 @@ from illustrative development data.
 
 The current observation dataset contains no
 verified price records.
+
+
+## Phase 5 — Food and Nightlife Establishment Dataset
+
+### Processed Recommendation Dataset
+
+File: `data/processed/food_nightlife_places.csv`
+
+This dataset is derived from the cleaned OpenStreetMap establishment records collected during Phase 2.
+
+The dataset contains named food and nightlife establishments with valid geographic coordinates.
+
+### Dataset Schema
+
+| Column | Description |
+|---|---|
+| place_id | OpenStreetMap element identifier |
+| destination | Destination name |
+| name | Recorded establishment name |
+| category | Establishment category |
+| category_group | Food or nightlife grouping |
+| latitude | Geographic latitude |
+| longitude | Geographic longitude |
+| cuisine | Original recorded cuisine tags |
+| cuisine_clean | Normalized cuisine text |
+| opening_hours | Recorded opening-hours metadata |
+| website | Recorded establishment website |
+| has_cuisine | Cuisine information availability |
+| has_website | Website information availability |
+| has_opening_hours | Opening-hours information availability |
+| metadata_score | Metadata completeness score |
+| combined_features | Text features used for TF-IDF |
+| source | Original data source |
+| retrieved_at | Data retrieval timestamp |
+
+### Preprocessing
+
+The processed dataset can be regenerated using:
+
+```bash
+python scripts/prepare_food_places.py
+```
+
+Unnamed establishments, invalid coordinates and duplicate records are excluded from the recommendation dataset.
+
+The original cleaned dataset is retained.
+
+### Evaluation Datasets
+
+- `evaluation/place_recommendation_cases.csv`: manually constructed recommendation queries.
+- `evaluation/place_evaluation_results.csv`: per-query ranking evaluation results.
+- `evaluation/place_evaluation_summary.csv`: aggregated evaluation metrics.
+
+The evaluation uses recorded cuisine tags as proxy relevance labels. These labels are not independent human judgments.
+
+### Data Attribution
+
+Source: OpenStreetMap contributors.
+
+License: Open Database License (ODbL).
+
+https://www.openstreetmap.org/copyright
+
+### Data Limitations
+
+Establishment coverage, cuisine tags, websites and opening-hours information may be incomplete or outdated.
+
+Customer ratings, menu prices and live establishment availability are not provided.
+
+Missing records do not establish that an establishment or service is unavailable in the real world.
