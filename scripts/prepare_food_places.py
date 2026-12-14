@@ -26,20 +26,13 @@ VALID_CATEGORIES = {
 
 
 def has_known_value(series):
-
-    values = (
-        series.fillna("")
-        .astype(str)
+    return ~(
+        series.astype("string")
+        .fillna("")
         .str.strip()
         .str.lower()
+        .isin(["", "unknown", "none", "nan"])
     )
-
-    return ~values.isin([
-        "",
-        "unknown",
-        "none",
-        "nan"
-    ])
 
 
 def clean_cuisine(value):
