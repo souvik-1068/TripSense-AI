@@ -1,0 +1,589 @@
+place_id,destination,name,display_name,name_is_generated,category,category_label,category_group,latitude,longitude,website,opening_hours,has_name,has_website,has_opening_hours,metadata_score,source,retrieved_at
+node_1051796516,Puri,Puri Bus Station,Puri Bus Station,False,bus_station,Bus Station,transport,19.8147662,85.8391133,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_1051796615,Puri,Puri Local Bus Stand,Puri Local Bus Stand,False,bus_station,Bus Station,transport,19.8157012,85.8379388,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_2669102686,Puri,Puri,Puri,False,station,Railway Station,transport,19.8079337,85.8377905,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_4183319302,Puri,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,19.8031552,85.8430449,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_4183332743,Puri,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,19.80613,85.8372958,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_4183385010,Puri,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,19.8054996,85.850899,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_6670184085,Puri,Bus to Puri station,Bus to Puri station,False,bus_station,Bus Station,transport,19.7933187,85.8186734,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:47:42.973265+00:00
+node_535560191,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5460741,73.7606428,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_535560224,Goa,Baga Beach Bus stop,Baga Beach Bus stop,False,bus_stop,Bus Stop,transport,15.5625897,73.7489122,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1321187284,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.5456736,73.7643579,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1687186821,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5129601,73.768902,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1687471914,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5616331,73.7495188,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1688110011,Goa,Calangute Bus Stop,Calangute Bus Stop,False,bus_stop,Bus Stop,transport,15.5457329,73.7645502,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1688110164,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4988322,73.7715185,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1688110277,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5150298,73.7683142,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1688110326,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.543939,73.7653491,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_1688110375,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.562002,73.7496405,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_2093117760,Goa,Pappa House Junction,Pappa House Junction,False,bus_stop,Bus Stop,transport,15.5956711,73.7445612,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_2195780765,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4987446,73.8333173,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_2207027769,Goa,Candolim taxi,Candolim taxi,False,taxi,Taxi Stand,transport,15.5130615,73.7689535,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_2675636060,Goa,Marna Link Road,Marna Link Road,False,bus_stop,Bus Stop,transport,15.6159438,73.7858968,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_2682368920,Goa,Porvorim Copel,Porvorim Copel,False,bus_stop,Bus Stop,transport,15.5347291,73.8238891,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3155759214,Goa,Ferry Wharf,Ferry Wharf,False,bus_stop,Bus Stop,transport,15.5011499,73.8253101,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250334426,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4803853,73.8121193,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250334961,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4774423,73.8120121,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250336562,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4836216,73.8092121,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250336794,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4852825,73.810752,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250336868,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4861212,73.8114802,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250336955,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4883098,73.8136994,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250336959,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4897419,73.8149911,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250337096,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4941467,73.8181866,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250338244,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4875057,73.8129768,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250338327,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5003848,73.821374,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3250569761,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4947051,73.8319557,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3289932661,Goa,DMC College,DMC College,False,bus_stop,Bus Stop,transport,15.5953072,73.7971433,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3289932664,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6014533,73.7934981,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3289988145,Goa,St. Michael's Church Anjuna,St. Michael's Church Anjuna,False,bus_stop,Bus Stop,transport,15.5900704,73.7649568,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3289990580,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5876353,73.7604127,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_3290014763,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5838831,73.7488176,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4077132028,Goa,Ferry Wharf,Ferry Wharf,False,bus_stop,Bus Stop,transport,15.5009883,73.8257937,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4077135925,Goa,Old Secratariat,Old Secratariat,False,bus_stop,Bus Stop,transport,15.5009019,73.829336,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4081434322,Goa,Joey's Car Rental,Joey's Car Rental,False,car_rental,Car Rental,rental,15.5013105,73.8259103,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4288428291,Goa,Young Goa Car rentals,Young Goa Car rentals,False,car_rental,Car Rental,rental,15.614001,73.77096,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4302895995,Goa,S.F.X Car Rentals,S.F.X Car Rentals,False,car_rental,Car Rental,rental,15.4994062,73.7715555,https://sfxautorentals.com/,24/7,True,True,True,1.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4357517752,Goa,Walke,Walke,False,bus_stop,Bus Stop,transport,15.5997291,73.8158446,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4357517753,Goa,Walke,Walke,False,bus_stop,Bus Stop,transport,15.599617,73.8157129,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4357520323,Goa,Hutatma Chowk,Hutatma Chowk,False,bus_stop,Bus Stop,transport,15.5909554,73.8104779,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4357528498,Goa,Mapusa Court,Mapusa Court,False,bus_stop,Bus Stop,transport,15.594078,73.8144327,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4357528499,Goa,Mapusa Court,Mapusa Court,False,bus_stop,Bus Stop,transport,15.5934506,73.8140602,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4476744993,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6304781,73.7363403,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4476756590,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6305219,73.7362653,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4527807291,Goa,Vagator Beach Road Junction,Vagator Beach Road Junction,False,bus_stop,Bus Stop,transport,15.5985157,73.7441047,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4529841690,Goa,Anjuna Beach,Anjuna Beach,False,bus_stop,Bus Stop,transport,15.5853154,73.7415276,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4546240991,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4725015,73.8117059,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4692563013,Goa,Mall de Goa,Mall de Goa,False,bus_stop,Bus Stop,transport,15.5252298,73.8267164,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_4692563529,Goa,Baigos,Baigos,False,car_rental,Car Rental,rental,15.5730888,73.7651983,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_5001803384,Goa,Rent a car and bike,Rent a car and bike,False,car_rental,Car Rental,rental,15.5328467,73.7643013,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_5002386840,Goa,Rent a Bike,Rent a Bike,False,bicycle_rental,Bicycle Rental,rental,15.5996168,73.7401967,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_5301572323,Goa,Airport Taxi - Pickup / Drop - Car rental Goa,Airport Taxi - Pickup / Drop - Car rental Goa,False,car_rental,Car Rental,rental,15.585855,73.7436613,https://goantaxi.com/,Mo-Su 08:00-20:00,True,True,True,1.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_5395291071,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.5446817,73.7732472,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_5418249621,Goa,Chapora Village,Chapora Village,False,bus_stop,Bus Stop,transport,15.6038069,73.7399573,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_5463413947,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.6184388,73.7337515,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_6204178105,Goa,Auto Stand,Auto Stand,False,taxi,Taxi Stand,transport,15.4984161,73.8288479,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_6233178985,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6264671,73.7662234,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_6233178986,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6292402,73.726993,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_6340923987,Goa,Palmarinha Santosh rental,Palmarinha Santosh rental,False,car_rental,Car Rental,rental,15.5505621,73.7718915,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8408955659,Goa,Bike Rentals in Goa,Bike Rentals in Goa,False,car_rental,Car Rental,rental,15.508814,73.7698236,https://www.bikerentalsingoa.in/,,True,True,False,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8412005500,Goa,Goa taxi Services,Goa taxi Services,False,taxi,Taxi Stand,transport,15.4984327,73.7682518,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8412324063,Goa,Ravi Taxi Service,Ravi Taxi Service,False,taxi,Taxi Stand,transport,15.4991139,73.7696754,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8412599578,Goa,Vailankani Car And Bike Rentals,Vailankani Car And Bike Rentals,False,car_rental,Car Rental,rental,15.5013013,73.7712441,https://valankani-car-and-bike-rentals.business.site/,24/7,True,True,True,1.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8414616392,Goa,Hotspot Holidays (Rent A Bike /Car),Hotspot Holidays (Rent A Bike /Car),False,car_rental,Car Rental,rental,15.5063216,73.7702356,,Mo-Su 08:00-21:00,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8415948536,Goa,Rupesh Car & Bike Rentals,Rupesh Car & Bike Rentals,False,car_rental,Car Rental,rental,15.509538,73.769187,,24/7,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8421056445,Goa,Sai Shradha Car Rental and Taxi Service,Sai Shradha Car Rental and Taxi Service,False,car_rental,Car Rental,rental,15.5117036,73.7670189,,24/7,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8423547439,Goa,Reliable Taxi Service in Goa,Reliable Taxi Service in Goa,False,taxi,Taxi Stand,transport,15.5006707,73.7715882,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8425068697,Goa,Angelo's Bikes Rentals,Angelo's Bikes Rentals,False,bicycle_rental,Bicycle Rental,rental,15.5030455,73.7714279,,Mo-Su 09:00-19:00,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8425613106,Goa,Scorpio Car Rentals,Scorpio Car Rentals,False,car_rental,Car Rental,rental,15.5079269,73.7711672,,24/7,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8431422695,Goa,Self Drive Car rentals,Self Drive Car rentals,False,car_rental,Car Rental,rental,15.5109738,73.7706385,https://selfdrivecargoa.com/,24/7,True,True,True,1.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8431448226,Goa,Amrut Travels,Amrut Travels,False,taxi,Taxi Stand,transport,15.5105228,73.7705944,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_8431506689,Goa,Go Goa Car Rentals | Self Drive Car Rentals | Car Hire,Go Goa Car Rentals | Self Drive Car Rentals | Car Hire,False,car_rental,Car Rental,rental,15.5090835,73.7708684,https://gogoacarrentals.com/,24/7,True,True,True,1.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10734659251,Goa,Cyclingzen,Cyclingzen,False,bicycle_rental,Bicycle Rental,rental,15.6001295,73.7658832,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10753095268,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4937004,73.8320476,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10758181909,Goa,Auto Stand,Auto Stand,False,taxi,Taxi Stand,transport,15.4996253,73.8325112,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10758478851,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4936275,73.8200106,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10758498605,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4884497,73.8136041,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10819036153,Goa,Mapusa Auto Stand,Mapusa Auto Stand,False,taxi,Taxi Stand,transport,15.5893188,73.8098919,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10819036176,Goa,New Bus Stand,New Bus Stand,False,bus_stop,Bus Stop,transport,15.5888198,73.8092523,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10819359287,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5999355,73.7449045,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10965420878,Goa,Chapora Market,Chapora Market,False,bus_stop,Bus Stop,transport,15.603587,73.7418658,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10966019707,Goa,Badem Bus Stand,Badem Bus Stand,False,bus_station,Bus Station,transport,15.6081653,73.7499332,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_10969361353,Goa,Vailankanni Car Rentals,Vailankanni Car Rentals,False,car_rental,Car Rental,rental,15.5216511,73.7669704,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_11077377377,Goa,Kucheli,Kucheli,False,bus_stop,Bus Stop,transport,15.6107228,73.8129678,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_11083413038,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5839779,73.7487612,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_11235241287,Goa,Blue Star,Blue Star,False,bus_stop,Bus Stop,transport,15.6079586,73.812426,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12127787146,Goa,Mapusa Pilot Stand,Mapusa Pilot Stand,False,taxi,Taxi Stand,transport,15.5892548,73.8098073,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12127787179,Goa,PF 10 To Marna-Siolim-Morjim,PF 10 To Marna-Siolim-Morjim,False,bus_stop,Bus Stop,transport,15.5889083,73.8102393,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12155646088,Goa,Auto Stand,Auto Stand,False,taxi,Taxi Stand,transport,15.5894173,73.8114565,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12155646100,Goa,Mapusa Taxi Stand,Mapusa Taxi Stand,False,taxi,Taxi Stand,transport,15.5901085,73.8101441,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12188319896,Goa,Blue Star,Blue Star,False,bus_stop,Bus Stop,transport,15.607823,73.8125928,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12188376726,Goa,Om Sai Rent A Car,Om Sai Rent A Car,False,car_rental,Car Rental,rental,15.5823488,73.7415449,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12188376730,Goa,Galaxy Hospital,Galaxy Hospital,False,bus_stop,Bus Stop,transport,15.6056945,73.8130665,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12188376732,Goa,Kucheli,Kucheli,False,bus_stop,Bus Stop,transport,15.6106428,73.8128143,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12188376735,Goa,Galaxy Hospital,Galaxy Hospital,False,bus_stop,Bus Stop,transport,15.6057058,73.812928,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12200798375,Goa,Fondac Arradi,Fondac Arradi,False,bus_stop,Bus Stop,transport,15.5833194,73.7797531,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12238203254,Goa,Lobo's 24x7 Taxi service,Lobo's 24x7 Taxi service,False,taxi,Taxi Stand,transport,15.5703791,73.744495,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12248651777,Goa,Panaji Market,Panaji Market,False,bus_stop,Bus Stop,transport,15.5004334,73.8215461,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12278709168,Goa,Mall de Goa,Mall de Goa,False,bus_stop,Bus Stop,transport,15.5248348,73.8284062,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12278709174,Goa,Our Lady of Assumption Church,Our Lady of Assumption Church,False,bus_stop,Bus Stop,transport,15.5789692,73.8062714,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12333914419,Goa,Porvorim Old Bazaar,Porvorim Old Bazaar,False,bus_stop,Bus Stop,transport,15.5524316,73.8177025,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12333914432,Goa,Porvorim Vadakade,Porvorim Vadakade,False,bus_stop,Bus Stop,transport,15.5421395,73.8214667,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12334272148,Goa,Guirim Cross,Guirim Cross,False,bus_stop,Bus Stop,transport,15.5655503,73.8081796,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337165608,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5184878,73.8290522,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337165621,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5316418,73.8246408,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337165622,Goa,Hotel Green Park,Hotel Green Park,False,bus_stop,Bus Stop,transport,15.5743889,73.8065092,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337173297,Goa,IntrCity Smartbus Stop,IntrCity Smartbus Stop,False,bus_stop,Bus Stop,transport,15.5878472,73.8090554,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337189310,Goa,To Anjuna-Chapora,To Anjuna-Chapora,False,bus_stop,Bus Stop,transport,15.5887526,73.8103556,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337189311,Goa,To Thivim-Cansa,To Thivim-Cansa,False,bus_stop,Bus Stop,transport,15.5887014,73.8103303,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337191202,Goa,PF11 To Panjim,PF11 To Panjim,False,bus_stop,Bus Stop,transport,15.5888809,73.8104031,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337191204,Goa,To Bicholim-Valpoi,To Bicholim-Valpoi,False,bus_stop,Bus Stop,transport,15.589186,73.8103422,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337191208,Goa,PF8 To Moira-Aldona-Quitla-Calve-Amade,PF8 To Moira-Aldona-Quitla-Calve-Amade,False,bus_stop,Bus Stop,transport,15.5890314,73.8102849,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12337191209,Goa,To Camurlim,To Camurlim,False,bus_stop,Bus Stop,transport,15.5891556,73.8103309,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12395389685,Goa,Guirim Cross,Guirim Cross,False,bus_stop,Bus Stop,transport,15.5655075,73.8087751,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12395391838,Goa,Porvorim Bazaar Vadakade Taxi Stand,Porvorim Bazaar Vadakade Taxi Stand,False,taxi,Taxi Stand,transport,15.5418443,73.821593,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12395391841,Goa,Porvorim Circle,Porvorim Circle,False,bus_stop,Bus Stop,transport,15.5310253,73.8250602,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12395392048,Goa,Porvorim Rickshaw Stand,Porvorim Rickshaw Stand,False,taxi,Taxi Stand,transport,15.5308339,73.8251186,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12395420019,Goa,Journalist Colony,Journalist Colony,False,bus_stop,Bus Stop,transport,15.5137651,73.8355347,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12415399994,Goa,Tali Wada,Tali Wada,False,bus_stop,Bus Stop,transport,15.5903222,73.811714,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424735450,Goa,PF7 Assanora-Dodamarg-Tillari,PF7 Assanora-Dodamarg-Tillari,False,bus_stop,Bus Stop,transport,15.5890729,73.8103003,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807530,Goa,"PF 12 Regional Routes: Sawantwadi, Belagavi, Kolhapur, Pune, Shirdi, Mumbai, Hyderabad","PF 12 Regional Routes: Sawantwadi, Belagavi, Kolhapur, Pune, Shirdi, Mumbai, Hyderabad",False,bus_stop,Bus Stop,transport,15.5888665,73.8099472,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807546,Goa,PF6 Ponda-Sirgao-Virdi-Narva,PF6 Ponda-Sirgao-Virdi-Narva,False,bus_stop,Bus Stop,transport,15.5891107,73.8103143,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807556,Goa,PF 9 Siolim-Chopdem-Mandrem-Arambol-Querim/Devsu,PF 9 Siolim-Chopdem-Mandrem-Arambol-Querim/Devsu,False,bus_stop,Bus Stop,transport,15.5889701,73.8102622,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807582,Goa,To Clock Tower-Ganeshpuri,To Clock Tower-Ganeshpuri,False,bus_stop,Bus Stop,transport,15.5888021,73.8098063,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807660,Goa,To Uccasaim-Pomburpa-Salvador-Britona-Panaji,To Uccasaim-Pomburpa-Salvador-Britona-Panaji,False,bus_stop,Bus Stop,transport,15.5887757,73.8098728,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807704,Goa,To Clock Tower-Mapusa District Hospital,To Clock Tower-Mapusa District Hospital,False,bus_stop,Bus Stop,transport,15.5887886,73.809839,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12424807721,Goa,To DMC College-Assagao-Badem,To DMC College-Assagao-Badem,False,bus_stop,Bus Stop,transport,15.5888148,73.8097718,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12487993156,Goa,Chapora,Chapora,False,bus_stop,Bus Stop,transport,15.6066827,73.7395512,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12543064340,Goa,Mhadlem Bhat,Mhadlem Bhat,False,bus_stop,Bus Stop,transport,15.6247915,73.7691834,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12546657529,Goa,Mapusa District Hospital,Mapusa District Hospital,False,bus_stop,Bus Stop,transport,15.596144,73.8201957,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12578699557,Goa,Panaji Market,Panaji Market,False,bus_stop,Bus Stop,transport,15.5001408,73.8215533,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12578699597,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4813989,73.8110818,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12613368732,Goa,Morjim Beach,Morjim Beach,False,bus_stop,Bus Stop,transport,15.6281591,73.7285748,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12632556839,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.5888626,73.8132959,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12632560012,Goa,Mapusa Aldona Autorickshaw And Motorcycle Taxi Stand,Mapusa Aldona Autorickshaw And Motorcycle Taxi Stand,False,taxi,Taxi Stand,transport,15.5888619,73.8132856,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12662775379,Goa,Motorcycle Pilot Stand - Mapusa Taxi Stand,Motorcycle Pilot Stand - Mapusa Taxi Stand,False,taxi,Taxi Stand,transport,15.59018,73.8101109,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12706394006,Goa,Lawrence Rent A Bike And Car,Lawrence Rent A Bike And Car,False,car_rental,Car Rental,rental,15.6158024,73.7944727,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12706394015,Goa,Joly Car Rental,Joly Car Rental,False,car_rental,Car Rental,rental,15.6160076,73.7946624,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12735745345,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6010179,73.824893,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12735745360,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.5903551,73.8108213,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12740626484,Goa,Mapusa District Hospital,Mapusa District Hospital,False,bus_stop,Bus Stop,transport,15.5965936,73.8202705,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12752457578,Goa,Porvorim Old Bazaar,Porvorim Old Bazaar,False,bus_stop,Bus Stop,transport,15.5524169,73.8174187,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12752462827,Goa,Porvorim Vadakade,Porvorim Vadakade,False,bus_stop,Bus Stop,transport,15.5412436,73.8215019,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12752462834,Goa,Porvorim Copel,Porvorim Copel,False,bus_stop,Bus Stop,transport,15.5342279,73.8238117,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12752462850,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5202572,73.8284052,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12752462859,Goa,College,College,False,bus_stop,Bus Stop,transport,15.5243121,73.8270502,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12753398251,Goa,Mopa Airport Shuttle Bus,Mopa Airport Shuttle Bus,False,bus_stop,Bus Stop,transport,15.5884752,73.8095553,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12759232830,Goa,Interstate Bus Stop,Interstate Bus Stop,False,bus_stop,Bus Stop,transport,15.5879655,73.8091081,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12795832326,Goa,Panaji Police Station,Panaji Police Station,False,bus_stop,Bus Stop,transport,15.4997246,73.8241607,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12842140519,Goa,Pre-paid Taxi Counter,Pre-paid Taxi Counter,False,taxi,Taxi Stand,transport,15.5886587,73.8094519,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12961071585,Goa,Laxmi Car And Bike Rental,Laxmi Car And Bike Rental,False,car_rental,Car Rental,rental,15.6126088,73.8059897,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12966184697,Goa,Dhuler,Dhuler,False,bus_stop,Bus Stop,transport,15.6019577,73.8156049,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12966184698,Goa,Dhuler,Dhuler,False,bus_stop,Bus Stop,transport,15.602004,73.8156943,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_12984995083,Goa,Siolim Church,Siolim Church,False,bus_stop,Bus Stop,transport,15.6142424,73.770078,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13075357207,Goa,Siolim Fish Market,Siolim Fish Market,False,bus_stop,Bus Stop,transport,15.631244,73.7649065,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13094041270,Goa,Damian de Goa,Damian de Goa,False,bus_stop,Bus Stop,transport,15.5453634,73.8196371,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13127014679,Goa,Altinho Circle,Altinho Circle,False,bus_stop,Bus Stop,transport,15.487338,73.8261989,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13127685532,Goa,Guirim Cross,Guirim Cross,False,bus_stop,Bus Stop,transport,15.5669117,73.8075059,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13135499064,Goa,Own Wheels Taxi Stand,Own Wheels Taxi Stand,False,taxi,Taxi Stand,transport,15.590127,73.7435842,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13243050083,Goa,Marna Link Road,Marna Link Road,False,bus_stop,Bus Stop,transport,15.616003,73.7858252,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13257279356,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6188193,73.7693427,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13257279365,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.6189403,73.7690675,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13283063417,Goa,To Saligao-Calangute-Baga,To Saligao-Calangute-Baga,False,bus_stop,Bus Stop,transport,15.588832,73.8103831,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13283449755,Goa,Mapusa-Panjim KTC Shuttle,Mapusa-Panjim KTC Shuttle,False,bus_stop,Bus Stop,transport,15.5892668,73.8105578,,0600-2030,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13290241333,Goa,Siolim Fish Market,Siolim Fish Market,False,bus_stop,Bus Stop,transport,15.6313202,73.7649555,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13329632261,Goa,To Vaddem-Succor-Panaji,To Vaddem-Succor-Panaji,False,bus_stop,Bus Stop,transport,15.588766,73.8099033,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13337470410,Goa,Car Rental Goa,Car Rental Goa,False,car_rental,Car Rental,rental,15.6159081,73.7878853,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13358660140,Goa,Siolim Church,Siolim Church,False,bus_stop,Bus Stop,transport,15.6141849,73.7699207,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13375422147,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5183535,73.7995078,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13378671563,Goa,Britto Vaddo,Britto Vaddo,False,bus_stop,Bus Stop,transport,15.5654128,73.7909058,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13382649184,Goa,Mapusa Court,Mapusa Court,False,bus_stop,Bus Stop,transport,15.5936544,73.8144176,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13388850336,Goa,Kala Academy,Kala Academy,False,bus_stop,Bus Stop,transport,15.4932208,73.8178023,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13388850371,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4946002,73.8186025,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13388850399,Goa,Kala Academy,Kala Academy,False,bus_stop,Bus Stop,transport,15.4931768,73.8177657,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13457173053,Goa,Vision Hospital,Vision Hospital,False,bus_stop,Bus Stop,transport,15.6044675,73.8203871,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13687688124,Goa,Dando,Dando,False,bus_stop,Bus Stop,transport,15.6190482,73.7582452,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13712880166,Goa,Mapusa Taxi Stand / Market,Mapusa Taxi Stand / Market,False,bus_stop,Bus Stop,transport,15.5899102,73.8103703,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13712927908,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5136884,73.8351173,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13744649947,Goa,Court Circle,Court Circle,False,bus_stop,Bus Stop,transport,15.5938593,73.8139988,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13755370812,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.506066,73.8258585,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13766387263,Goa,To Parra-Saligao-Pilerne Estate-Betim,To Parra-Saligao-Pilerne Estate-Betim,False,bus_stop,Bus Stop,transport,15.5887975,73.810368,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13848448795,Goa,Anjuna Police Station,Anjuna Police Station,False,bus_stop,Bus Stop,transport,15.5908151,73.7432626,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13849156904,Goa,Raut's Renta A Bike And Car,Raut's Renta A Bike And Car,False,car_rental,Car Rental,rental,15.5876922,73.8084929,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13859581254,Goa,Canca Circle,Canca Circle,False,bus_stop,Bus Stop,transport,15.5805326,73.7995567,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_13999897613,Goa,Goa Taxi Service,Goa Taxi Service,False,taxi,Taxi Stand,transport,15.5289303,73.7645209,,24/7,True,False,True,0.6666666666666666,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14067896773,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5389605,73.7642696,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068042345,Goa,St Francis Prabuvaddo Taxi Counter,St Francis Prabuvaddo Taxi Counter,False,taxi,Taxi Stand,transport,15.5502578,73.7666717,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068092168,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5398119,73.7644643,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068130269,Goa,To Panjim,To Panjim,False,bus_stop,Bus Stop,transport,15.5456008,73.7647137,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068181274,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.536442,73.7644421,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068181280,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5205675,73.7674006,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068313805,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5061186,73.825939,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14068313806,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5080151,73.8095558,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14077986794,Goa,Damian de Goa,Damian de Goa,False,bus_stop,Bus Stop,transport,15.5455634,73.8198091,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14077986796,Goa,Guirim Cross,Guirim Cross,False,bus_stop,Bus Stop,transport,15.5669111,73.8077324,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14077993765,Goa,Altinho Circle,Altinho Circle,False,bus_stop,Bus Stop,transport,15.4873499,73.8260914,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14077998722,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5073929,73.8366177,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14080308394,Goa,Saligao Village Panchayat,Saligao Village Panchayat,False,bus_stop,Bus Stop,transport,15.5472976,73.7889925,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14080308395,Goa,Saligao Auto And Pilot Stand,Saligao Auto And Pilot Stand,False,taxi,Taxi Stand,transport,15.5472152,73.789186,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14092136722,Goa,Sangolda Bypass,Sangolda Bypass,False,bus_stop,Bus Stop,transport,15.5472323,73.8181119,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14092136723,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5359458,73.8202812,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14092136724,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.5395113,73.8197375,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14321765211,Goa,Portuguese Consulate,Portuguese Consulate,False,bus_stop,Bus Stop,transport,15.4947052,73.827024,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14348028479,Goa,Church Square G1,Church Square G1,False,bus_stop,Bus Stop,transport,15.4981946,73.8290004,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14348028481,Goa,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,15.4981341,73.8296573,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14364436398,Goa,Kucheli,Kucheli,False,bus_stop,Bus Stop,transport,15.610994,73.8129678,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14367082856,Goa,Canca Circle,Canca Circle,False,bus_stop,Bus Stop,transport,15.5806806,73.7993994,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_14390700189,Goa,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,15.4988058,73.8285569,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+way_1153045517,Goa,Mapusa KTC Bus Stand,Mapusa KTC Bus Stand,False,bus_station,Bus Station,transport,15.5891094,73.8100713,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+way_1163318057,Goa,New Mapusa Bus Stand,New Mapusa Bus Stand,False,bus_station,Bus Station,transport,15.5881426,73.8092624,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+way_1349834748,Goa,Calangute Beach,Calangute Beach,False,bus_station,Bus Station,transport,15.5460363,73.7586276,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+way_1360871677,Goa,Luggage Taxi Stand,Luggage Taxi Stand,False,taxi,Taxi Stand,transport,15.5887052,73.8137547,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:48:25.159908+00:00
+node_315733720,Jaipur,Ghat ki guni,Ghat ki guni,False,bus_stop,Bus Stop,transport,26.8947988,75.8612266,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316420529,Jaipur,Ramgarh Mod,Ramgarh Mod,False,bus_stop,Bus Stop,transport,26.944099,75.8395104,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316673866,Jaipur,Getor Jagatpura,Getor Jagatpura,False,station,Railway Station,transport,26.837001,75.8320226,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316681502,Jaipur,Dahar-Ka-Balaji,Dahar-Ka-Balaji,False,station,Railway Station,transport,26.9445145,75.766114,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316742605,Jaipur,Kalyan Nagar,Kalyan Nagar,False,bus_stop,Bus Stop,transport,26.8262837,75.7942958,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316742974,Jaipur,Maharani College,Maharani College,False,bus_stop,Bus Stop,transport,26.9123361,75.8161415,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316799662,Jaipur,Gujar Ki thadi,Gujar Ki thadi,False,bus_stop,Bus Stop,transport,26.88064,75.7671598,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316943439,Jaipur,Choti Chaupar,Choti Chaupar,False,bus_stop,Bus Stop,transport,26.9244477,75.8186598,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_316957401,Jaipur,Chandpole,Chandpole,False,bus_stop,Bus Stop,transport,26.9249499,75.8072209,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_321194335,Jaipur,RBI,RBI,False,bus_stop,Bus Stop,transport,26.8969848,75.8105061,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1064270856,Jaipur,Sindhi Camp,Sindhi Camp,False,bus_station,Bus Station,transport,26.9238469,75.8006551,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1064270917,Jaipur,Ambabadi Metro (u/c),Ambabadi Metro (u/c),False,station,Railway Station,transport,26.9397287,75.7777965,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1405214578,Jaipur,Power House,Power House,False,bus_stop,Bus Stop,transport,26.8846963,75.7287008,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1467000141,Jaipur,Bais Godam circle,Bais Godam circle,False,bus_stop,Bus Stop,transport,26.9018905,75.7939081,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1751224304,Jaipur,Hathroi,Hathroi,False,bus_stop,Bus Stop,transport,26.9142683,75.7934114,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1753726590,Jaipur,Gandhi Nagar Jaipur,Gandhi Nagar Jaipur,False,station,Railway Station,transport,26.8728017,75.7992199,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1812532483,Jaipur,Choti Chopad,Choti Chopad,False,bus_stop,Bus Stop,transport,26.9246247,75.8190096,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1812540125,Jaipur,Ajmeri Gate,Ajmeri Gate,False,bus_stop,Bus Stop,transport,26.9153191,75.8169299,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1812540126,Jaipur,Narayan Singh Circle,Narayan Singh Circle,False,bus_stop,Bus Stop,transport,26.8991808,75.8121466,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1946919383,Jaipur,Bais Godam,Bais Godam,False,station,Railway Station,transport,26.9017919,75.7895065,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_1946937441,Jaipur,Kanakpura,Kanakpura,False,station,Railway Station,transport,26.9291996,75.703282,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105397604,Jaipur,Kamla Nehru,Kamla Nehru,False,bus_stop,Bus Stop,transport,26.8782866,75.7159806,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105397654,Jaipur,200ft Bypass,200ft Bypass,False,bus_stop,Bus Stop,transport,26.8881782,75.7370806,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105397685,Jaipur,Hirapura (200ft Bypass),Hirapura (200ft Bypass),False,bus_stop,Bus Stop,transport,26.8882616,75.7374418,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105397707,Jaipur,Hirapura (200ft bypass),Hirapura (200ft bypass),False,bus_stop,Bus Stop,transport,26.8890532,75.7373521,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105397838,Jaipur,DCM Tagore Nagar,DCM Tagore Nagar,False,bus_stop,Bus Stop,transport,26.8933504,75.746253,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105397854,Jaipur,Tagore Nagar,Tagore Nagar,False,bus_stop,Bus Stop,transport,26.8949767,75.7334549,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105800435,Jaipur,Kings Road,Kings Road,False,bus_stop,Bus Stop,transport,26.895833,75.751122,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105800556,Jaipur,Ram mandir,Ram mandir,False,bus_stop,Bus Stop,transport,26.9027573,75.7861855,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2105800673,Jaipur,Hathroi,Hathroi,False,bus_stop,Bus Stop,transport,26.9143693,75.7933792,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2106256089,Jaipur,Sanganeri Gate,Sanganeri Gate,False,bus_stop,Bus Stop,transport,26.9153051,75.8242565,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2106256191,Jaipur,Power House,Power House,False,bus_stop,Bus Stop,transport,26.9303085,75.8017904,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2106291593,Jaipur,Transport Nagar,Transport Nagar,False,bus_stop,Bus Stop,transport,26.9040357,75.8444409,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2106355852,Jaipur,Boring Chauraha,Boring Chauraha,False,bus_stop,Bus Stop,transport,26.9437193,75.7471628,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2106355947,Jaipur,Dher ke Balaji,Dher ke Balaji,False,bus_stop,Bus Stop,transport,26.9506521,75.7715169,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2106392969,Jaipur,Karbala,Karbala,False,bus_stop,Bus Stop,transport,26.9466897,75.8402911,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2188691233,Jaipur,Durgapura,Durgapura,False,station,Railway Station,transport,26.855093,75.7870163,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2393622938,Jaipur,Vaishali Circle,Vaishali Circle,False,bus_stop,Bus Stop,transport,26.914925,75.742984,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2393625634,Jaipur,Karni Palace,Karni Palace,False,bus_stop,Bus Stop,transport,26.9113432,75.7296181,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2663060604,Jaipur,Taron ki Koot,Taron ki Koot,False,bus_stop,Bus Stop,transport,26.836068,75.7937657,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2669084994,Jaipur,Jaipur Junction,Jaipur Junction,False,station,Railway Station,transport,26.9207888,75.7866539,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2830752722,Jaipur,Power House,Power House,False,bus_stop,Bus Stop,transport,26.8852177,75.7301679,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_2891846126,Jaipur,Vardhaman Nagar,Vardhaman Nagar,False,bus_stop,Bus Stop,transport,26.8841622,75.7401215,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3078037745,Jaipur,Agarwal Farm Bus stop,Agarwal Farm Bus stop,False,bus_stop,Bus Stop,transport,26.8413127,75.7700029,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3258246733,Jaipur,Statue circle,Statue circle,False,bus_stop,Bus Stop,transport,26.90816,75.8042984,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3266671377,Jaipur,Ajmeri Gate,Ajmeri Gate,False,bus_stop,Bus Stop,transport,26.9164568,75.8186365,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3476201217,Jaipur,Taru Chaya Nagar,Taru Chaya Nagar,False,bus_stop,Bus Stop,transport,26.8325051,75.7938833,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3659486234,Jaipur,Chitrakoot Vaishali Nagar,Chitrakoot Vaishali Nagar,False,bus_stop,Bus Stop,transport,26.8908929,75.7410602,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3778252970,Jaipur,Taru Chaya Nagar,Taru Chaya Nagar,False,bus_stop,Bus Stop,transport,26.8324898,75.7940085,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3778252985,Jaipur,B2 Bypass Circle,B2 Bypass Circle,False,bus_stop,Bus Stop,transport,26.8384984,75.7938899,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3778252986,Jaipur,B2 Bypass Circle,B2 Bypass Circle,False,bus_stop,Bus Stop,transport,26.8384552,75.7937575,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3778270223,Jaipur,Airport,Airport,False,bus_stop,Bus Stop,transport,26.8299663,75.8051632,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3779498272,Jaipur,Sector 2 - Malviya Nagar,Sector 2 - Malviya Nagar,False,bus_stop,Bus Stop,transport,26.8507738,75.8174763,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3783098185,Jaipur,Mahesh Nagar,Mahesh Nagar,False,bus_stop,Bus Stop,transport,26.8772478,75.7728737,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3783098186,Jaipur,Mahesh Nagar,Mahesh Nagar,False,bus_stop,Bus Stop,transport,26.8773464,75.7729526,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3783103796,Jaipur,Ganga Jamuna,Ganga Jamuna,False,bus_stop,Bus Stop,transport,26.8802877,75.7578789,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3783103804,Jaipur,Gujar Ki Thadi,Gujar Ki Thadi,False,bus_stop,Bus Stop,transport,26.8804716,75.7669262,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3783217169,Jaipur,Mahaveer Nagar,Mahaveer Nagar,False,bus_stop,Bus Stop,transport,26.8571892,75.795152,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3787809626,Jaipur,Mahaveer Nagar,Mahaveer Nagar,False,bus_stop,Bus Stop,transport,26.8572519,75.7953196,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703296,Jaipur,Sushilpura,Sushilpura,False,bus_stop,Bus Stop,transport,26.8986707,75.7659022,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703316,Jaipur,Ram Nagar Extension,Ram Nagar Extension,False,bus_stop,Bus Stop,transport,26.9016359,75.7722181,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703320,Jaipur,Ram Nagar Extension,Ram Nagar Extension,False,bus_stop,Bus Stop,transport,26.9018575,75.7721553,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703333,Jaipur,Sodala Thana,Sodala Thana,False,bus_stop,Bus Stop,transport,26.9030098,75.7745237,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703352,Jaipur,ESIC Hospital,ESIC Hospital,False,bus_stop,Bus Stop,transport,26.9060211,75.777057,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703354,Jaipur,ESIC Hospital,ESIC Hospital,False,bus_stop,Bus Stop,transport,26.9062401,75.7769599,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703677,Jaipur,Civil Lines,Civil Lines,False,bus_stop,Bus Stop,transport,26.909479,75.7809175,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788703679,Jaipur,Civil Lines,Civil Lines,False,bus_stop,Bus Stop,transport,26.9096335,75.7817687,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788831315,Jaipur,DCM - Tagore Nagar,DCM - Tagore Nagar,False,bus_stop,Bus Stop,transport,26.8934145,75.7460685,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788831329,Jaipur,Kings Road,Kings Road,False,bus_stop,Bus Stop,transport,26.8959123,75.7510463,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788831347,Jaipur,Purani Chungi,Purani Chungi,False,bus_stop,Bus Stop,transport,26.8984628,75.7566259,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788831358,Jaipur,DCM,DCM,False,bus_stop,Bus Stop,transport,26.8986966,75.7582472,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788852978,Jaipur,Majdur Nagar,Majdur Nagar,False,bus_stop,Bus Stop,transport,26.9108995,75.7845438,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3788853454,Jaipur,Majdur Nagar,Majdur Nagar,False,bus_stop,Bus Stop,transport,26.9110785,75.7843382,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3793710236,Jaipur,Kalyan Nagar,Kalyan Nagar,False,bus_stop,Bus Stop,transport,26.8256564,75.7945607,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_3793717014,Jaipur,Sita Badi,Sita Badi,False,bus_stop,Bus Stop,transport,26.8294791,75.7940811,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_4030822336,Jaipur,Jai Ambay bus travel agency,Jai Ambay bus travel agency,False,bus_stop,Bus Stop,transport,26.9213177,75.7953542,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_4030838010,Jaipur,200ft Bypass,200ft Bypass,False,bus_stop,Bus Stop,transport,26.8881633,75.7362708,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_4727706596,Jaipur,Ajmeri Gate,Ajmeri Gate,False,bus_stop,Bus Stop,transport,26.9168716,75.815879,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5026993621,Jaipur,Jaipur Agra Jaipur Same Day Tour,Jaipur Agra Jaipur Same Day Tour,False,car_rental,Car Rental,rental,26.8528966,75.8074411,https://unseenindia.us/,24/7,True,True,True,1.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5026993622,Jaipur,Jaipur Car Hire & Rental,Jaipur Car Hire & Rental,False,car_rental,Car Rental,rental,26.842321,75.79673,https://unseenindia.us/,24/7,True,True,True,1.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5284145023,Jaipur,"Kalpana Chembar, near Hasanapura Puliya railway st.","Kalpana Chembar, near Hasanapura Puliya railway st.",False,bus_station,Bus Station,transport,26.917631,75.7902938,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5391526672,Jaipur,Sindhi Camp,Sindhi Camp,False,station,Railway Station,transport,26.9224737,75.799635,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5391527174,Jaipur,Railway Station,Railway Station,False,station,Railway Station,transport,26.9181132,75.790129,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5403055418,Jaipur,Badi Chaupar,Badi Chaupar,False,bus_stop,Bus Stop,transport,26.9227605,75.8265706,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5481705863,Jaipur,Chitrakoot Vaishali Nagar,Chitrakoot Vaishali Nagar,False,bus_stop,Bus Stop,transport,26.8907728,75.7411498,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5481842553,Jaipur,Narayan Singh Circle,Narayan Singh Circle,False,bus_stop,Bus Stop,transport,26.8997366,75.8123853,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5482393984,Jaipur,Amrapur Darbar,Amrapur Darbar,False,bus_stop,Bus Stop,transport,26.9182068,75.8002081,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_5482676844,Jaipur,Jothwara Pulia,Jothwara Pulia,False,bus_stop,Bus Stop,transport,26.9416594,75.7623808,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6133852985,Jaipur,Sindhi Camp Bus Stand,Sindhi Camp Bus Stand,False,bus_station,Bus Station,transport,26.923305,75.8006345,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6285691985,Jaipur,ajmeri pulia,ajmeri pulia,False,bus_stop,Bus Stop,transport,26.9139486,75.7909439,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6285692885,Jaipur,Gujarat Travels,Gujarat Travels,False,bus_stop,Bus Stop,transport,26.9212989,75.795611,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6531980320,Jaipur,Shaheed Smarak,Shaheed Smarak,False,bus_stop,Bus Stop,transport,26.9174987,75.8012393,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6726175022,Jaipur,Sita Badi,Sita Badi,False,bus_stop,Bus Stop,transport,26.8294815,75.7941854,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6783208321,Jaipur,Civil Lines,Civil Lines,False,station,Railway Station,transport,26.9096783,75.7812494,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6876512280,Jaipur,Durgapura,Durgapura,False,bus_stop,Bus Stop,transport,26.8508651,75.7941104,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6876534944,Jaipur,Durgapura,Durgapura,False,bus_stop,Bus Stop,transport,26.8508262,75.7943312,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6968230703,Jaipur,Panchawala Pulia,Panchawala Pulia,False,bus_stop,Bus Stop,transport,26.920953,75.730597,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242961,Jaipur,Gandhi path pulia,Gandhi path pulia,False,bus_stop,Bus Stop,transport,26.9056433,75.7289947,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242963,Jaipur,Hirapura Puliya,Hirapura Puliya,False,bus_stop,Bus Stop,transport,26.895145,75.733884,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242971,Jaipur,Dharam Kanta,Dharam Kanta,False,bus_stop,Bus Stop,transport,26.8796142,75.743701,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242973,Jaipur,Mansarovar Metro Station,Mansarovar Metro Station,False,bus_stop,Bus Stop,transport,26.8795876,75.7496985,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242974,Jaipur,Mansarovar Metro Station,Mansarovar Metro Station,False,bus_stop,Bus Stop,transport,26.8793622,75.7496303,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242975,Jaipur,Ganga Jamuna,Ganga Jamuna,False,bus_stop,Bus Stop,transport,26.8799991,75.7574852,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242976,Jaipur,Ganga Jamuna,Ganga Jamuna,False,bus_stop,Bus Stop,transport,26.8799455,75.7577753,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242977,Jaipur,ganga jamuna,ganga jamuna,False,bus_stop,Bus Stop,transport,26.8793672,75.761234,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242978,Jaipur,New aatish market metro station,New aatish market metro station,False,bus_stop,Bus Stop,transport,26.8805737,75.7652239,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976242983,Jaipur,Param Hans Dham,Param Hans Dham,False,bus_stop,Bus Stop,transport,26.87398,75.7763159,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254787,Jaipur,Nursing Home,Nursing Home,False,bus_stop,Bus Stop,transport,26.871182,75.7808047,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254789,Jaipur,Triveni Chauraha,Triveni Chauraha,False,bus_stop,Bus Stop,transport,26.868431,75.7840804,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254795,Jaipur,Gopalpura Mod,Gopalpura Mod,False,bus_stop,Bus Stop,transport,26.8626435,75.7958578,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254796,Jaipur,Gopalpura mod,Gopalpura mod,False,bus_stop,Bus Stop,transport,26.8641574,75.7960839,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254797,Jaipur,Gopalpura Mod,Gopalpura Mod,False,bus_stop,Bus Stop,transport,26.8650299,75.7964033,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254798,Jaipur,Gandhi Nagar Railway Station,Gandhi Nagar Railway Station,False,bus_stop,Bus Stop,transport,26.8717995,75.7973087,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254799,Jaipur,Gandhi Nagar Railway Station,Gandhi Nagar Railway Station,False,bus_stop,Bus Stop,transport,26.87174,75.7971889,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254800,Jaipur,Tonk Fatak,Tonk Fatak,False,bus_stop,Bus Stop,transport,26.8794685,75.7989073,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254801,Jaipur,Tonk Fatak,Tonk Fatak,False,bus_stop,Bus Stop,transport,26.8795752,75.7990905,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254802,Jaipur,Laxmi Mandir Tiraha,Laxmi Mandir Tiraha,False,bus_stop,Bus Stop,transport,26.8811631,75.7995794,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254803,Jaipur,Laxmi Mandir Tiraha,Laxmi Mandir Tiraha,False,bus_stop,Bus Stop,transport,26.8811539,75.7997038,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254804,Jaipur,Nehru Palace,Nehru Palace,False,bus_stop,Bus Stop,transport,26.8835509,75.8007607,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254805,Jaipur,Nehru Garden,Nehru Garden,False,bus_stop,Bus Stop,transport,26.8851158,75.8017054,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254806,Jaipur,Gandhi Nagar Mod,Gandhi Nagar Mod,False,bus_stop,Bus Stop,transport,26.8874749,75.8027538,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254807,Jaipur,Gandhi Nagar Mod,Gandhi Nagar Mod,False,bus_stop,Bus Stop,transport,26.8868412,75.8025794,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254808,Jaipur,Nagar Nigam Lal kothi,Nagar Nigam Lal kothi,False,bus_stop,Bus Stop,transport,26.8919108,75.8060906,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254809,Jaipur,Nagar Nigam Lal kothi,Nagar Nigam Lal kothi,False,bus_stop,Bus Stop,transport,26.8916284,75.8060242,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254810,Jaipur,Rambagh Circle,Rambagh Circle,False,bus_stop,Bus Stop,transport,26.8944404,75.8084395,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254811,Jaipur,Rambagh Circle,Rambagh Circle,False,bus_stop,Bus Stop,transport,26.8941137,75.8079616,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254812,Jaipur,Rambagh Circle,Rambagh Circle,False,bus_stop,Bus Stop,transport,26.8950009,75.8076287,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254813,Jaipur,RBI,RBI,False,bus_stop,Bus Stop,transport,26.8969521,75.8103258,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254817,Jaipur,RSRTC/Roadways Bus Stand,RSRTC/Roadways Bus Stand,False,bus_station,Bus Station,transport,26.8994995,75.8132041,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254819,Jaipur,SMS hospital,SMS hospital,False,bus_stop,Bus Stop,transport,26.9051529,75.814687,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254821,Jaipur,Maharani College,Maharani College,False,bus_stop,Bus Stop,transport,26.9117553,75.815876,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6976254823,Jaipur,Ajmeri Gate,Ajmeri Gate,False,bus_stop,Bus Stop,transport,26.9161667,75.817055,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725497,Jaipur,Bajri Mandi,Bajri Mandi,False,bus_stop,Bus Stop,transport,26.9150327,75.7299855,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725499,Jaipur,Panchawala,Panchawala,False,bus_stop,Bus Stop,transport,26.9212936,75.726763,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725500,Jaipur,National Handloom,National Handloom,False,bus_stop,Bus Stop,transport,26.9146331,75.7381254,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725502,Jaipur,Teenmurti circle,Teenmurti circle,False,bus_stop,Bus Stop,transport,26.898994,75.8167254,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725503,Jaipur,Teenmurti circle,Teenmurti circle,False,bus_stop,Bus Stop,transport,26.8987582,75.8167024,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725504,Jaipur,Moti Dungri circle,Moti Dungri circle,False,bus_stop,Bus Stop,transport,26.8996848,75.8195644,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725505,Jaipur,Raja Park,Raja Park,False,bus_stop,Bus Stop,transport,26.8966396,75.8271072,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725507,Jaipur,Mental Hospital,Mental Hospital,False,bus_stop,Bus Stop,transport,26.9029926,75.837072,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725510,Jaipur,Transport Nagar,Transport Nagar,False,bus_stop,Bus Stop,transport,26.9045227,75.8443328,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725512,Jaipur,Ghat ki Guni Circle,Ghat ki Guni Circle,False,bus_stop,Bus Stop,transport,26.9015405,75.8437164,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725515,Jaipur,Dayal Hospital,Dayal Hospital,False,bus_stop,Bus Stop,transport,26.8927562,75.8678625,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725516,Jaipur,Dayal Hospital,Dayal Hospital,False,bus_stop,Bus Stop,transport,26.8919996,75.866979,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725520,Jaipur,Amratpuri,Amratpuri,False,bus_stop,Bus Stop,transport,26.9097761,75.8374766,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978725522,Jaipur,Ghat Darwaza,Ghat Darwaza,False,bus_stop,Bus Stop,transport,26.9134878,75.8330205,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978739446,Jaipur,Sodala Thana,Sodala Thana,False,bus_stop,Bus Stop,transport,26.9027246,75.7744115,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978739447,Jaipur,Sushilpura,Sushilpura,False,bus_stop,Bus Stop,transport,26.8985199,75.7654892,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978739450,Jaipur,Purani Chungi,Purani Chungi,False,bus_stop,Bus Stop,transport,26.8988405,75.7588343,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978739451,Jaipur,Vijay Dwar,Vijay Dwar,False,bus_stop,Bus Stop,transport,26.9058332,75.752927,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978739453,Jaipur,Gupta Store,Gupta Store,False,bus_stop,Bus Stop,transport,26.9112084,75.7436397,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6978739454,Jaipur,Nursery Circle,Nursery Circle,False,bus_stop,Bus Stop,transport,26.9113676,75.7390981,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547396,Jaipur,Khatipura,Khatipura,False,bus_stop,Bus Stop,transport,26.9286957,75.7486358,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547397,Jaipur,Khatipura Mod,Khatipura Mod,False,bus_stop,Bus Stop,transport,26.9229131,75.745926,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547399,Jaipur,Vaibhav tower,Vaibhav tower,False,bus_stop,Bus Stop,transport,26.9132866,75.743644,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547400,Jaipur,Global hospital,Global hospital,False,bus_stop,Bus Stop,transport,26.9058326,75.7390254,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547401,Jaipur,Chitrakoot,Chitrakoot,False,bus_stop,Bus Stop,transport,26.8976342,75.7390816,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547402,Jaipur,Tagore Nagar,Tagore Nagar,False,bus_stop,Bus Stop,transport,26.8928811,75.7397435,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547405,Jaipur,Kamla Nehru,Kamla Nehru,False,bus_stop,Bus Stop,transport,26.8776028,75.7151958,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547406,Jaipur,Narayan Vihar,Narayan Vihar,False,bus_stop,Bus Stop,transport,26.8778513,75.7170819,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547407,Jaipur,Keshrupura,Keshrupura,False,bus_stop,Bus Stop,transport,26.8752026,75.7099179,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547417,Jaipur,High court circle,High court circle,False,bus_stop,Bus Stop,transport,26.8986036,75.8002444,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547418,Jaipur,JDA circle,JDA circle,False,bus_stop,Bus Stop,transport,26.8924446,75.8137198,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6979547419,Jaipur,LBS College Mod,LBS College Mod,False,bus_stop,Bus Stop,transport,26.8892676,75.8217713,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_6980012967,Jaipur,Chitrakoot stadium,Chitrakoot stadium,False,bus_stop,Bus Stop,transport,26.9015977,75.7300062,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7041913558,Jaipur,Khatipura Mod,Khatipura Mod,False,bus_stop,Bus Stop,transport,26.9228574,75.744715,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7041913559,Jaipur,Gautam Marg,Gautam Marg,False,bus_stop,Bus Stop,transport,26.9056287,75.7428388,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7043371112,Jaipur,Chomu Pulia,Chomu Pulia,False,bus_station,Bus Station,transport,26.9418055,75.7734224,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7048879932,Jaipur,Jagatpura jaipur,Jagatpura jaipur,False,bus_stop,Bus Stop,transport,26.835955,75.8348845,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865244,Jaipur,Bajri Mandi,Bajri Mandi,False,bus_stop,Bus Stop,transport,26.9152529,75.7294447,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865245,Jaipur,Karni Palace,Karni Palace,False,bus_stop,Bus Stop,transport,26.9112316,75.7290402,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865246,Jaipur,Gandhi Path Pulia,Gandhi Path Pulia,False,bus_stop,Bus Stop,transport,26.9056023,75.7284148,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865247,Jaipur,Dharam Kanta,Dharam Kanta,False,bus_stop,Bus Stop,transport,26.8792463,75.7438328,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865248,Jaipur,Param Hans Dham,Param Hans Dham,False,bus_stop,Bus Stop,transport,26.873737,75.7763259,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865249,Jaipur,Nursing Home,Nursing Home,False,bus_stop,Bus Stop,transport,26.8712176,75.7804698,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865250,Jaipur,Triveni Chauraha,Triveni Chauraha,False,bus_stop,Bus Stop,transport,26.8683946,75.7839204,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865251,Jaipur,Gopalpura Mod,Gopalpura Mod,False,bus_stop,Bus Stop,transport,26.8624115,75.7955857,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7069865252,Jaipur,Mental Hospital,Mental Hospital,False,bus_stop,Bus Stop,transport,26.9028688,75.8372395,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7079400604,Jaipur,Volvo Stand,Volvo Stand,False,bus_station,Bus Station,transport,26.8998345,75.8129319,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7083052884,Jaipur,Keshrupura,Keshrupura,False,bus_stop,Bus Stop,transport,26.8755645,75.7104698,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7083055189,Jaipur,Purani Chungi,Purani Chungi,False,bus_stop,Bus Stop,transport,26.8986253,75.7564593,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7083055210,Jaipur,Civil Lines Chauraha,Civil Lines Chauraha,False,bus_stop,Bus Stop,transport,26.9123142,75.7874736,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7083055211,Jaipur,Civil Lines Chauraha,Civil Lines Chauraha,False,bus_stop,Bus Stop,transport,26.9123768,75.7874026,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7083055213,Jaipur,Shalimar,Shalimar,False,bus_stop,Bus Stop,transport,26.9155999,75.7971825,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7083055218,Jaipur,Chandpole,Chandpole,False,bus_stop,Bus Stop,transport,26.9249077,75.807044,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7177171785,Jaipur,Bus pour pushcar,Bus pour pushcar,False,bus_stop,Bus Stop,transport,26.92243,75.7989933,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_7299085345,Jaipur,Bajaj Nagar Enclave,Bajaj Nagar Enclave,False,bus_stop,Bus Stop,transport,26.8698145,75.800472,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8035833208,Jaipur,Badi Chopad,Badi Chopad,False,bus_stop,Bus Stop,transport,26.9228801,75.8274289,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8039165426,Jaipur,Taron ki Koot,Taron ki Koot,False,bus_stop,Bus Stop,transport,26.8366638,75.7938934,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8039165440,Jaipur,New Gate Circle,New Gate Circle,False,bus_stop,Bus Stop,transport,26.916051,75.820333,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8039165441,Jaipur,New Gate Circle,New Gate Circle,False,bus_stop,Bus Stop,transport,26.9158205,75.8208977,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8039165456,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9226725,75.8270244,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8039924156,Jaipur,Tripolia Gate,Tripolia Gate,False,bus_stop,Bus Stop,transport,26.9237773,75.8231508,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8039924157,Jaipur,Tripolia Gate,Tripolia Gate,False,bus_stop,Bus Stop,transport,26.923847,75.8223385,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041563582,Jaipur,Road Number 14,Road Number 14,False,bus_stop,Bus Stop,transport,26.9971457,75.7708979,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041563583,Jaipur,14 Number,14 Number,False,bus_stop,Bus Stop,transport,26.9973991,75.7706076,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041577919,Jaipur,12 Number,12 Number,False,bus_stop,Bus Stop,transport,26.9920287,75.7722917,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041578131,Jaipur,9 Number,9 Number,False,bus_stop,Bus Stop,transport,26.9871014,75.7730561,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041578132,Jaipur,9 Number,9 Number,False,bus_stop,Bus Stop,transport,26.9867976,75.7732947,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041578134,Jaipur,8 Number,8 Number,False,bus_stop,Bus Stop,transport,26.9830998,75.7741996,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041578135,Jaipur,8 Number,8 Number,False,bus_stop,Bus Stop,transport,26.982519,75.774146,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041972715,Jaipur,6 Number,6 Number,False,bus_stop,Bus Stop,transport,26.9794231,75.7741427,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041972716,Jaipur,6 Number,6 Number,False,bus_stop,Bus Stop,transport,26.9790145,75.7737455,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041972747,Jaipur,2 Number,2 Number,False,bus_stop,Bus Stop,transport,26.9747022,75.7723269,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041972748,Jaipur,2 Number,2 Number,False,bus_stop,Bus Stop,transport,26.9743134,75.7721469,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041972749,Jaipur,1 Number,1 Number,False,bus_stop,Bus Stop,transport,26.9712097,75.7724771,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041972750,Jaipur,1 Number,1 Number,False,bus_stop,Bus Stop,transport,26.9705377,75.7722951,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984308,Jaipur,9 Number (Alka Cinema ),9 Number (Alka Cinema ),False,bus_stop,Bus Stop,transport,26.9668494,75.7724744,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984309,Jaipur,Alka Cinema,Alka Cinema,False,bus_stop,Bus Stop,transport,26.965996,75.7721204,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984333,Jaipur,Vidhyadhar Nagar Depot,Vidhyadhar Nagar Depot,False,bus_stop,Bus Stop,transport,26.9622821,75.7717623,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984334,Jaipur,Vidhyadhar Nagar Depot,Vidhyadhar Nagar Depot,False,bus_stop,Bus Stop,transport,26.9621395,75.7715479,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984339,Jaipur,Khetan Hospital,Khetan Hospital,False,bus_stop,Bus Stop,transport,26.9594528,75.7715799,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984340,Jaipur,Khetan Hospital,Khetan Hospital,False,bus_stop,Bus Stop,transport,26.958983,75.7713707,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984341,Jaipur,Dher Ke Balaji,Dher Ke Balaji,False,bus_stop,Bus Stop,transport,26.9515487,75.7715061,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984344,Jaipur,Bhavani Niketan,Bhavani Niketan,False,bus_stop,Bus Stop,transport,26.9467387,75.7733175,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984345,Jaipur,Bhavani Niketan,Bhavani Niketan,False,bus_stop,Bus Stop,transport,26.9456465,75.7731795,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984346,Jaipur,Chomu Puliya,Chomu Puliya,False,bus_stop,Bus Stop,transport,26.9402778,75.774279,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984347,Jaipur,Chomu Pulia,Chomu Pulia,False,bus_stop,Bus Stop,transport,26.9405257,75.7736314,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984348,Jaipur,Ambabadi,Ambabadi,False,bus_stop,Bus Stop,transport,26.9397771,75.7780504,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984350,Jaipur,Ambabadi,Ambabadi,False,bus_stop,Bus Stop,transport,26.9400579,75.7771957,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984383,Jaipur,Panipech,Panipech,False,bus_stop,Bus Stop,transport,26.938584,75.7879767,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984384,Jaipur,Panipech,Panipech,False,bus_stop,Bus Stop,transport,26.9386014,75.7877577,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984446,Jaipur,City Plaza,City Plaza,False,bus_stop,Bus Stop,transport,26.9356339,75.7926306,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984447,Jaipur,City Plaza,City Plaza,False,bus_stop,Bus Stop,transport,26.9358176,75.7921574,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984478,Jaipur,Pital Factory,Pital Factory,False,bus_stop,Bus Stop,transport,26.9328943,75.7975489,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984479,Jaipur,Pital Factory,Pital Factory,False,bus_stop,Bus Stop,transport,26.9330601,75.7969822,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984481,Jaipur,Power House,Power House,False,bus_stop,Bus Stop,transport,26.9306029,75.8015415,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984482,Jaipur,Kanti Nagar,Kanti Nagar,False,bus_stop,Bus Stop,transport,26.9290045,75.8037171,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8041984483,Jaipur,"Kanti Nagar , Jaipur","Kanti Nagar , Jaipur",False,bus_stop,Bus Stop,transport,26.9287779,75.8038897,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8042126718,Jaipur,Chandpole,Chandpole,False,bus_stop,Bus Stop,transport,26.9266796,75.8091334,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8042126719,Jaipur,Ramganj,Ramganj,False,bus_stop,Bus Stop,transport,26.9213335,75.8344956,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8042126720,Jaipur,Ramganj,Ramganj,False,bus_stop,Bus Stop,transport,26.9213064,75.8342678,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8042126721,Jaipur,Surajpole Gate,Surajpole Gate,False,bus_stop,Bus Stop,transport,26.9192175,75.8444703,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8042166840,Jaipur,Galta Gate,Galta Gate,False,bus_stop,Bus Stop,transport,26.9183395,75.8487008,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797908,Jaipur,Chandi ki Taksal,Chandi ki Taksal,False,bus_stop,Bus Stop,transport,26.9283191,75.8282641,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797909,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9282981,75.8283541,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797914,Jaipur,Subhash Chowk,Subhash Chowk,False,bus_stop,Bus Stop,transport,26.929438,75.8306444,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797915,Jaipur,Subhash Chowk,Subhash Chowk,False,bus_stop,Bus Stop,transport,26.9292783,75.8309236,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797916,Jaipur,Joravar Singh Gate,Joravar Singh Gate,False,bus_stop,Bus Stop,transport,26.9346259,75.833265,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797918,Jaipur,Govind Nagar,Govind Nagar,False,bus_stop,Bus Stop,transport,26.9394182,75.8370487,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797919,Jaipur,Govind Nagar,Govind Nagar,False,bus_stop,Bus Stop,transport,26.9401121,75.8374986,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043797921,Jaipur,Ramgarh Mod,Ramgarh Mod,False,bus_stop,Bus Stop,transport,26.9440494,75.8396035,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043890744,Jaipur,"Jal Mahal Bus Stop , Jaipur","Jal Mahal Bus Stop , Jaipur",False,bus_stop,Bus Stop,transport,26.9536509,75.8421694,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043890745,Jaipur,"Jal  Mahal Bus Stop , Jaipur","Jal  Mahal Bus Stop , Jaipur",False,bus_stop,Bus Stop,transport,26.9536728,75.842333,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043890746,Jaipur,Shahpura Bagh,Shahpura Bagh,False,bus_stop,Bus Stop,transport,26.9561131,75.8429955,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043890747,Jaipur,"Shahpura Bagh near Jal Mahal , Jaipur","Shahpura Bagh near Jal Mahal , Jaipur",False,bus_stop,Bus Stop,transport,26.9564553,75.8432686,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043890758,Jaipur,"Air Force School near Jal Mahal , Jaipur","Air Force School near Jal Mahal , Jaipur",False,bus_stop,Bus Stop,transport,26.9604462,75.8448872,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043890759,Jaipur,"Air Force School , Jaipur","Air Force School , Jaipur",False,bus_stop,Bus Stop,transport,26.961207,75.8452833,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8043906190,Jaipur,Kholeshwar Mahadev Temple,Kholeshwar Mahadev Temple,False,bus_stop,Bus Stop,transport,26.9756383,75.8511864,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8044083221,Jaipur,Chandpole,Chandpole,False,station,Railway Station,transport,26.9266005,75.807892,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8044083222,Jaipur,Choti Chaupar,Choti Chaupar,False,station,Railway Station,transport,26.9247317,75.8184589,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8044083223,Jaipur,Badi Chaupar,Badi Chaupar,False,station,Railway Station,transport,26.9229585,75.8268223,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8058815237,Jaipur,Airport,Airport,False,bus_stop,Bus Stop,transport,26.8299754,75.8053225,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8059662766,Jaipur,Jawahar Circle,Jawahar Circle,False,bus_stop,Bus Stop,transport,26.8417671,75.8020999,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8059662767,Jaipur,Jawahar Circle,Jawahar Circle,False,bus_stop,Bus Stop,transport,26.8406354,75.8038037,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8059718196,Jaipur,Malviya Nagar Sector 10,Malviya Nagar Sector 10,False,bus_stop,Bus Stop,transport,26.8467571,75.8091476,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8059718197,Jaipur,Sector 11 Malviya nagar,Sector 11 Malviya nagar,False,bus_stop,Bus Stop,transport,26.8453506,75.813,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8059718198,Jaipur,Sector 15 Malviya Nagar,Sector 15 Malviya Nagar,False,bus_stop,Bus Stop,transport,26.8426167,75.8157689,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8059718199,Jaipur,Sector 15 Malviya Nagar,Sector 15 Malviya Nagar,False,bus_stop,Bus Stop,transport,26.8425302,75.8158567,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8064849893,Jaipur,Sector 4 - Malviya Nagar,Sector 4 - Malviya Nagar,False,bus_stop,Bus Stop,transport,26.8487818,75.8141212,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068612444,Jaipur,Calgiri Hospital Mod,Calgiri Hospital Mod,False,bus_stop,Bus Stop,transport,26.8558353,75.8202452,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068612445,Jaipur,Calgiri Hospital Mod,Calgiri Hospital Mod,False,bus_stop,Bus Stop,transport,26.855911,75.8202526,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068612467,Jaipur,Hari Marg,Hari Marg,False,bus_stop,Bus Stop,transport,26.857425,75.8142122,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068612468,Jaipur,Hari Marg,Hari Marg,False,bus_stop,Bus Stop,transport,26.8575087,75.8142363,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068612481,Jaipur,Pradhan Marg,Pradhan Marg,False,bus_stop,Bus Stop,transport,26.8591779,75.8092093,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068612482,Jaipur,Pradhan Marg,Pradhan Marg,False,bus_stop,Bus Stop,transport,26.8592774,75.8092506,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068694587,Jaipur,Mahaveer Cancer Hospital,Mahaveer Cancer Hospital,False,bus_stop,Bus Stop,transport,26.8619936,75.8067199,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068694588,Jaipur,Mahaveer Cancer Hospital,Mahaveer Cancer Hospital,False,bus_stop,Bus Stop,transport,26.8623086,75.8066949,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068694596,Jaipur,MNIT Jaipur,MNIT Jaipur,False,bus_stop,Bus Stop,transport,26.8655326,75.8075078,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068694597,Jaipur,MNIT Jaipur,MNIT Jaipur,False,bus_stop,Bus Stop,transport,26.8649852,75.8075331,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068694599,Jaipur,Dainik Bhaskar,Dainik Bhaskar,False,bus_stop,Bus Stop,transport,26.8679028,75.8050333,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8068694600,Jaipur,Dainik Bhaskar,Dainik Bhaskar,False,bus_stop,Bus Stop,transport,26.867781,75.8050347,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8071848428,Jaipur,Autorickshaw Stand,Autorickshaw Stand,False,taxi,Taxi Stand,transport,26.914487,75.7381577,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691732,Jaipur,Bajaj Nagar Enclave,Bajaj Nagar Enclave,False,bus_stop,Bus Stop,transport,26.8702177,75.8003479,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691733,Jaipur,Gandhi Nagar Railway station,Gandhi Nagar Railway station,False,bus_stop,Bus Stop,transport,26.8733325,75.7996352,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691853,Jaipur,Xavier School,Xavier School,False,bus_stop,Bus Stop,transport,26.9137985,75.8088916,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691854,Jaipur,Ahinsa Circle,Ahinsa Circle,False,bus_stop,Bus Stop,transport,26.9143563,75.8060837,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691872,Jaipur,Goverment Hostel,Goverment Hostel,False,bus_stop,Bus Stop,transport,26.916871,75.8005268,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691873,Jaipur,Ganpati plaza,Ganpati plaza,False,bus_stop,Bus Stop,transport,26.9188762,75.7982521,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691874,Jaipur,Ganpati plaza,Ganpati plaza,False,bus_stop,Bus Stop,transport,26.9189549,75.7983159,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691875,Jaipur,Paach Batti,Paach Batti,False,bus_stop,Bus Stop,transport,26.916275,75.8102777,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691893,Jaipur,Khasa kothi,Khasa kothi,False,bus_stop,Bus Stop,transport,26.9208932,75.7939608,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8075691894,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9208965,75.7940573,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076910251,Jaipur,"Collectorate Circle, Panipech","Collectorate Circle, Panipech",False,bus_stop,Bus Stop,transport,26.925997,75.7937023,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076910252,Jaipur,Collectorate,Collectorate,False,bus_stop,Bus Stop,transport,26.9264591,75.7921648,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911202,Jaipur,Sapta Shakti Canteen,Sapta Shakti Canteen,False,bus_stop,Bus Stop,transport,26.9316227,75.7852496,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911203,Jaipur,Sapta Shakti Canteen,Sapta Shakti Canteen,False,bus_stop,Bus Stop,transport,26.9315272,75.7852447,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911204,Jaipur,Panipech Circle,Panipech Circle,False,bus_stop,Bus Stop,transport,26.9381886,75.785817,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911245,Jaipur,Lata Circle,Lata Circle,False,bus_stop,Bus Stop,transport,26.9426724,75.7618911,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911246,Jaipur,Shilp Colony/ Medical Center,Shilp Colony/ Medical Center,False,bus_stop,Bus Stop,transport,26.942986,75.7551018,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911247,Jaipur,Boring Chauraha,Boring Chauraha,False,bus_stop,Bus Stop,transport,26.9437883,75.7464719,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911248,Jaipur,Kanta Jothwara,Kanta Jothwara,False,bus_stop,Bus Stop,transport,26.9443886,75.7439081,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911249,Jaipur,Kanta Jothwara,Kanta Jothwara,False,bus_stop,Bus Stop,transport,26.9443196,75.7438778,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911251,Jaipur,Maharana Pratap Chauraha,Maharana Pratap Chauraha,False,bus_stop,Bus Stop,transport,26.9409823,75.7431527,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911253,Jaipur,Lal Mandir,Lal Mandir,False,bus_stop,Bus Stop,transport,26.9343057,75.7434588,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8076911257,Jaipur,Kirni Fatak,Kirni Fatak,False,bus_stop,Bus Stop,transport,26.9334361,75.7363516,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8083908944,Jaipur,Ram Mandir,Ram Mandir,False,bus_stop,Bus Stop,transport,26.9025167,75.7862567,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8084157103,Jaipur,22 Godam Public Bus Stop,22 Godam Public Bus Stop,False,bus_station,Bus Station,transport,26.9020437,75.7930168,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8119003879,Jaipur,Goverment Hostel,Goverment Hostel,False,bus_stop,Bus Stop,transport,26.916765,75.800505,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8125106434,Jaipur,Vardhaman Nagar,Vardhaman Nagar,False,bus_stop,Bus Stop,transport,26.8840392,75.7398292,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8125106440,Jaipur,New Aatish Market,New Aatish Market,False,bus_stop,Bus Stop,transport,26.8795933,75.7612223,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8125106441,Jaipur,New Aatish Market Metro Station,New Aatish Market Metro Station,False,bus_stop,Bus Stop,transport,26.8802086,75.7653084,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8125106446,Jaipur,Sethi Colony,Sethi Colony,False,bus_stop,Bus Stop,transport,26.9059523,75.8403095,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8125106447,Jaipur,Sethi Colony,Sethi Colony,False,bus_stop,Bus Stop,transport,26.9061812,75.840259,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399225,Jaipur,Khatipura Fatak,Khatipura Fatak,False,bus_stop,Bus Stop,transport,26.9366297,75.7566487,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399226,Jaipur,Khatipura Fatak,Khatipura Fatak,False,bus_stop,Bus Stop,transport,26.9365835,75.7568075,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399227,Jaipur,Khatipura Pulia,Khatipura Pulia,False,bus_stop,Bus Stop,transport,26.9316,75.7514103,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399232,Jaipur,National Handloom,National Handloom,False,bus_stop,Bus Stop,transport,26.914757,75.7384555,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399235,Jaipur,Gupta Store,Gupta Store,False,bus_stop,Bus Stop,transport,26.9112015,75.7438267,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399237,Jaipur,Vijay Dwar,Vijay Dwar,False,bus_stop,Bus Stop,transport,26.9058151,75.752556,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399239,Jaipur,Vidyut Nagar Bus Stop,Vidyut Nagar Bus Stop,False,bus_stop,Bus Stop,transport,26.902601,75.7534667,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399240,Jaipur,Vidyut Nagar Bus Stop,Vidyut Nagar Bus Stop,False,bus_stop,Bus Stop,transport,26.9031103,75.7535891,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399241,Jaipur,Nandpuri Mod,Nandpuri Mod,False,bus_stop,Bus Stop,transport,26.9013032,75.7832123,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399242,Jaipur,Nandpuri Mod,Nandpuri Mod,False,bus_stop,Bus Stop,transport,26.901609,75.7833521,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399244,Jaipur,High court circle,High court circle,False,bus_stop,Bus Stop,transport,26.8990488,75.7998844,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399247,Jaipur,Rambagh Circle,Rambagh Circle,False,bus_stop,Bus Stop,transport,26.8952886,75.8077402,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399286,Jaipur,Sanganeri Gate,Sanganeri Gate,False,bus_stop,Bus Stop,transport,26.9152105,75.8235805,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399288,Jaipur,New Transport Nagar,New Transport Nagar,False,bus_stop,Bus Stop,transport,26.9072657,75.8404101,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399289,Jaipur,Ghat ki Guni Circle,Ghat ki Guni Circle,False,bus_stop,Bus Stop,transport,26.9011462,75.8434368,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8137399293,Jaipur,Dayal Hospital,Dayal Hospital,False,bus_stop,Bus Stop,transport,26.8928184,75.8672142,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8140108469,Jaipur,Manasarovar,Manasarovar,False,station,Railway Station,transport,26.8794402,75.7502389,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8149193787,Jaipur,Shyam Nagar,Shyam Nagar,False,station,Railway Station,transport,26.8964768,75.7706279,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8149193788,Jaipur,Vivek Vihar,Vivek Vihar,False,station,Railway Station,transport,26.8884539,75.768407,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8149193789,Jaipur,New Aatish Market,New Aatish Market,False,station,Railway Station,transport,26.880154,75.764466,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8175950480,Jaipur,Karbala,Karbala,False,bus_stop,Bus Stop,transport,26.9467263,75.8400912,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8568606142,Jaipur,DCM,DCM,False,bus_stop,Bus Stop,transport,26.8985445,75.7592028,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_8643260432,Jaipur,Chandpole Metro Station,Chandpole Metro Station,False,bus_stop,Bus Stop,transport,26.9257784,75.807802,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_9249518832,Jaipur,RSRTC Bus Depot,RSRTC Bus Depot,False,bus_station,Bus Station,transport,26.9128924,75.7916301,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_10749905306,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9201609,75.7940976,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_10756034635,Jaipur,Nath ji ki thadi,Nath ji ki thadi,False,bus_stop,Bus Stop,transport,26.9642415,75.7275825,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_10959797674,Jaipur,GOVINDPURA MAIN BUS STAND,GOVINDPURA MAIN BUS STAND,False,bus_stop,Bus Stop,transport,26.9516962,75.7018168,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_10959824953,Jaipur,RAVAN GATE BUS STOP,RAVAN GATE BUS STOP,False,bus_stop,Bus Stop,transport,26.9500361,75.7108084,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_10959824965,Jaipur,PULIA BUS STAND,PULIA BUS STAND,False,bus_stop,Bus Stop,transport,26.9455947,75.7323654,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_11693080452,Jaipur,Enterprise,Enterprise,False,car_rental,Car Rental,rental,26.9227163,75.8274837,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_11697104524,Jaipur,Ravan gate Bus Stop,Ravan gate Bus Stop,False,bus_stop,Bus Stop,transport,26.9479675,75.7207533,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_11745720170,Jaipur,SINDHI CAMP,SINDHI CAMP,False,bus_stop,Bus Stop,transport,26.9202546,75.7957055,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_12361795403,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9245656,75.818116,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_12361795802,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9274953,75.8060597,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_12365157502,Jaipur,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,26.9412554,75.817591,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_12367918002,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.925912,75.8003325,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_12373720201,Jaipur,bus to railway station,bus to railway station,False,bus_stop,Bus Stop,transport,26.912353,75.8154693,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_12376557403,Jaipur,bus to Amer,bus to Amer,False,bus_stop,Bus Stop,transport,26.9234312,75.8268592,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_13632990701,Jaipur,Kalyan Nagar Bus Stop,Kalyan Nagar Bus Stop,False,bus_stop,Bus Stop,transport,26.8250045,75.7946058,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_14056287664,Jaipur,,Unnamed Bus Stop,True,bus_stop,Bus Stop,transport,26.9412576,75.8381309,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_263767619,Jaipur,,Unnamed Bus Station,True,bus_station,Bus Station,transport,26.913006,75.7916631,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_782342208,Jaipur,Chandpole,Chandpole,False,station,Railway Station,transport,26.9262352,75.8077587,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_863276767,Jaipur,JCTSL Vidhyadhar Nagar Bus Depot,JCTSL Vidhyadhar Nagar Bus Depot,False,bus_station,Bus Station,transport,26.9626279,75.7723512,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_863276770,Jaipur,Vidhyadhar Nagar Bus Depot (RSRTC),Vidhyadhar Nagar Bus Depot (RSRTC),False,bus_station,Bus Station,transport,26.9643459,75.7727758,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_863276772,Jaipur,Private Bus Parking,Private Bus Parking,False,bus_station,Bus Station,transport,26.9401897,75.779957,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_863276780,Jaipur,DoodhMandi Bus Stand,DoodhMandi Bus Stand,False,bus_station,Bus Station,transport,26.9363123,75.7933565,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_866422979,Jaipur,Autorickshaw stand,Autorickshaw stand,False,taxi,Taxi Stand,transport,26.9206959,75.7877966,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_867387882,Jaipur,Ram Nagar,Ram Nagar,False,station,Railway Station,transport,26.901763,75.7746501,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+way_1180115746,Jaipur,Mansarovar Metro Station,Mansarovar Metro Station,False,station,Railway Station,transport,26.8795673,75.7503413,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:49:44.170048+00:00
+node_796867271,Manali,,Unnamed Taxi Stand,True,taxi,Taxi Stand,transport,32.2438349,77.1895047,,,False,False,False,0.0,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_4820249821,Manali,Hari's Bike Rental,Hari's Bike Rental,False,bicycle_rental,Bicycle Rental,rental,32.2527654,77.1802301,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_5001743227,Manali,Enfield Point,Enfield Point,False,motorcycle_rental,Motorcycle / Scooter Rental,rental,32.2526776,77.1801828,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_5034943524,Manali,Giant,Giant,False,motorcycle_rental,Motorcycle / Scooter Rental,rental,32.2463346,77.1892954,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_5039066023,Manali,VOH BIKE RENTAL,VOH BIKE RENTAL,False,car_rental,Car Rental,rental,32.2447791,77.1893375,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_6839394790,Manali,Tuk tuk to old Manali (150 Rs),Tuk tuk to old Manali (150 Rs),False,bus_stop,Bus Stop,transport,32.2457645,77.1898616,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_9852154217,Manali,ISBT,ISBT,False,bus_stop,Bus Stop,transport,32.2440615,77.1898184,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_12918572670,Manali,Manali Volvo Bus stand,Manali Volvo Bus stand,False,bus_stop,Bus Stop,transport,32.2325528,77.1878193,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_12942042709,Manali,Auto Rickshaw Stand Manali,Auto Rickshaw Stand Manali,False,bus_stop,Bus Stop,transport,32.2461929,77.1902194,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_12944854803,Manali,Private Shared Taxi to Leh,Private Shared Taxi to Leh,False,bus_station,Bus Station,transport,32.2443476,77.1900373,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_12948685302,Manali,Shared Taxi Bus Stop,Shared Taxi Bus Stop,False,bus_stop,Bus Stop,transport,32.2526584,77.1800833,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+way_75891465,Manali,Manali Inter State Bus Terminus,Manali Inter State Bus Terminus,False,bus_station,Bus Station,transport,32.2441135,77.189866,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:50:21.797258+00:00
+node_2084522608,Darjeeling,Darjeeling,Darjeeling,False,station,Railway Station,transport,27.0381147,88.263061,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:51:04.209356+00:00
+node_2084544446,Darjeeling,Ghoom,Ghoom,False,station,Railway Station,transport,27.0083631,88.2535736,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:51:04.209356+00:00
+node_4172602193,Darjeeling,Bus and taxi stand,Bus and taxi stand,False,bus_station,Bus Station,transport,27.0446098,88.2654669,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:51:04.209356+00:00
+node_11363675469,Darjeeling,Shared Jeeps to Kalimpong,Shared Jeeps to Kalimpong,False,bus_stop,Bus Stop,transport,27.0439954,88.2654259,,,True,False,False,0.3333333333333333,OpenStreetMap,2026-12-12T14:51:04.209356+00:00

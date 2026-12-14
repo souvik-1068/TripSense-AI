@@ -1,0 +1,16 @@
+case_id,destination,category,latitude,longitude,radius_km
+1,Goa,scooty,15.5439,73.7553,5
+2,Goa,bicycle,15.5439,73.7553,5
+3,Goa,car_rental,15.5439,73.7553,10
+4,Goa,bus,15.5439,73.7553,5
+5,Goa,taxi,15.5439,73.7553,5
+6,Jaipur,scooty,26.9124,75.7873,10
+7,Jaipur,bus,26.9124,75.7873,5
+8,Jaipur,public_transport,26.9124,75.7873,10
+9,Manali,scooty,32.2396,77.1887,5
+10,Manali,bus,32.2396,77.1887,5
+11,Darjeeling,scooty,27.0410,88.2663,5
+12,Darjeeling,public_transport,27.0410,88.2663,5
+13,Puri,scooty,19.8135,85.8312,5
+14,Puri,public_transport,19.8135,85.8312,5
+15,Mumbai,scooty,19.0760,72.8777,5

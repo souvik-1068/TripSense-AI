@@ -224,6 +224,75 @@ The project contains 126 automated test cases, including 62 tests introduced dur
 Recommendations depend on recorded OpenStreetMap information. Establishment ratings, menu prices, current opening status and live availability are not verified. Geographic distances represent great-circle distances rather than road distances.
 
 
+## Phase 6 — Transport Recommendation and Routing
+
+### Implemented Features
+
+- Geographic transportation facility discovery.
+- Motorcycle, scooter, bicycle and car rental discovery.
+- Bus, railway and taxi facility discovery.
+- Haversine distance calculations.
+- Distance-based and optional hybrid ranking.
+- Optional OSRM road routing.
+- Geographic fallback for routing failures.
+- TTL and LRU route caching.
+- Illustrative transport cost comparison.
+- Central TripPlanner integration.
+- Automated unit and integration testing.
+
+### Implementation
+
+| Component | File |
+|---|---|
+| Data preprocessing | `scripts/prepare_transport_data.py` |
+| Transport recommendation | `services/transport_recommender.py` |
+| Road routing | `services/routing_service.py` |
+| Service integration | `services/trip_planner.py` |
+| Evaluation | `scripts/evaluate_transport_recommender.py` |
+| Exploratory analysis | `notebooks/06_transport_analysis.ipynb` |
+| Documentation | `docs/transport_recommendation_engine.md` |
+
+### Usage Example
+
+```python
+from services.trip_planner import TripPlanner
+
+planner = TripPlanner()
+
+transport = planner.discover_transport(
+    destination="Goa",
+    latitude=15.5439,
+    longitude=73.7553,
+    category="scooty",
+    radius_km=10,
+    top_n=5
+)
+
+costs = planner.compare_transport_costs(
+    destination="Goa",
+    days=4,
+    travelers=2,
+    total_budget=15000
+)
+```
+
+### Reproduce the Results
+
+```bash
+python scripts/prepare_transport_data.py
+python -m scripts.evaluate_transport_recommender
+python -m pytest tests/ -q
+```
+
+### Limitations
+
+Transportation recommendations use recorded OpenStreetMap facilities. Rental availability, live prices, schedules and provider quality are not verified.
+
+OSRM routing uses a driving profile. Cost comparisons use illustrative price profiles.
+
+Detailed methodology and evaluation results are available in [Transport Recommendation and Routing Documentation](docs/transport_recommendation_engine.md).
+
+
 ## Author
 
 Souvik

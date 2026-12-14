@@ -1,4 +1,10 @@
+from services.transport_recommender import (
+    TransportRecommender
+)
 
+from services.routing_service import (
+    RoutingService
+)
 import math
 import json
 
@@ -8,11 +14,105 @@ from ml.place_recommender import PlaceRecommender
 
 class TripPlanner:
 
+
+
+    def compare_transport_costs(
+        self,
+        destination,
+        days,
+        travelers=1,
+        travel_style="budget",
+        nightlife_outings=0,
+        intercity_cost=0,
+        buffer_percent=10,
+        total_budget=None
+    ):
+
+        comparisons = []
+
+        for mode in [
+            "scooty",
+            "public",
+            "taxi"
+        ]:
+
+            estimate = self.budget_estimator.estimate(
+                destination=destination,
+                days=days,
+                travelers=travelers,
+                travel_style=travel_style,
+                transport_mode=mode,
+                nightlife_outings=nightlife_outings,
+                intercity_cost=intercity_cost,
+                buffer_percent=buffer_percent,
+                total_budget=total_budget
+            )
+
+            comparisons.append({
+
+                "transport_mode": mode,
+
+                "local_transport_cost": (
+                    estimate["breakdown"][
+                        "local_transport"
+                    ]
+                ),
+
+                "total_trip_cost": (
+                    estimate["total_cost"]
+                ),
+
+                "cost_per_person": (
+                    estimate["cost_per_person"]
+                ),
+
+                "within_budget": (
+                    estimate["within_budget"]
+                ),
+
+                "price_status": (
+                    estimate["price_status"]
+                )
+            })
+
+        comparisons.sort(
+            key=lambda item: (
+                item["total_trip_cost"],
+                item["transport_mode"]
+            )
+        )
+
+        return {
+
+            "destination": destination,
+
+            "days": days,
+
+            "travelers": travelers,
+
+            "currency": "INR",
+
+            "lowest_estimated_cost_mode": (
+                comparisons[0]["transport_mode"]
+            ),
+
+            "comparisons": comparisons,
+
+            "message": (
+                "Costs use illustrative price "
+                "profiles. Transport availability "
+                "and current prices are not verified."
+            )
+        }
+
+
     def __init__(
         self,
         recommender=None,
         budget_estimator=None,
-        place_recommender=None
+        place_recommender=None,
+        transport_recommender=None,
+        routing_service=None
     ):
 
         self.recommender = (
@@ -28,6 +128,12 @@ class TripPlanner:
         )
 
         self.place_recommender = place_recommender
+
+        self.transport_recommender = (
+            transport_recommender
+        )
+
+        self.routing_service = routing_service
 
     def plan(
         self,
@@ -375,6 +481,163 @@ class TripPlanner:
                 "status, prices and availability are "
                 "not verified."
             )
+        }
+
+
+
+    def discover_transport(
+        self,
+        destination,
+        latitude,
+        longitude,
+        category="all",
+        radius_km=5,
+        top_n=5,
+        ranking_method="distance",
+        proximity_weight=0.9,
+        include_routes=False,
+        route_limit=3
+    ):
+
+        if not isinstance(include_routes, bool):
+
+            raise ValueError(
+                "include_routes must be a boolean."
+            )
+
+        if (
+            isinstance(route_limit, bool)
+            or not isinstance(route_limit, int)
+            or not 1 <= route_limit <= 5
+        ):
+
+            raise ValueError(
+                "route_limit must be an integer "
+                "between 1 and 5."
+            )
+
+        if self.transport_recommender is None:
+
+            self.transport_recommender = (
+                TransportRecommender()
+            )
+
+        engine = self.transport_recommender
+
+        results = engine.recommend(
+            destination=destination,
+            category=category,
+            latitude=latitude,
+            longitude=longitude,
+            radius_km=radius_km,
+            top_n=top_n,
+            ranking_method=ranking_method,
+            proximity_weight=proximity_weight
+        )
+
+        supported = {
+            name.strip().lower(): name
+            for name in engine.available_destinations()
+        }
+
+        destination_key = (
+            destination.strip().lower()
+        )
+
+        coverage_available = (
+            destination_key in supported
+        )
+
+        records = json.loads(
+            results.to_json(
+                orient="records",
+                force_ascii=False
+            )
+        )
+
+        if include_routes and records:
+
+            if self.routing_service is None:
+
+                self.routing_service = (
+                    RoutingService()
+                )
+
+        for index, record in enumerate(records):
+
+            record["route"] = None
+
+            if (
+                include_routes
+                and index < route_limit
+            ):
+
+                record["route"] = (
+                    self.routing_service.get_route(
+                        latitude,
+                        longitude,
+                        record["latitude"],
+                        record["longitude"]
+                    )
+                )
+
+        if not coverage_available:
+
+            message = (
+                "Transport dataset coverage "
+                "is unavailable for this destination."
+            )
+
+        elif not records:
+
+            message = (
+                "No matching mapped transport "
+                "facilities were found within "
+                "the selected radius."
+            )
+
+        else:
+
+            message = (
+                "Results are based on recorded "
+                "OpenStreetMap data. Provider "
+                "availability, prices and operating "
+                "status are not verified."
+            )
+
+        return {
+
+            "destination": supported.get(
+                destination_key,
+                destination.strip()
+            ),
+
+            "coverage_available": (
+                coverage_available
+            ),
+
+            "category": category,
+
+            "radius_km": radius_km,
+
+            "ranking_method": ranking_method,
+
+            "distance_type": "great_circle",
+
+            "routing_requested": include_routes,
+
+            "route_limit": route_limit,
+
+            "routes_enriched": sum(
+                record["route"] is not None
+                for record in records
+            ),
+
+            "result_count": len(records),
+
+            "recommendations": records,
+
+            "message": message
         }
 
 

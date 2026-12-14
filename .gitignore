@@ -37,15 +37,14 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Generated model artifacts
-ml/saved_models/*.joblib
-
 # Environment variables
 .env
 .env.*
 
 # Allow environment variable template
 !.env.example
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/

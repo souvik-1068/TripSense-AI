@@ -160,3 +160,65 @@ Establishment coverage, cuisine tags, websites and opening-hours information may
 Customer ratings, menu prices and live establishment availability are not provided.
 
 Missing records do not establish that an establishment or service is unavailable in the real world.
+
+
+## Phase 6 — Transportation Dataset
+
+### Processed Dataset
+
+`processed/transport_places.csv`
+
+The transportation dataset is derived from the cleaned OpenStreetMap place records.
+
+Supported categories include motorcycle rentals, bicycle rentals, car rentals, bus stops, bus stations, railway stations and taxi stands.
+
+### Dataset Schema
+
+| Column | Description |
+|---|---|
+| place_id | OpenStreetMap record identifier |
+| destination | Destination associated with the record |
+| name | Original recorded name |
+| display_name | User-facing display name |
+| name_is_generated | Whether the display name was generated |
+| category | Transport category |
+| category_label | Human-readable category |
+| category_group | Rental or transport group |
+| latitude | Geographic latitude |
+| longitude | Geographic longitude |
+| website | Recorded website |
+| opening_hours | Recorded opening hours |
+| has_name | Name availability flag |
+| has_website | Website availability flag |
+| has_opening_hours | Opening-hours availability flag |
+| metadata_score | Metadata completeness score |
+| source | Original data source |
+| retrieved_at | Data retrieval timestamp |
+
+### Cleaning Rules
+
+Unnamed rental providers are excluded because they cannot be meaningfully identified.
+
+Unnamed transportation facilities are retained with descriptive generated display names.
+
+Invalid coordinates and duplicate destination-place identifiers are removed.
+
+### Reproduction
+
+Run from the project root:
+
+`python scripts/prepare_transport_data.py`
+
+### Evaluation Files
+
+- `evaluation/transport_evaluation_cases.csv`
+- `evaluation/transport_evaluation_results.csv`
+- `evaluation/transport_evaluation_summary.csv`
+
+### Data Limitations
+
+The dataset does not establish current rental availability, transportation schedules, verified fares or provider quality.
+
+Coverage varies by destination and collection area.
+
+All OpenStreetMap-derived data remains subject to applicable Open Database License requirements.
