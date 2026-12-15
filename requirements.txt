@@ -8,3 +8,8 @@ ipykernel
 joblib
 requests
 pytest
+pydantic>=2,<3
+httpx2
+fastapi
+uvicorn[standard]
+httpx
