@@ -347,6 +347,69 @@ Detailed documentation: [Itinerary Optimization Engine](docs/itinerary_optimizat
 
 Travel times and visit durations are heuristic estimates. Opening hours, entry fees and real-world transportation availability are not verified.
 
+
+## Backend API
+
+TripSense AI provides a REST API built with FastAPI
+and Pydantic.
+
+The backend integrates destination recommendation,
+budget estimation, food and nightlife discovery,
+transportation recommendation, and multi-day
+itinerary optimization.
+
+### Start the Backend
+
+Install project dependencies:
+
+    python -m pip install -r requirements.txt
+
+Start the development server:
+
+    python -m uvicorn backend.main:application --reload
+
+### Interactive API Documentation
+
+- Swagger UI: http://127.0.0.1:8000/docs
+- ReDoc: http://127.0.0.1:8000/redoc
+
+### Available Endpoints
+
+| Method | Endpoint |
+|--------|----------|
+| GET | / |
+| GET | /health |
+| GET | /destinations |
+| POST | /recommendations |
+| POST | /budget/estimate |
+| POST | /places/recommend |
+| POST | /transport/recommend |
+| POST | /transport/compare |
+| POST | /itinerary/generate |
+| POST | /trips/plan |
+
+### Backend Features
+
+- Shared service initialization
+- Pydantic request and response validation
+- Structured JSON responses
+- Centralized error handling
+- Configurable CORS
+- Application lifecycle logging
+- OpenAPI documentation
+- Automated API and end-to-end tests
+
+### Run Tests
+
+    python -m pytest tests/ -q
+
+### Technical Documentation
+
+- [Backend API](docs/backend_api.md)
+- [OpenAPI Specification](docs/openapi.json)
+
+
+
 ## Author
 
 Souvik
