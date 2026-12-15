@@ -222,3 +222,34 @@ The dataset does not establish current rental availability, transportation sched
 Coverage varies by destination and collection area.
 
 All OpenStreetMap-derived data remains subject to applicable Open Database License requirements.
+
+## Attraction and Itinerary Datasets
+
+### Processed Attraction Data
+
+File: `processed/attraction_places.csv`
+
+Contains cleaned OpenStreetMap attraction records,
+coordinates, categories, interest features, estimated
+visit durations and metadata completeness information.
+
+Visit durations are heuristic estimates.
+
+Unknown entry fees are preserved as missing values.
+Recorded opening hours are not independently verified.
+
+### Itinerary Evaluation Data
+
+- `evaluation/itinerary_route_evaluation.csv`
+- `evaluation/itinerary_route_summary.csv`
+- `evaluation/itinerary_planning_evaluation.csv`
+
+These files contain reproducible route optimization
+and integrated itinerary evaluation results.
+
+They are generated using:
+
+python -m scripts.evaluate_itinerary_optimizer
+
+The evaluation results are not independent traveler
+relevance labels or real-world transportation measurements.

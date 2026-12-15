@@ -11,10 +11,9 @@ import json
 from ml.recommender import DestinationRecommender
 from services.budget_estimator import BudgetEstimator
 from ml.place_recommender import PlaceRecommender
+from services.itinerary_optimizer import ItineraryOptimizer
 
 class TripPlanner:
-
-
 
     def compare_transport_costs(
         self,
@@ -83,21 +82,14 @@ class TripPlanner:
         )
 
         return {
-
             "destination": destination,
-
             "days": days,
-
             "travelers": travelers,
-
             "currency": "INR",
-
             "lowest_estimated_cost_mode": (
                 comparisons[0]["transport_mode"]
             ),
-
             "comparisons": comparisons,
-
             "message": (
                 "Costs use illustrative price "
                 "profiles. Transport availability "
@@ -105,6 +97,54 @@ class TripPlanner:
             )
         }
 
+    
+    def generate_itinerary(
+        self,
+        destination,
+        latitude,
+        longitude,
+        interests="",
+        days=3,
+        daily_hours=8,
+        transport_mode="taxi",
+        max_attractions_per_day=4,
+        start_time="09:00",
+        preferred_break_time="12:30",
+        break_minutes=60,
+        radius_km=10,
+        text_weight=0.8,
+        ranking_method="hybrid",
+        require_text_match=True,
+        candidate_limit=None
+    ):
+        """
+        Generate a personalized multi-day itinerary.
+
+        The itinerary optimizer handles ranking,
+        allocation, routing, scheduling and validation.
+        """
+
+        if self.itinerary_optimizer is None:
+            self.itinerary_optimizer = ItineraryOptimizer()
+
+        return self.itinerary_optimizer.generate_itinerary(
+            destination=destination,
+            latitude=latitude,
+            longitude=longitude,
+            interests=interests,
+            days=days,
+            daily_hours=daily_hours,
+            transport_mode=transport_mode,
+            max_attractions_per_day=max_attractions_per_day,
+            start_time=start_time,
+            preferred_break_time=preferred_break_time,
+            break_minutes=break_minutes,
+            radius_km=radius_km,
+            text_weight=text_weight,
+            ranking_method=ranking_method,
+            require_text_match=require_text_match,
+            candidate_limit=candidate_limit
+        )
 
     def __init__(
         self,
@@ -112,7 +152,8 @@ class TripPlanner:
         budget_estimator=None,
         place_recommender=None,
         transport_recommender=None,
-        routing_service=None
+        routing_service=None,
+        itinerary_optimizer=None
     ):
 
         self.recommender = (
@@ -134,6 +175,7 @@ class TripPlanner:
         )
 
         self.routing_service = routing_service
+        self.itinerary_optimizer = itinerary_optimizer
 
     def plan(
         self,

@@ -293,6 +293,60 @@ OSRM routing uses a driving profile. Cost comparisons use illustrative price pro
 Detailed methodology and evaluation results are available in [Transport Recommendation and Routing Documentation](docs/transport_recommendation_engine.md).
 
 
+## Personalized Itinerary Optimization
+
+TripSense AI generates personalized multi-day sightseeing itineraries using content-based attraction ranking and combinatorial route optimization.
+
+### Features
+
+- OpenStreetMap attraction discovery
+- TF-IDF and cosine similarity ranking
+- Geographic proximity filtering
+- Haversine distance matrices
+- Nearest neighbor and 2-opt route optimization
+- Exact TSP reference evaluation
+- Time-constrained multi-day attraction allocation
+- Transportation-aware travel-time estimation
+- Chronological scheduling and meal breaks
+- JSON-compatible itinerary responses
+- TripPlanner service integration
+
+### Example Usage
+
+```python
+from services.trip_planner import TripPlanner
+
+planner = TripPlanner()
+
+itinerary = planner.generate_itinerary(
+    destination="Jaipur",
+    latitude=26.9124,
+    longitude=75.7873,
+    interests="history heritage architecture",
+    days=3,
+    daily_hours=8,
+    transport_mode="taxi"
+)
+
+print(itinerary["summary"])
+```
+
+### Evaluation
+
+```bash
+python -m scripts.evaluate_itinerary_optimizer
+```
+
+### Testing
+
+```bash
+python -m pytest tests/ -q
+```
+
+Detailed documentation: [Itinerary Optimization Engine](docs/itinerary_optimization_engine.md)
+
+Travel times and visit durations are heuristic estimates. Opening hours, entry fees and real-world transportation availability are not verified.
+
 ## Author
 
 Souvik
