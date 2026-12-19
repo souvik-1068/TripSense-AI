@@ -410,6 +410,40 @@ Start the development server:
 
 
 
+## React Frontend
+
+TripSense AI provides a responsive travel planning interface built with React, Vite and Tailwind CSS.
+
+### Frontend Features
+
+- Personalized destination recommendations based on interests and budget.
+- Searchable destination catalog.
+- Detailed budget estimation and interactive expense charts.
+- Restaurant, cafe and nightlife discovery.
+- Transportation and rental recommendations.
+- Multi-day itinerary generation with interactive maps and daily timelines.
+- API health monitoring, loading states, error recovery and responsive navigation.
+
+### Run the Frontend
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+Ensure the FastAPI backend is running at `http://127.0.0.1:8000`.
+
+### Frontend Quality Checks
+
+```powershell
+npm test
+npm run lint
+npm run build
+```
+
+For additional architecture, configuration and testing information, see [Frontend Documentation](docs/frontend.md).
+
 ## Author
 
 Souvik
