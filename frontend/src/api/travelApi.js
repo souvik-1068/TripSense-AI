@@ -48,7 +48,7 @@ export const travelApi = {
 
   recommendTransport(payload, options = {}) {
     return apiRequest('/transport/recommend', {
-      timeout: 60000,
+      timeout: 180000,
       ...options,
       method: 'POST',
       body: payload,
