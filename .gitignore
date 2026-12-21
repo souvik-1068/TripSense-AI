@@ -54,3 +54,5 @@ node_modules/
 dist/
 .vite/
 *.local
+
+.venv-prod/

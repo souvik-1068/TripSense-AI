@@ -37,7 +37,7 @@ export async function apiRequest(
     method = 'GET',
     body,
     signal,
-    timeout = 30000,
+    timeout = 120000,
   } = {}
 ) {
   const controller = new AbortController()
