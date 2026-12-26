@@ -1,0 +1,91 @@
+{
+  "version": "v1.0.0",
+  "timestamp_utc": "2026-12-26T07:33:49.853800+00:00",
+  "environment": {
+    "python_version": "3.14.4",
+    "platform": "Windows",
+    "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "physical_cpu_cores": 8,
+    "logical_cpu_cores": 16,
+    "system_ram_gb": 31.28
+  },
+  "startup": {
+    "module_import_ms": 1923.212,
+    "planner_initialization_ms": 27.97,
+    "initial_process_memory_mb": 20.074,
+    "initialized_process_memory_mb": 151.238
+  },
+  "benchmarks": [
+    {
+      "name": "trip_planning",
+      "runs": 30,
+      "warmups": 3,
+      "first_call_ms": 8.226,
+      "mean_ms": 5.705,
+      "median_ms": 5.455,
+      "min_ms": 4.987,
+      "max_ms": 8.398,
+      "p95_ms": 7.648,
+      "memory_before_mb": 151.293,
+      "memory_after_mb": 151.559,
+      "memory_change_mb": 0.266
+    },
+    {
+      "name": "food_nightlife_discovery",
+      "runs": 30,
+      "warmups": 3,
+      "first_call_ms": 27.526,
+      "mean_ms": 10.273,
+      "median_ms": 10.31,
+      "min_ms": 9.145,
+      "max_ms": 11.624,
+      "p95_ms": 11.357,
+      "memory_before_mb": 151.559,
+      "memory_after_mb": 153.242,
+      "memory_change_mb": 1.684
+    },
+    {
+      "name": "transport_discovery",
+      "runs": 30,
+      "warmups": 3,
+      "first_call_ms": 5.787,
+      "mean_ms": 0.86,
+      "median_ms": 0.844,
+      "min_ms": 0.826,
+      "max_ms": 0.977,
+      "p95_ms": 0.935,
+      "memory_before_mb": 153.242,
+      "memory_after_mb": 153.703,
+      "memory_change_mb": 0.461
+    },
+    {
+      "name": "transport_cost_comparison",
+      "runs": 30,
+      "warmups": 3,
+      "first_call_ms": 1.392,
+      "mean_ms": 0.732,
+      "median_ms": 0.722,
+      "min_ms": 0.664,
+      "max_ms": 1.0,
+      "p95_ms": 0.792,
+      "memory_before_mb": 153.703,
+      "memory_after_mb": 153.734,
+      "memory_change_mb": 0.031
+    },
+    {
+      "name": "itinerary_generation",
+      "runs": 30,
+      "warmups": 3,
+      "first_call_ms": 82.518,
+      "mean_ms": 57.103,
+      "median_ms": 55.383,
+      "min_ms": 51.942,
+      "max_ms": 68.736,
+      "p95_ms": 65.972,
+      "memory_before_mb": 153.734,
+      "memory_after_mb": 154.824,
+      "memory_change_mb": 1.09
+    }
+  ],
+  "final_process_memory_mb": 154.824
+}
