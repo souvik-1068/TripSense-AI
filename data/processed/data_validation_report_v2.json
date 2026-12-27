@@ -1,0 +1,260 @@
+{
+  "validated_at": "2026-12-27T11:03:33.526951+00:00",
+  "total_checks": 50,
+  "passed": 49,
+  "failed": 0,
+  "warnings": 1,
+  "valid": true,
+  "checks": [
+    {
+      "check": "Minimum destination count",
+      "status": "PASS",
+      "detail": "Destinations: 100"
+    },
+    {
+      "check": "Unique destination IDs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unique destination names",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "No missing catalog values",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid illustrative daily budgets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid ideal trip duration",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Nonempty cleaned dataset",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cleaned records do not exceed raw records",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unique destination-object pairs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid geographic coordinates",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Place destination referential integrity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Collection area referential integrity",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Minimum mapped destination count",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid OSM object types",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid OSM numeric IDs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent OSM object identities",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid category assignments",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent category grouping",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid data provenance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Valid retrieval timestamps",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cleaned objects originate from raw data",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unique OSM object collection target",
+      "status": "WARNING",
+      "detail": "26,205 / 50,000"
+    },
+    {
+      "check": "Consistent metadata flag: has_name",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent metadata flag: has_cuisine",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent metadata flag: has_opening_hours",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent metadata flag: has_website",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent metadata completeness score",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "One feature row per destination",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Complete destination feature coverage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Consistent geographic coverage flags",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Category counts match total places",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Aggregated counts match cleaned dataset",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Category proportions sum to one",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Category proportions within valid range",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Category diversity within valid range",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Correct geographic density",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Correct logarithmic transformation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unknown geographic features preserved",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Nonempty destination text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Destination feature reproducibility",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Place features contain only named places",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Place feature count matches named places",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Unique place feature associations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Nonempty place text",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Place feature reproducibility",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Specialized dataset: named_places_v2.csv",
+      "status": "PASS",
+      "detail": "20,737 records"
+    },
+    {
+      "check": "Specialized dataset: food_nightlife_places_v2.csv",
+      "status": "PASS",
+      "detail": "8,632 records"
+    },
+    {
+      "check": "Specialized dataset: attraction_places_v2.csv",
+      "status": "PASS",
+      "detail": "3,297 records"
+    },
+    {
+      "check": "Specialized dataset: transport_places_v2.csv",
+      "status": "PASS",
+      "detail": "4,664 records"
+    },
+    {
+      "check": "Specialized dataset: accommodation_places_v2.csv",
+      "status": "PASS",
+      "detail": "4,144 records"
+    }
+  ]
+}

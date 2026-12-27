@@ -1,0 +1,101 @@
+destination_id,destination,state,category,interests,daily_budget,ideal_days,best_season
+1,Puri,Odisha,Beach,beach spiritual culture seafood,1500,2,October-March
+2,Goa,Goa,Beach,beach nightlife adventure seafood,3000,4,November-February
+3,Manali,Himachal Pradesh,Mountain,mountain adventure snow nature,2500,4,October-June
+4,Jaipur,Rajasthan,Heritage,history culture shopping architecture,2000,3,October-March
+5,Darjeeling,West Bengal,Mountain,mountain nature tea relaxation,2000,3,March-May
+6,Rishikesh,Uttarakhand,Adventure,adventure spiritual nature rafting,1800,3,September-April
+7,Varanasi,Uttar Pradesh,Spiritual,spiritual history culture food,1500,2,October-March
+8,Munnar,Kerala,Nature,nature mountain tea relaxation,2200,3,September-March
+9,Ooty,Tamil Nadu,Mountain,mountain nature relaxation photography,2000,3,October-June
+10,Udaipur,Rajasthan,Heritage,history culture lakes romantic,2500,3,September-March
+11,Gokarna,Karnataka,Beach,beach nature relaxation trekking,1800,3,October-March
+12,Kasol,Himachal Pradesh,Mountain,mountain trekking adventure nature,1800,3,March-June
+13,Digha,West Bengal,Beach,beach seafood relaxation family,1200,2,October-March
+14,Shillong,Meghalaya,Nature,nature waterfalls mountain adventure,2500,4,October-April
+15,Hampi,Karnataka,Heritage,history architecture culture photography,1500,3,October-February
+16,Kolkata,West Bengal,City,food culture history nightlife,2000,3,October-March
+17,Mumbai,Maharashtra,City,nightlife shopping food beach,3500,4,November-February
+18,Alleppey,Kerala,Nature,nature backwaters romantic relaxation,2800,3,November-February
+19,Coorg,Karnataka,Nature,nature coffee mountain trekking,2300,3,October-March
+20,Bhubaneswar,Odisha,Heritage,history spiritual culture food,1500,2,October-March
+21,Delhi,Delhi,City,history food shopping architecture,2500,4,October-March
+22,Agra,Uttar Pradesh,Heritage,history architecture culture photography,1800,2,October-March
+23,Amritsar,Punjab,Spiritual,spiritual history food culture,1800,3,October-March
+24,Gangtok,Sikkim,Mountain,mountain nature culture photography,2500,4,March-May
+25,Pondicherry,Puducherry,Beach,beach architecture cafes relaxation,2500,3,October-March
+26,Shimla,Himachal Pradesh,Mountain,mountain nature snow relaxation,2500,3,March-June
+27,Dharamshala,Himachal Pradesh,Mountain,mountain spiritual culture trekking,2000,3,March-June
+28,Dalhousie,Himachal Pradesh,Mountain,mountain nature relaxation photography,2200,3,March-June
+29,Spiti Valley,Himachal Pradesh,Adventure,mountain adventure trekking monasteries,3000,6,June-September
+30,Kinnaur,Himachal Pradesh,Mountain,mountain nature trekking photography,2500,4,May-October
+31,Bir Billing,Himachal Pradesh,Adventure,paragliding adventure mountain nature,2200,3,October-November
+32,Kullu,Himachal Pradesh,Mountain,mountain adventure rafting nature,2200,3,March-June
+33,Mussoorie,Uttarakhand,Mountain,mountain nature waterfalls relaxation,2200,3,March-June
+34,Nainital,Uttarakhand,Mountain,mountain lakes nature family,2200,3,March-June
+35,Haridwar,Uttarakhand,Spiritual,spiritual temples culture history,1500,2,October-March
+36,Auli,Uttarakhand,Adventure,snow skiing mountain adventure,3500,4,January-March
+37,Chopta,Uttarakhand,Adventure,trekking mountain nature camping,2000,3,April-June
+38,Jim Corbett,Uttarakhand,Nature,wildlife safari forest photography,3500,3,November-June
+39,Almora,Uttarakhand,Mountain,mountain nature culture spiritual,1800,3,March-June
+40,Ranikhet,Uttarakhand,Mountain,mountain nature relaxation forest,1800,3,March-June
+41,Leh,Ladakh,Adventure,mountain adventure monasteries photography,3500,5,June-September
+42,Nubra Valley,Ladakh,Nature,mountain desert nature photography,3500,3,June-September
+43,Srinagar,Jammu and Kashmir,Nature,lakes gardens mountain romantic,3000,4,April-October
+44,Gulmarg,Jammu and Kashmir,Adventure,snow skiing mountain adventure,4000,3,December-March
+45,Pahalgam,Jammu and Kashmir,Mountain,mountain nature trekking rivers,3000,3,April-September
+46,Jaisalmer,Rajasthan,Heritage,desert history architecture camping,2500,3,October-March
+47,Jodhpur,Rajasthan,Heritage,history forts architecture culture,2200,3,October-March
+48,Pushkar,Rajasthan,Spiritual,spiritual lakes culture desert,1800,2,October-March
+49,Mount Abu,Rajasthan,Mountain,mountain lakes nature relaxation,2500,3,October-March
+50,Bikaner,Rajasthan,Heritage,history desert forts food,1800,2,October-March
+51,Chittorgarh,Rajasthan,Heritage,history forts architecture culture,1800,2,October-March
+52,Ranthambore,Rajasthan,Nature,wildlife safari forest photography,4000,3,October-March
+53,Ajmer,Rajasthan,Spiritual,spiritual history culture architecture,1500,2,October-March
+54,Ahmedabad,Gujarat,City,history food architecture shopping,2200,3,November-February
+55,Vadodara,Gujarat,Heritage,history palaces culture architecture,2000,2,November-February
+56,Dwarka,Gujarat,Spiritual,spiritual temples beach culture,1800,2,October-March
+57,Somnath,Gujarat,Spiritual,spiritual temples beach history,1800,2,October-March
+58,Kutch,Gujarat,Nature,desert culture handicrafts photography,3000,4,November-February
+59,Gir,Gujarat,Nature,wildlife safari forest nature,3500,3,December-March
+60,Saputara,Gujarat,Mountain,mountain lakes nature family,1800,2,October-February
+61,Pune,Maharashtra,City,food nightlife history culture,2500,3,October-March
+62,Lonavala,Maharashtra,Mountain,mountain waterfalls trekking nature,2500,2,June-September
+63,Mahabaleshwar,Maharashtra,Mountain,mountain nature lakes relaxation,2500,3,October-June
+64,Nashik,Maharashtra,City,spiritual vineyards food culture,2200,3,October-March
+65,Alibaug,Maharashtra,Beach,beach forts seafood relaxation,2500,2,October-March
+66,Chhatrapati Sambhajinagar,Maharashtra,Heritage,history caves architecture culture,2000,3,October-March
+67,Tarkarli,Maharashtra,Beach,beach scuba diving seafood adventure,2500,3,October-March
+68,Bengaluru,Karnataka,City,nightlife cafes shopping gardens,3000,3,October-March
+69,Mysuru,Karnataka,Heritage,history palaces culture architecture,2200,3,October-March
+70,Chikmagalur,Karnataka,Nature,coffee mountain trekking nature,2500,3,September-March
+71,Udupi,Karnataka,Spiritual,spiritual beach food culture,1800,3,October-March
+72,Murudeshwar,Karnataka,Beach,beach spiritual diving photography,2200,2,October-March
+73,Badami,Karnataka,Heritage,history caves architecture culture,1800,2,October-March
+74,Dandeli,Karnataka,Adventure,rafting wildlife forest adventure,2500,3,October-March
+75,Kochi,Kerala,City,history seafood culture architecture,2500,3,October-March
+76,Varkala,Kerala,Beach,beach yoga cafes relaxation,2500,3,October-March
+77,Kovalam,Kerala,Beach,beach seafood relaxation family,2800,3,October-March
+78,Wayanad,Kerala,Nature,forest waterfalls trekking wildlife,2500,4,October-March
+79,Thekkady,Kerala,Nature,wildlife forest spices nature,2500,3,October-March
+80,Kumarakom,Kerala,Nature,backwaters birds romantic relaxation,3000,3,November-February
+81,Chennai,Tamil Nadu,City,beach food culture temples,2500,3,November-February
+82,Madurai,Tamil Nadu,Spiritual,spiritual temples history food,1800,2,October-March
+83,Rameswaram,Tamil Nadu,Spiritual,spiritual temples beach culture,1800,2,October-March
+84,Kanyakumari,Tamil Nadu,Beach,beach spiritual sunrise photography,1800,2,October-March
+85,Kodaikanal,Tamil Nadu,Mountain,mountain lakes nature romantic,2500,3,April-June
+86,Mahabalipuram,Tamil Nadu,Heritage,history beach architecture culture,2200,2,November-February
+87,Thanjavur,Tamil Nadu,Heritage,history temples architecture culture,1800,2,October-March
+88,Hyderabad,Telangana,City,food history architecture shopping,2500,3,October-March
+89,Warangal,Telangana,Heritage,history forts temples architecture,1800,2,October-March
+90,Visakhapatnam,Andhra Pradesh,Beach,beach seafood mountain nature,2200,3,October-March
+91,Araku Valley,Andhra Pradesh,Nature,mountain coffee waterfalls nature,2200,3,October-March
+92,Tirupati,Andhra Pradesh,Spiritual,spiritual temples culture mountain,1800,2,October-March
+93,Sundarbans,West Bengal,Nature,wildlife mangroves boating photography,3000,3,November-February
+94,Kalimpong,West Bengal,Mountain,mountain nature monasteries relaxation,2000,3,March-May
+95,Santiniketan,West Bengal,Heritage,culture art history handicrafts,1800,2,November-February
+96,Cherrapunji,Meghalaya,Nature,waterfalls caves trekking nature,2500,3,October-April
+97,Dawki,Meghalaya,Nature,rivers boating camping photography,2200,2,November-April
+98,Kaziranga,Assam,Nature,wildlife safari grasslands photography,3500,3,November-April
+99,Guwahati,Assam,City,spiritual rivers food culture,2200,3,October-March
+100,Tawang,Arunachal Pradesh,Mountain,mountain monasteries snow culture,3000,5,April-October

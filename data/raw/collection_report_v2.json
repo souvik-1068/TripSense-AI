@@ -1,0 +1,391 @@
+{
+  "query_version": "2.0",
+  "started_at": "2026-12-26T17:54:15.822574+00:00",
+  "requested_destinations": 25,
+  "destinations": [
+    {
+      "destination": "Puri",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T15:28:19.623250+00:00",
+      "raw_elements": 94,
+      "accepted_records": 94,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.001
+    },
+    {
+      "destination": "Goa",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:41:39.558552+00:00",
+      "raw_elements": 2741,
+      "accepted_records": 2741,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.024
+    },
+    {
+      "destination": "Jaipur",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:42:10.139569+00:00",
+      "raw_elements": 1327,
+      "accepted_records": 1327,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.019
+    },
+    {
+      "destination": "Manali",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:42:40.525915+00:00",
+      "raw_elements": 428,
+      "accepted_records": 428,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.017
+    },
+    {
+      "destination": "Darjeeling",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:43:10.726898+00:00",
+      "raw_elements": 253,
+      "accepted_records": 253,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.012
+    },
+    {
+      "destination": "Rishikesh",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:43:19.326262+00:00",
+      "raw_elements": 198,
+      "accepted_records": 198,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.012
+    },
+    {
+      "destination": "Varanasi",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:43:49.961018+00:00",
+      "raw_elements": 848,
+      "accepted_records": 848,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.015
+    },
+    {
+      "destination": "Munnar",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:45:27.297322+00:00",
+      "raw_elements": 200,
+      "accepted_records": 200,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.014
+    },
+    {
+      "destination": "Ooty",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:45:57.689605+00:00",
+      "raw_elements": 290,
+      "accepted_records": 290,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.013
+    },
+    {
+      "destination": "Udaipur",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:49:38.709671+00:00",
+      "raw_elements": 588,
+      "accepted_records": 588,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.015
+    },
+    {
+      "destination": "Gokarna",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:46:28.080853+00:00",
+      "raw_elements": 330,
+      "accepted_records": 330,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.017
+    },
+    {
+      "destination": "Kasol",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:50:08.922409+00:00",
+      "raw_elements": 75,
+      "accepted_records": 75,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.019
+    },
+    {
+      "destination": "Digha",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:47:33.377433+00:00",
+      "raw_elements": 191,
+      "accepted_records": 191,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.012
+    },
+    {
+      "destination": "Shillong",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:48:03.569606+00:00",
+      "raw_elements": 195,
+      "accepted_records": 195,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.015
+    },
+    {
+      "destination": "Hampi",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:46:58.479096+00:00",
+      "raw_elements": 322,
+      "accepted_records": 322,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.015
+    },
+    {
+      "destination": "Kolkata",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:48:34.457136+00:00",
+      "raw_elements": 2370,
+      "accepted_records": 2370,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.027
+    },
+    {
+      "destination": "Mumbai",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:50:40.035137+00:00",
+      "raw_elements": 3903,
+      "accepted_records": 3903,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.032
+    },
+    {
+      "destination": "Alleppey",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:47:28.940419+00:00",
+      "raw_elements": 597,
+      "accepted_records": 597,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.017
+    },
+    {
+      "destination": "Coorg",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:51:10.215966+00:00",
+      "raw_elements": 78,
+      "accepted_records": 78,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.009
+    },
+    {
+      "destination": "Bhubaneswar",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:49:04.854034+00:00",
+      "raw_elements": 414,
+      "accepted_records": 414,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.013
+    },
+    {
+      "destination": "Delhi",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:44:21.572773+00:00",
+      "raw_elements": 8357,
+      "accepted_records": 8357,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.062
+    },
+    {
+      "destination": "Agra",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:44:52.159937+00:00",
+      "raw_elements": 910,
+      "accepted_records": 910,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.018
+    },
+    {
+      "destination": "Amritsar",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:45:22.591266+00:00",
+      "raw_elements": 365,
+      "accepted_records": 365,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.011
+    },
+    {
+      "destination": "Gangtok",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:49:35.044806+00:00",
+      "raw_elements": 162,
+      "accepted_records": 162,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.012
+    },
+    {
+      "destination": "Pondicherry",
+      "status": "success",
+      "origin": "cache",
+      "retrieved_at": "2026-12-26T17:51:40.826438+00:00",
+      "raw_elements": 969,
+      "accepted_records": 969,
+      "skipped": {
+        "invalid_identity": 0,
+        "invalid_coordinates": 0,
+        "unsupported_category": 0,
+        "duplicate": 0
+      },
+      "elapsed_seconds": 0.015
+    }
+  ],
+  "finished_at": "2026-12-26T17:54:16.301536+00:00",
+  "successful_destinations": 25,
+  "failed_destinations": 0,
+  "unattempted_destinations": 0,
+  "total_records": 26205,
+  "unique_osm_objects": 26205,
+  "cross_area_duplicate_records": 0,
+  "destinations_with_records": 25,
+  "complete": true
+}

@@ -1,0 +1,32 @@
+{
+  "original_records": 26205,
+  "invalid_destinations_removed": 0,
+  "invalid_coordinates_removed": 0,
+  "invalid_osm_identity_removed": 0,
+  "mismatched_ids_removed": 0,
+  "invalid_provenance_removed": 0,
+  "unsupported_categories_removed": 0,
+  "exact_duplicates_removed": 0,
+  "cross_area_repeated_records": 0,
+  "cleaned_records": 26205,
+  "total_removed": 0,
+  "unique_osm_objects": 26205,
+  "mapped_destinations": 25,
+  "named_places": 20737,
+  "unnamed_places": 5468,
+  "category_groups": {
+    "food": 8856,
+    "attraction": 6948,
+    "transport": 5320,
+    "accommodation": 4485,
+    "nightlife": 439,
+    "rental": 157
+  },
+  "specialized_datasets": {
+    "named_places_v2.csv": 20737,
+    "food_nightlife_places_v2.csv": 8632,
+    "attraction_places_v2.csv": 3297,
+    "transport_places_v2.csv": 4664,
+    "accommodation_places_v2.csv": 4144
+  }
+}

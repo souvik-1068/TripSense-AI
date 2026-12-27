@@ -253,3 +253,28 @@ python -m scripts.evaluate_itinerary_optimizer
 
 The evaluation results are not independent traveler
 relevance labels or real-world transportation measurements.
+
+## V2 Geographic Dataset
+
+The expanded TripSense AI geographic dataset contains 26,205 unique OpenStreetMap objects collected across 25 destination areas.
+
+### Data source and licensing
+
+- Geographic data: © OpenStreetMap contributors.
+- Source: https://www.openstreetmap.org/
+- Collection interface: Overpass API.
+- License: Open Data Commons Open Database License (ODbL) 1.0.
+- License information: https://www.openstreetmap.org/copyright
+
+The OSM-derived geographic datasets are distributed under the applicable ODbL terms.
+
+### Dataset limitations
+
+- Geographic coverage and mapping completeness vary by destination.
+- Unique OSM objects do not necessarily represent unique physical places.
+- Opening hours, cuisine information and websites may be incomplete or outdated.
+- Geographic density is calculated using nominal circular collection areas.
+- Destination budget estimates are illustrative rather than independently verified prices.
+- The original collection target of 50,000 unique OSM objects remains outstanding.
+
+The original v1 datasets are retained separately for backward compatibility.
