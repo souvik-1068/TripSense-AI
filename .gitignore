@@ -56,3 +56,16 @@ dist/
 *.local
 
 .venv-prod/
+
+# Phase 12 - OSM collection checkpoints
+data/raw/osm_v2/
+
+# Temporary collection outputs
+data/raw/places_pilot_v2.csv
+data/raw/collection_pilot_report.json
+data/raw/places_raw_v2_partial.csv
+
+# Atomic write temporary files
+data/raw/*.tmp
+data/raw/osm_v2/*.tmp
+data/processed/*.tmp
