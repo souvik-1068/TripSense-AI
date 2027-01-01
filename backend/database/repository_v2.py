@@ -80,6 +80,21 @@ class TripRepositoryV2:
 
         return dict(row) if row is not None else None
 
+    def is_ready(self):
+
+        with self._connection() as conn:
+
+            return bool(
+                conn.execute(
+                    text("""
+                        SELECT EXISTS (
+                            SELECT 1
+                            FROM tripsense.destinations
+                        )
+                    """)
+                ).scalar_one()
+            )
+
     def list_destinations(self):
 
         with self._connection() as conn:

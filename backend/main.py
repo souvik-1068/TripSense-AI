@@ -1,4 +1,4 @@
-
+import os
 import logging
 
 from contextlib import asynccontextmanager
@@ -104,3 +104,12 @@ app.include_router(places.router)
 app.include_router(transport.router)
 app.include_router(itinerary.router)
 app.include_router(trips.router)
+
+if os.getenv(
+    "TRIPSENSE_ENABLE_DB_API",
+    "0",
+).strip() == "1":
+
+    from backend.api_v2 import router as router_v2
+
+    application.app.include_router(router_v2)
