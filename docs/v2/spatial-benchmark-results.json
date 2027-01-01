@@ -1,0 +1,724 @@
+{
+  "timestamp_utc": "2027-01-01T14:03:58.806936+00:00",
+  "runs_per_benchmark": 5,
+  "radius_m": 5000,
+  "limit": 10,
+  "csv_load_ms": 46.512,
+  "query_benchmarks": {
+    "radius_search": {
+      "client_latency": {
+        "first_call_ms": 560.332,
+        "runs": 5,
+        "mean_ms": 60.165,
+        "median_ms": 52.875,
+        "min_ms": 51.393,
+        "max_ms": 91.301,
+        "p95_ms": 83.792
+      },
+      "server_plan": {
+        "planning": {
+          "runs": 5,
+          "mean_ms": 0.173,
+          "median_ms": 0.172,
+          "min_ms": 0.154,
+          "max_ms": 0.185,
+          "p95_ms": 0.184
+        },
+        "execution": {
+          "runs": 5,
+          "mean_ms": 10.295,
+          "median_ms": 9.724,
+          "min_ms": 9.503,
+          "max_ms": 12.414,
+          "p95_ms": 11.964
+        },
+        "node_types": [
+          "Index Scan",
+          "Limit",
+          "Sort"
+        ],
+        "indexes": [
+          "idx_places_location"
+        ],
+        "sample_plan": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 337.7,
+            "Total Cost": 337.71,
+            "Plan Rows": 3,
+            "Plan Width": 153,
+            "Actual Startup Time": 9.461,
+            "Actual Total Time": 9.464,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 1601,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Sort",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 337.7,
+                "Total Cost": 337.71,
+                "Plan Rows": 3,
+                "Plan Width": 153,
+                "Actual Startup Time": 9.459,
+                "Actual Total Time": 9.461,
+                "Actual Rows": 10,
+                "Actual Loops": 1,
+                "Sort Key": [
+                  "(st_distance(location, '0101000020E61000004C378941604D5340B003E78C289D3C40'::geography, true))",
+                  "place_id"
+                ],
+                "Sort Method": "top-N heapsort",
+                "Sort Space Used": 28,
+                "Sort Space Type": "Memory",
+                "Shared Hit Blocks": 1601,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Index Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Scan Direction": "Forward",
+                    "Index Name": "idx_places_location",
+                    "Relation Name": "places",
+                    "Alias": "p",
+                    "Startup Cost": 0.4,
+                    "Total Cost": 337.68,
+                    "Plan Rows": 3,
+                    "Plan Width": 153,
+                    "Actual Startup Time": 0.074,
+                    "Actual Total Time": 8.542,
+                    "Actual Rows": 2045,
+                    "Actual Loops": 1,
+                    "Index Cond": "(location && _st_expand('0101000020E61000004C378941604D5340B003E78C289D3C40'::geography, '5000'::double precision))",
+                    "Rows Removed by Index Recheck": 0,
+                    "Filter": "st_dwithin(location, '0101000020E61000004C378941604D5340B003E78C289D3C40'::geography, '5000'::double precision, true)",
+                    "Rows Removed by Filter": 857,
+                    "Shared Hit Blocks": 1601,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.185,
+          "Triggers": [],
+          "Execution Time": 9.503
+        }
+      },
+      "result_count": 10
+    },
+    "exact_nearest": {
+      "client_latency": {
+        "first_call_ms": 308.092,
+        "runs": 5,
+        "mean_ms": 116.643,
+        "median_ms": 110.937,
+        "min_ms": 105.067,
+        "max_ms": 147.323,
+        "p95_ms": 140.298
+      },
+      "server_plan": {
+        "planning": {
+          "runs": 5,
+          "mean_ms": 0.111,
+          "median_ms": 0.109,
+          "min_ms": 0.107,
+          "max_ms": 0.117,
+          "p95_ms": 0.116
+        },
+        "execution": {
+          "runs": 5,
+          "mean_ms": 68.448,
+          "median_ms": 68.882,
+          "min_ms": 66.162,
+          "max_ms": 70.729,
+          "p95_ms": 70.595
+        },
+        "node_types": [
+          "Gather Merge",
+          "Limit",
+          "Seq Scan",
+          "Sort"
+        ],
+        "indexes": [],
+        "sample_plan": {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 387952.27,
+            "Total Cost": 387953.42,
+            "Plan Rows": 10,
+            "Plan Width": 153,
+            "Actual Startup Time": 61.615,
+            "Actual Total Time": 68.831,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 1507,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Gather Merge",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 387952.27,
+                "Total Cost": 389724.99,
+                "Plan Rows": 15415,
+                "Plan Width": 153,
+                "Actual Startup Time": 61.614,
+                "Actual Total Time": 68.823,
+                "Actual Rows": 10,
+                "Actual Loops": 1,
+                "Workers Planned": 1,
+                "Workers Launched": 1,
+                "Shared Hit Blocks": 1507,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Sort",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Startup Cost": 386952.26,
+                    "Total Cost": 386990.8,
+                    "Plan Rows": 15415,
+                    "Plan Width": 153,
+                    "Actual Startup Time": 42.837,
+                    "Actual Total Time": 42.838,
+                    "Actual Rows": 10,
+                    "Actual Loops": 2,
+                    "Sort Key": [
+                      "(st_distance(location, '0101000020E61000004C378941604D5340B003E78C289D3C40'::geography, true))",
+                      "place_id"
+                    ],
+                    "Sort Method": "top-N heapsort",
+                    "Sort Space Used": 28,
+                    "Sort Space Type": "Memory",
+                    "Shared Hit Blocks": 1507,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Workers": [
+                      {
+                        "Worker Number": 0,
+                        "Sort Method": "top-N heapsort",
+                        "Sort Space Used": 27,
+                        "Sort Space Type": "Memory"
+                      }
+                    ],
+                    "Plans": [
+                      {
+                        "Node Type": "Seq Scan",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": true,
+                        "Async Capable": false,
+                        "Relation Name": "places",
+                        "Alias": "p",
+                        "Startup Cost": 0.0,
+                        "Total Cost": 386619.15,
+                        "Plan Rows": 15415,
+                        "Plan Width": 153,
+                        "Actual Startup Time": 5.992,
+                        "Actual Total Time": 36.902,
+                        "Actual Rows": 13102,
+                        "Actual Loops": 2,
+                        "Shared Hit Blocks": 1462,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0,
+                        "Workers": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.108,
+          "Triggers": [],
+          "Execution Time": 68.882
+        }
+      },
+      "result_count": 10
+    },
+    "knn_nearest": {
+      "client_latency": {
+        "first_call_ms": 43.55,
+        "runs": 5,
+        "mean_ms": 51.137,
+        "median_ms": 42.986,
+        "min_ms": 42.215,
+        "max_ms": 84.035,
+        "p95_ms": 76.044
+      },
+      "server_plan": {
+        "planning": {
+          "runs": 5,
+          "mean_ms": 0.143,
+          "median_ms": 0.138,
+          "min_ms": 0.137,
+          "max_ms": 0.152,
+          "p95_ms": 0.151
+        },
+        "execution": {
+          "runs": 5,
+          "mean_ms": 0.243,
+          "median_ms": 0.247,
+          "min_ms": 0.221,
+          "max_ms": 0.253,
+          "p95_ms": 0.252
+        },
+        "node_types": [
+          "Index Scan",
+          "Limit",
+          "Sort",
+          "Subquery Scan"
+        ],
+        "indexes": [
+          "idx_places_location"
+        ],
+        "sample_plan": {
+          "Plan": {
+            "Node Type": "Sort",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 253.96,
+            "Total Cost": 253.98,
+            "Plan Rows": 10,
+            "Plan Width": 153,
+            "Actual Startup Time": 0.21,
+            "Actual Total Time": 0.211,
+            "Actual Rows": 10,
+            "Actual Loops": 1,
+            "Sort Key": [
+              "candidates.distance_m",
+              "candidates.place_id"
+            ],
+            "Sort Method": "quicksort",
+            "Sort Space Used": 26,
+            "Sort Space Type": "Memory",
+            "Shared Hit Blocks": 11,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Subquery Scan",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Alias": "candidates",
+                "Startup Cost": 0.28,
+                "Total Cost": 253.79,
+                "Plan Rows": 10,
+                "Plan Width": 153,
+                "Actual Startup Time": 0.138,
+                "Actual Total Time": 0.199,
+                "Actual Rows": 10,
+                "Actual Loops": 1,
+                "Shared Hit Blocks": 11,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Limit",
+                    "Parent Relationship": "Subquery",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Startup Cost": 0.28,
+                    "Total Cost": 253.69,
+                    "Plan Rows": 10,
+                    "Plan Width": 161,
+                    "Actual Startup Time": 0.137,
+                    "Actual Total Time": 0.196,
+                    "Actual Rows": 10,
+                    "Actual Loops": 1,
+                    "Shared Hit Blocks": 11,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Plans": [
+                      {
+                        "Node Type": "Index Scan",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": false,
+                        "Async Capable": false,
+                        "Scan Direction": "Forward",
+                        "Index Name": "idx_places_location",
+                        "Relation Name": "places",
+                        "Alias": "p",
+                        "Startup Cost": 0.28,
+                        "Total Cost": 664067.81,
+                        "Plan Rows": 26205,
+                        "Plan Width": 161,
+                        "Actual Startup Time": 0.136,
+                        "Actual Total Time": 0.193,
+                        "Actual Rows": 10,
+                        "Actual Loops": 1,
+                        "Order By": "(location <-> '0101000020E61000004C378941604D5340B003E78C289D3C40'::geography)",
+                        "Shared Hit Blocks": 11,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 0,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.137,
+          "Triggers": [],
+          "Execution Time": 0.246
+        }
+      },
+      "result_count": 10
+    }
+  },
+  "csv_comparisons": [
+    {
+      "destination": "Delhi",
+      "csv": {
+        "first_call_ms": 0.884,
+        "runs": 5,
+        "mean_ms": 0.401,
+        "median_ms": 0.392,
+        "min_ms": 0.382,
+        "max_ms": 0.45,
+        "p95_ms": 0.44
+      },
+      "postgis": {
+        "first_call_ms": 51.387,
+        "runs": 5,
+        "mean_ms": 52.131,
+        "median_ms": 52.352,
+        "min_ms": 50.256,
+        "max_ms": 53.687,
+        "p95_ms": 53.621
+      },
+      "result_overlap_percent": 100.0
+    },
+    {
+      "destination": "Goa",
+      "csv": {
+        "first_call_ms": 0.56,
+        "runs": 5,
+        "mean_ms": 0.398,
+        "median_ms": 0.391,
+        "min_ms": 0.353,
+        "max_ms": 0.464,
+        "p95_ms": 0.455
+      },
+      "postgis": {
+        "first_call_ms": 76.219,
+        "runs": 5,
+        "mean_ms": 47.051,
+        "median_ms": 47.165,
+        "min_ms": 46.374,
+        "max_ms": 47.766,
+        "p95_ms": 47.69
+      },
+      "result_overlap_percent": 100.0
+    },
+    {
+      "destination": "Mumbai",
+      "csv": {
+        "first_call_ms": 0.884,
+        "runs": 5,
+        "mean_ms": 0.566,
+        "median_ms": 0.591,
+        "min_ms": 0.391,
+        "max_ms": 0.74,
+        "p95_ms": 0.731
+      },
+      "postgis": {
+        "first_call_ms": 96.534,
+        "runs": 5,
+        "mean_ms": 48.526,
+        "median_ms": 48.595,
+        "min_ms": 48.11,
+        "max_ms": 49.054,
+        "p95_ms": 48.963
+      },
+      "result_overlap_percent": 100.0
+    }
+  ],
+  "knn_evaluation": [
+    {
+      "destination": "Agra",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Alleppey",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Amritsar",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Bhubaneswar",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Coorg",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Darjeeling",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Delhi",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Digha",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Gangtok",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Goa",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Gokarna",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Hampi",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Jaipur",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Kasol",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Kolkata",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Manali",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Mumbai",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Munnar",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Ooty",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 90.0
+    },
+    {
+      "destination": "Pondicherry",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Puri",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Rishikesh",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Shillong",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Udaipur",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    },
+    {
+      "destination": "Varanasi",
+      "exact_count": 10,
+      "knn_count": 10,
+      "overlap_percent": 100.0
+    }
+  ],
+  "knn_summary": {
+    "destinations_evaluated": 25,
+    "mean_overlap_percent": 99.6,
+    "minimum_overlap_percent": 90.0
+  }
+}
