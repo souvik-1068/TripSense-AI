@@ -1,0 +1,706 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "model_revision": "fd1525a9fd15316a2d503bf26ab031a61d056e98",
+  "query_checksum": "86b3a0a0647d8ac8dc3389dce2f6693947c99564f5d90aa12f0e0e824bc93fb5",
+  "k": 5,
+  "candidate_limit": 50,
+  "rrf_constant": 60,
+  "runs": [
+    {
+      "query_id": "mountain_budget:en",
+      "intent_id": "mountain_budget",
+      "language": "en",
+      "query": "Affordable mountain destinations with trekking and nature",
+      "kind": "destination",
+      "filters": {
+        "max_daily_budget": 3000
+      },
+      "encoding_ms": 16.73240000673104,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:37",
+            "destination:24",
+            "destination:45",
+            "destination:39",
+            "destination:34"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 112.15390000143088,
+          "measured_work_ms": 128.88630000816192
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 105.85490000084974,
+          "measured_work_ms": 105.85490000084974
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:37",
+            "destination:24",
+            "destination:45",
+            "destination:39",
+            "destination:34"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 218.00880000228062,
+          "measured_work_ms": 234.84020000614692
+        }
+      }
+    },
+    {
+      "query_id": "mountain_budget:hi",
+      "intent_id": "mountain_budget",
+      "language": "hi",
+      "query": "कम बजट में पहाड़ों, ट्रेकिंग और प्रकृति वाली जगहें",
+      "kind": "destination",
+      "filters": {
+        "max_daily_budget": 3000
+      },
+      "encoding_ms": 21.147100007510744,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:37",
+            "destination:39",
+            "destination:45",
+            "destination:24",
+            "destination:34"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 47.44880000362173,
+          "measured_work_ms": 68.59590001113247
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 44.39559999445919,
+          "measured_work_ms": 44.39559999445919
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:37",
+            "destination:39",
+            "destination:45",
+            "destination:24",
+            "destination:34"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 91.84439999808092,
+          "measured_work_ms": 113.16780000925064
+        }
+      }
+    },
+    {
+      "query_id": "mountain_budget:bn",
+      "intent_id": "mountain_budget",
+      "language": "bn",
+      "query": "কম বাজেটে পাহাড়, ট্রেকিং এবং প্রকৃতি উপভোগ করার জায়গা",
+      "kind": "destination",
+      "filters": {
+        "max_daily_budget": 3000
+      },
+      "encoding_ms": 19.333299991558306,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:37",
+            "destination:39",
+            "destination:24",
+            "destination:40",
+            "destination:9"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 44.6693999983836,
+          "measured_work_ms": 64.0026999899419
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 42.540700000245124,
+          "measured_work_ms": 42.540700000245124
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:37",
+            "destination:39",
+            "destination:24",
+            "destination:40",
+            "destination:9"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 87.21009999862872,
+          "measured_work_ms": 106.6378999967128
+        }
+      }
+    },
+    {
+      "query_id": "heritage:en",
+      "intent_id": "heritage",
+      "language": "en",
+      "query": "Historical destinations with forts and royal palaces",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 17.064799991203472,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:51",
+            "destination:47",
+            "destination:89",
+            "destination:50",
+            "destination:55"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 41.87699999602046,
+          "measured_work_ms": 58.94179998722393
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 44.33989999233745,
+          "measured_work_ms": 44.33989999233745
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:51",
+            "destination:47",
+            "destination:89",
+            "destination:50",
+            "destination:55"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 86.21689998835791,
+          "measured_work_ms": 103.38959998625796
+        }
+      }
+    },
+    {
+      "query_id": "beach_nightlife:en",
+      "intent_id": "beach_nightlife",
+      "language": "en",
+      "query": "Beach vacation destinations with nightlife",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 15.803899994352832,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:2",
+            "destination:17",
+            "destination:57",
+            "destination:68",
+            "destination:81"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 40.90419999556616,
+          "measured_work_ms": 56.70809998991899
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 43.438199994852766,
+          "measured_work_ms": 43.438199994852766
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:2",
+            "destination:17",
+            "destination:57",
+            "destination:68",
+            "destination:81"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 84.34239999041893,
+          "measured_work_ms": 100.31729999172967
+        }
+      }
+    },
+    {
+      "query_id": "beach_nightlife:hi",
+      "intent_id": "beach_nightlife",
+      "language": "hi",
+      "query": "समुद्र तट और नाइटलाइफ़ वाली छुट्टियों की जगहें",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 17.54600000276696,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:65",
+            "destination:2",
+            "destination:17",
+            "destination:57",
+            "destination:86"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 46.31249999511056,
+          "measured_work_ms": 63.858499997877516
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 42.625599991879426,
+          "measured_work_ms": 42.625599991879426
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:65",
+            "destination:2",
+            "destination:17",
+            "destination:57",
+            "destination:86"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 88.93809998698998,
+          "measured_work_ms": 106.59169997961726
+        }
+      }
+    },
+    {
+      "query_id": "beach_nightlife:bn",
+      "intent_id": "beach_nightlife",
+      "language": "bn",
+      "query": "সমুদ্র সৈকত ও নাইটলাইফ উপভোগ করার ছুটির গন্তব্য",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 19.34400000027381,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:57",
+            "destination:34",
+            "destination:86",
+            "destination:6",
+            "destination:37"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 40.34479999972973,
+          "measured_work_ms": 59.68880000000354
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 42.42379999777768,
+          "measured_work_ms": 42.42379999777768
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:57",
+            "destination:34",
+            "destination:86",
+            "destination:6",
+            "destination:37"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 82.76859999750741,
+          "measured_work_ms": 102.21569999703206
+        }
+      }
+    },
+    {
+      "query_id": "spiritual:en",
+      "intent_id": "spiritual",
+      "language": "en",
+      "query": "Peaceful pilgrimage destinations and spiritual travel",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 16.928199998801574,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:45",
+            "destination:23",
+            "destination:57",
+            "destination:92",
+            "destination:35"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 40.360999992117286,
+          "measured_work_ms": 57.28919999091886
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 43.96480000286829,
+          "measured_work_ms": 43.96480000286829
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:45",
+            "destination:23",
+            "destination:57",
+            "destination:92",
+            "destination:35"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 84.32579999498557,
+          "measured_work_ms": 101.35579999769107
+        }
+      }
+    },
+    {
+      "query_id": "wildlife:en",
+      "intent_id": "wildlife",
+      "language": "en",
+      "query": "Wildlife forests and nature exploration",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 17.20220000424888,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:38",
+            "destination:59",
+            "destination:52",
+            "destination:79",
+            "destination:78"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 82.17199999489821,
+          "measured_work_ms": 99.3741999991471
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 83.35330001136754,
+          "measured_work_ms": 83.35330001136754
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:38",
+            "destination:59",
+            "destination:52",
+            "destination:79",
+            "destination:78"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 165.52530000626575,
+          "measured_work_ms": 182.86890001036227
+        }
+      }
+    },
+    {
+      "query_id": "tea_hills:en",
+      "intent_id": "tea_hills",
+      "language": "en",
+      "query": "Scenic hill stations and tea gardens",
+      "kind": "destination",
+      "filters": {},
+      "encoding_ms": 19.350900009158067,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "destination:8",
+            "destination:5",
+            "destination:89",
+            "destination:88",
+            "destination:39"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 44.42770000605378,
+          "measured_work_ms": 63.77860001521185
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 44.471799992606975,
+          "measured_work_ms": 44.471799992606975
+        },
+        "hybrid": {
+          "document_ids": [
+            "destination:8",
+            "destination:5",
+            "destination:89",
+            "destination:88",
+            "destination:39"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 88.89949999866076,
+          "measured_work_ms": 108.41050000453833
+        }
+      }
+    },
+    {
+      "query_id": "delhi_cafes:en",
+      "intent_id": "delhi_cafes",
+      "language": "en",
+      "query": "Coffee shops and cafes",
+      "kind": "place",
+      "filters": {
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "radius_m": 5000,
+        "destination_id": 21
+      },
+      "encoding_ms": 17.818899999838322,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "osm:node:13534261384",
+            "osm:node:5441523434",
+            "osm:node:5732543220",
+            "osm:node:6203987736",
+            "osm:node:6225479823"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 1754.1663000010885,
+          "measured_work_ms": 1771.9852000009269
+        },
+        "keyword": {
+          "document_ids": [
+            "osm:node:10982332457",
+            "osm:node:11449264969",
+            "osm:node:11496980431",
+            "osm:node:11808931820",
+            "osm:node:13322043001"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 95.26249999180436,
+          "measured_work_ms": 95.26249999180436
+        },
+        "hybrid": {
+          "document_ids": [
+            "osm:node:13534261384",
+            "osm:node:11449264969",
+            "osm:node:5441523434",
+            "osm:node:11496980431",
+            "osm:node:5732543220"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 1849.428799992893,
+          "measured_work_ms": 1867.3946999915643
+        }
+      }
+    },
+    {
+      "query_id": "delhi_cafes:hi",
+      "intent_id": "delhi_cafes",
+      "language": "hi",
+      "query": "कॉफी की दुकानें और कैफ़े",
+      "kind": "place",
+      "filters": {
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "radius_m": 5000,
+        "destination_id": 21
+      },
+      "encoding_ms": 15.030800001113676,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "osm:node:13534261384",
+            "osm:node:5441523434",
+            "osm:node:5732543220",
+            "osm:node:6203987736",
+            "osm:node:6225479823"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 60.74659999285359,
+          "measured_work_ms": 75.77739999396726
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 89.59329999925103,
+          "measured_work_ms": 89.59329999925103
+        },
+        "hybrid": {
+          "document_ids": [
+            "osm:node:13534261384",
+            "osm:node:5441523434",
+            "osm:node:5732543220",
+            "osm:node:6203987736",
+            "osm:node:6225479823"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 150.33989999210462,
+          "measured_work_ms": 165.51189999154303
+        }
+      }
+    },
+    {
+      "query_id": "delhi_cafes:bn",
+      "intent_id": "delhi_cafes",
+      "language": "bn",
+      "query": "কফির দোকান এবং ক্যাফে",
+      "kind": "place",
+      "filters": {
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "radius_m": 5000,
+        "destination_id": 21
+      },
+      "encoding_ms": 15.498699998715892,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "osm:node:13739518601",
+            "osm:node:13534261384",
+            "osm:node:5441523434",
+            "osm:node:5732543220",
+            "osm:node:6203987736"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 58.50440000358503,
+          "measured_work_ms": 74.00310000230093
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 88.83439999772236,
+          "measured_work_ms": 88.83439999772236
+        },
+        "hybrid": {
+          "document_ids": [
+            "osm:node:13739518601",
+            "osm:node:13534261384",
+            "osm:node:5441523434",
+            "osm:node:5732543220",
+            "osm:node:6203987736"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 147.3388000013074,
+          "measured_work_ms": 162.95610000088345
+        }
+      }
+    },
+    {
+      "query_id": "goa_nightlife:en",
+      "intent_id": "goa_nightlife",
+      "language": "en",
+      "query": "Bars pubs and nightlife venues",
+      "kind": "place",
+      "filters": {
+        "destination_id": 2
+      },
+      "encoding_ms": 20.985899987863377,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "osm:node:4559953276",
+            "osm:node:2349835664",
+            "osm:node:4426122392",
+            "osm:node:4138248389",
+            "osm:node:14462639835"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 1477.8526000009151,
+          "measured_work_ms": 1498.8384999887785
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 241.99539999244735,
+          "measured_work_ms": 241.99539999244735
+        },
+        "hybrid": {
+          "document_ids": [
+            "osm:node:4559953276",
+            "osm:node:2349835664",
+            "osm:node:4426122392",
+            "osm:node:4138248389",
+            "osm:node:14462639835"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 1719.8479999933625,
+          "measured_work_ms": 1741.0682999761775
+        }
+      }
+    },
+    {
+      "query_id": "mumbai_rail:en",
+      "intent_id": "mumbai_rail",
+      "language": "en",
+      "query": "Railway and metro stations",
+      "kind": "place",
+      "filters": {
+        "categories": [
+          "station",
+          "bus_station",
+          "bus_stop"
+        ],
+        "destination_id": 17
+      },
+      "encoding_ms": 15.730999992229044,
+      "modes": {
+        "semantic": {
+          "document_ids": [
+            "osm:node:13306549801",
+            "osm:node:14144295508",
+            "osm:way:236594134",
+            "osm:node:4624037638",
+            "osm:node:4644026847"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 503.2149000035133,
+          "measured_work_ms": 518.9458999957424
+        },
+        "keyword": {
+          "document_ids": [],
+          "result_count": 0,
+          "filter_violations": 0,
+          "database_ms": 89.62089999113232,
+          "measured_work_ms": 89.62089999113232
+        },
+        "hybrid": {
+          "document_ids": [
+            "osm:node:13306549801",
+            "osm:node:14144295508",
+            "osm:way:236594134",
+            "osm:node:4624037638",
+            "osm:node:4644026847"
+          ],
+          "result_count": 5,
+          "filter_violations": 0,
+          "database_ms": 592.8357999946456,
+          "measured_work_ms": 608.6683999747038
+        }
+      }
+    }
+  ]
+}

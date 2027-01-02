@@ -1,0 +1,104 @@
+[
+  {
+    "id": "mountain_budget",
+    "kind": "destination",
+    "criteria": "Strong: mountain or hill destination with nature, trekking or adventure metadata. Partial: related mountain or nature destination without clear activity information.",
+    "filters": {
+      "max_daily_budget": 3000
+    },
+    "queries": {
+      "en": "Affordable mountain destinations with trekking and nature",
+      "hi": "कम बजट में पहाड़ों, ट्रेकिंग और प्रकृति वाली जगहें",
+      "bn": "কম বাজেটে পাহাড়, ট্রেকিং এবং প্রকৃতি উপভোগ করার জায়গা"
+    }
+  },
+  {
+    "id": "heritage",
+    "kind": "destination",
+    "criteria": "Strong: explicit historical or heritage relevance. Partial: cultural interest without clear historical relevance.",
+    "filters": {},
+    "queries": {
+      "en": "Historical destinations with forts and royal palaces"
+    }
+  },
+  {
+    "id": "beach_nightlife",
+    "kind": "destination",
+    "criteria": "Strong: both coastal or beach travel and nightlife supported by metadata. Partial: only one of these interests is supported.",
+    "filters": {},
+    "queries": {
+      "en": "Beach vacation destinations with nightlife",
+      "hi": "समुद्र तट और नाइटलाइफ़ वाली छुट्टियों की जगहें",
+      "bn": "সমুদ্র সৈকত ও নাইটলাইফ উপভোগ করার ছুটির গন্তব্য"
+    }
+  },
+  {
+    "id": "spiritual",
+    "kind": "destination",
+    "criteria": "Strong: pilgrimage or spiritual travel explicitly supported. Partial: related religious or temple interests.",
+    "filters": {},
+    "queries": {
+      "en": "Peaceful pilgrimage destinations and spiritual travel"
+    }
+  },
+  {
+    "id": "wildlife",
+    "kind": "destination",
+    "criteria": "Strong: wildlife or forest-related interests explicitly supported. Partial: general nature-related destination.",
+    "filters": {},
+    "queries": {
+      "en": "Wildlife forests and nature exploration"
+    }
+  },
+  {
+    "id": "tea_hills",
+    "kind": "destination",
+    "criteria": "Strong: tea gardens or tea-related experiences supported by the document. Partial: scenic hill destination without explicit tea information.",
+    "filters": {},
+    "queries": {
+      "en": "Scenic hill stations and tea gardens"
+    }
+  },
+  {
+    "id": "delhi_cafes",
+    "kind": "place",
+    "destination_scope": "Delhi",
+    "criteria": "Strong: cafe or coffee shop supported by name or category. Partial: another food venue with explicit coffee-related metadata.",
+    "filters": {
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "radius_m": 5000
+    },
+    "queries": {
+      "en": "Coffee shops and cafes",
+      "hi": "कॉफी की दुकानें और कैफ़े",
+      "bn": "কফির দোকান এবং ক্যাফে"
+    }
+  },
+  {
+    "id": "goa_nightlife",
+    "kind": "place",
+    "destination_scope": "Goa",
+    "criteria": "Strong: bar, pub or nightclub category. Partial: another venue with explicit nightlife-related metadata.",
+    "filters": {},
+    "queries": {
+      "en": "Bars pubs and nightlife venues"
+    }
+  },
+  {
+    "id": "mumbai_rail",
+    "kind": "place",
+    "destination_scope": "Mumbai",
+    "criteria": "Strong: railway or metro station supported by the name or metadata. Partial: station whose specific transport mode is unclear. Bus-only stops are irrelevant.",
+    "filters": {
+      "categories": [
+        "station",
+        "bus_station",
+        "bus_stop"
+      ]
+    },
+    "queries": {
+      "en": "Railway and metro stations"
+    }
+  }
+]
