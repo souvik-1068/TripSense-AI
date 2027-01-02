@@ -34,12 +34,15 @@ MODELS = (
 
 
 def test_registered_tables():
+
     expected = {
         "tripsense.destinations",
         "tripsense.places",
         "tripsense.collection_areas",
         "tripsense.destination_places",
         "tripsense.destination_features",
+        "tripsense.destination_embeddings",
+        "tripsense.place_embeddings",
     }
 
     assert set(Base.metadata.tables) == expected

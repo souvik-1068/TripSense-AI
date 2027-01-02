@@ -69,3 +69,8 @@ data/raw/places_raw_v2_partial.csv
 data/raw/*.tmp
 data/raw/osm_v2/*.tmp
 data/processed/*.tmp
+
+# Local embedding environment
+/.venv-embeddings/
+.venv-embeddings/
+data/semantic/

@@ -1,4 +1,7 @@
-
+from backend.database.models.embedding import (
+    DestinationEmbedding,
+    PlaceEmbedding,
+)
 from backend.database.models.destination import Destination
 from backend.database.models.place import Place
 from backend.database.models.collection_area import CollectionArea
@@ -12,4 +15,6 @@ __all__ = [
     "CollectionArea",
     "DestinationPlace",
     "DestinationFeature",
+    "DestinationEmbedding",
+    "PlaceEmbedding",
 ]
