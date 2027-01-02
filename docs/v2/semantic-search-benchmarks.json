@@ -1,0 +1,150 @@
+[
+  {
+    "kind": "destination",
+    "query": "mountain trekking nature",
+    "filters": {
+      "max_daily_budget": 3000
+    },
+    "semantic": {
+      "result_count": 10,
+      "entity_ids": [
+        37,
+        19,
+        30,
+        70,
+        12,
+        24,
+        34,
+        39,
+        33,
+        49
+      ],
+      "client_median_ms": 44.006,
+      "client_p95_ms": 73.518,
+      "server_median_ms": 0.289,
+      "indexes": []
+    },
+    "keyword": {
+      "result_count": 7,
+      "entity_ids": [
+        70,
+        30,
+        37,
+        45,
+        12,
+        19,
+        62
+      ],
+      "client_median_ms": 49.599,
+      "client_p95_ms": 76.847,
+      "server_median_ms": 2.879,
+      "indexes": [
+        "pk_destination_embeddings"
+      ]
+    }
+  },
+  {
+    "kind": "place",
+    "query": "coffee shops cafes",
+    "filters": {},
+    "semantic": {
+      "result_count": 10,
+      "entity_ids": [
+        54350,
+        54352,
+        54348,
+        67537,
+        67538,
+        67545,
+        67575,
+        67576,
+        67578,
+        67587
+      ],
+      "client_median_ms": 76.538,
+      "client_p95_ms": 110.094,
+      "server_median_ms": 40.521,
+      "indexes": []
+    },
+    "keyword": {
+      "result_count": 10,
+      "entity_ids": [
+        69153,
+        69151,
+        69152,
+        53574,
+        75924,
+        77962,
+        63602,
+        69144,
+        73027,
+        52487
+      ],
+      "client_median_ms": 274.217,
+      "client_p95_ms": 318.359,
+      "server_median_ms": 229.648,
+      "indexes": [
+        "pk_places"
+      ]
+    }
+  },
+  {
+    "kind": "place",
+    "query": "Delhi restaurants",
+    "filters": {
+      "destination_id": 21,
+      "categories": [
+        "restaurant"
+      ],
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "radius_m": 5000
+    },
+    "semantic": {
+      "result_count": 10,
+      "entity_ids": [
+        62247,
+        62220,
+        62832,
+        62215,
+        63027,
+        62395,
+        62876,
+        62945,
+        62492,
+        62746
+      ],
+      "client_median_ms": 48.439,
+      "client_p95_ms": 80.784,
+      "server_median_ms": 6.319,
+      "indexes": [
+        "idx_places_location",
+        "pk_destination_places",
+        "pk_place_embeddings"
+      ]
+    },
+    "keyword": {
+      "result_count": 10,
+      "entity_ids": [
+        62883,
+        62215,
+        62218,
+        62219,
+        62220,
+        62222,
+        62223,
+        62224,
+        62225,
+        62226
+      ],
+      "client_median_ms": 61.918,
+      "client_p95_ms": 92.179,
+      "server_median_ms": 19.372,
+      "indexes": [
+        "idx_places_location",
+        "pk_destination_places",
+        "pk_place_embeddings"
+      ]
+    }
+  }
+]
